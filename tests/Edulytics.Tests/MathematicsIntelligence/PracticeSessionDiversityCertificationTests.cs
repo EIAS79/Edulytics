@@ -24,8 +24,13 @@ public sealed class PracticeSessionDiversityCertificationTests
         // CI; none are silently counted as previously certified contracts.
         Assert.DoesNotContain(contracts, x => x.LessonCode.StartsWith(
             "PED:UAE-MOE-MATH:L10:", StringComparison.Ordinal));
-        Assert.Equal(5110 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 - 100 - 123, contracts.Count(x => !x.LessonCode.StartsWith(
+        Assert.Equal(5110 - 93 + 132 - 59 + 128 - 62 + 78 - 77 + 76 - 77 - 220 - 100 - 123 + 130, contracts.Count(x => !x.LessonCode.StartsWith(
             grade12Prefix, StringComparison.Ordinal)));
+        Assert.Equal(130, contracts.Count(x => x.LessonCode.StartsWith(
+            "PED:UAE-MOE-MATH:L11:UNIFIED:", StringComparison.Ordinal)));
+        Assert.DoesNotContain(contracts, x => x.LessonCode.StartsWith(
+            "PED:UAE-MOE-MATH:L11:", StringComparison.Ordinal) &&
+            !x.LessonCode.StartsWith("PED:UAE-MOE-MATH:L11:UNIFIED:", StringComparison.Ordinal));
         Assert.InRange(contracts.Count(x => x.LessonCode.StartsWith(
             grade12Prefix, StringComparison.Ordinal)), 21, 73);
 
@@ -44,64 +49,72 @@ public sealed class PracticeSessionDiversityCertificationTests
 
             const int questionCount = 10;
 
-            try
+            // The exact kernel bounds a single request to 64 families.
+            // Wide source contracts still receive ten verified questions per
+            // batch; every approved family remains in the tested scope.
+            var batches = allowed.Length > 64 ? allowed.Chunk(questionCount).ToArray() : new[] { allowed };
+            for (var batchIndex = 0; batchIndex < batches.Length; batchIndex++)
             {
-                var questions = engine.Generate(
-                    "lesson-session-certification",
-                    contract.LessonCode,
-                    allowed,
-                    ExactSkillQuestionDifficulty.Standard,
-                    questionCount,
-                    730000 + index,
-                    []);
-
-                if (questions.Count != questionCount)
-                    failures.Add($"{contract.LessonCode}: generated {questions.Count}/{questionCount}");
-
-                if (questions
-                    .Select(x => x.ExposureFingerprint)
-                    .Distinct(StringComparer.Ordinal)
-                    .Count() != questions.Count)
+                var batch = batches[batchIndex];
+                try
                 {
-                    failures.Add($"{contract.LessonCode}: duplicate exposure fingerprint");
-                }
+                    var questions = engine.Generate(
+                        "lesson-session-certification",
+                        contract.LessonCode,
+                        batch,
+                        ExactSkillQuestionDifficulty.Standard,
+                        questionCount,
+                        730000 + index + batchIndex * 100000,
+                        []);
 
-                var observedFamilies = questions
-                    .Select(x => x.Family)
-                    .Distinct(StringComparer.Ordinal)
-                    .ToHashSet(StringComparer.Ordinal);
+                    if (questions.Count != questionCount)
+                        failures.Add($"{contract.LessonCode}: generated {questions.Count}/{questionCount}");
 
-                foreach (var expectedFamily in allowed.Take(questionCount))
-                {
-                    if (!observedFamilies.Contains(expectedFamily))
-                        failures.Add($"{contract.LessonCode}: family not represented in session: {expectedFamily}");
-                }
-
-                foreach (var question in questions)
-                {
-                    if (!allowed.Contains(question.Family, StringComparer.Ordinal))
-                        failures.Add($"{contract.LessonCode}: generated disallowed family {question.Family}");
-
-                    if (string.IsNullOrWhiteSpace(question.Prompt))
-                        failures.Add($"{contract.LessonCode}/{question.Family}: blank prompt");
-
-                    if (string.IsNullOrWhiteSpace(question.Solution))
-                        failures.Add($"{contract.LessonCode}/{question.Family}: blank solution");
-
-                    if (!ExactSkillContractQuestionEngine.Verify(
-                            question.Family,
-                            question.Parameters,
-                            question.CorrectAnswer))
+                    if (questions
+                        .Select(x => x.ExposureFingerprint)
+                        .Distinct(StringComparer.Ordinal)
+                        .Count() != questions.Count)
                     {
-                        failures.Add($"{contract.LessonCode}/{question.Family}: verifier rejected answer");
+                        failures.Add($"{contract.LessonCode}: duplicate exposure fingerprint");
+                    }
+
+                    var observedFamilies = questions
+                        .Select(x => x.Family)
+                        .Distinct(StringComparer.Ordinal)
+                        .ToHashSet(StringComparer.Ordinal);
+
+                    foreach (var expectedFamily in batch.Take(questionCount))
+                    {
+                        if (!observedFamilies.Contains(expectedFamily))
+                            failures.Add($"{contract.LessonCode}: family not represented in session: {expectedFamily}");
+                    }
+
+                    foreach (var question in questions)
+                    {
+                        if (!allowed.Contains(question.Family, StringComparer.Ordinal))
+                            failures.Add($"{contract.LessonCode}: generated disallowed family {question.Family}");
+
+                        if (string.IsNullOrWhiteSpace(question.Prompt))
+                            failures.Add($"{contract.LessonCode}/{question.Family}: blank prompt");
+
+                        if (string.IsNullOrWhiteSpace(question.Solution))
+                            failures.Add($"{contract.LessonCode}/{question.Family}: blank solution");
+
+                        if (!ExactSkillContractQuestionEngine.Verify(
+                                question.Family,
+                                question.Parameters,
+                                question.CorrectAnswer))
+                        {
+                            failures.Add($"{contract.LessonCode}/{question.Family}: verifier rejected answer");
+                        }
                     }
                 }
-            }
-            catch (Exception ex)
-            {
-                failures.Add(
-                    $"{contract.LessonCode} [{string.Join(",", allowed)}]: " +
-                    $"{ex.GetType().Name}: {ex.Message}");
+                catch (Exception ex)
+                {
+                    failures.Add(
+                        $"{contract.LessonCode} [{string.Join(",", batch)}]: " +
+                        $"{ex.GetType().Name}: {ex.Message}");
+                }
             }
         }
 

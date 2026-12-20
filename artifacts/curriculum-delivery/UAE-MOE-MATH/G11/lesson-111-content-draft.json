@@ -1,0 +1,2348 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:02",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "T1",
+      "file": "التطبيقي 01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+      "sha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+      "edition": "2025–2026",
+      "start": 167,
+      "count": 9,
+      "printedStart": 154,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-111",
+  "title": "استخدام التباديل والتوافيق مع الاحتمالات",
+  "sections": [
+    {
+      "title": "المضروب",
+      "explanation": "n! حاصل ضرب الأعداد الموجبة حتى n؛ 0!=1.",
+      "example": "5!=120."
+    },
+    {
+      "title": "التباديل",
+      "explanation": "اختيار r عناصر مختلفة دون إعادة عندما يهم ترتيبها.",
+      "example": "P(6,2)=30."
+    },
+    {
+      "title": "التباديل مع عناصر مكررة",
+      "explanation": "اقسم مضروب العدد الكلي على مضاريب تكرارات الأنواع المتماثلة.",
+      "example": "AAB له 3!/2!=3 ترتيبات."
+    },
+    {
+      "title": "التباديل الدائرية",
+      "explanation": "إذا كانت الدورانات مكافئة ولا يوجد مرجع ثابت، ثبت عنصراً؛ الانعكاس يظل مختلفاً ما لم يذكر خلاف ذلك.",
+      "example": "خمسة حول طاولة: 24 ترتيباً."
+    },
+    {
+      "title": "التوافيق",
+      "explanation": "اختيار مجموعة دون اعتبار الترتيب.",
+      "example": "C(6,2)=15."
+    },
+    {
+      "title": "الاحتمال",
+      "explanation": "عند تساوي احتمالات النتائج، اقسم عدد النتائج المفضلة على العدد الكلي؛ احترم تعريف النتيجة.",
+      "example": "اختيار زوج بعينه من 6: 1/15."
+    },
+    {
+      "title": "القيود والعلاقات",
+      "explanation": "كل مجموعة تقابل r! ترتيبات. للجلوس الدائري احتمال التجاور 2/(n−1) عندما n≥3.",
+      "example": "من 6 حول دائرة احتمال التجاور 2/5."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 167,
+      "printedPage": 154,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "وزعت أرقام 1 إلى 16 عشوائياً على لاعبين مختلفين. ما احتمال أن يحصل لاعبان معينان على الرقمين 1 و2 على الترتيب؟",
+      "answer": "1/240",
+      "steps": [
+        "نحدد 2 مواضع مرتبة من 16 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(16,2)=16×15=240.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/240=1/240."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1",
+      "physicalPage": 167,
+      "printedPage": 154,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "خمسة أصدقاء في صف عشوائي؛ ما احتمال أن يقف علي في أقصى اليمين وسالم في أقصى اليسار؟",
+      "answer": "1/20",
+      "steps": [
+        "نحدد 2 مواضع مرتبة من 5 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(5,2)=5×4=20.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/20=1/20."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2",
+      "physicalPage": 168,
+      "printedPage": 155,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "اختير رئيس ونائب ومقرر من 12 طالباً عشوائياً. ما احتمال اختيار ثلاثة طلاب معينين للمناصب بالترتيب المحدد؟",
+      "answer": "1/1320",
+      "steps": [
+        "نحدد 3 مواضع مرتبة من 12 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(12,3)=12×11×10=1320.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/1320=1/1320."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2a",
+      "physicalPage": 168,
+      "printedPage": 155,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "بطاقة من 4 رموز مختلفة من الأرقام 0…9، والصفر مسموح أولاً. كم بطاقة؟",
+      "answer": "5040",
+      "steps": [
+        "الخانة الأولى لها 10 اختيارات، بما فيها الصفر.",
+        "لأن الرموز مختلفة، تصبح أعداد الخيارات في الخانات التالية 9،8،7.",
+        "P(10,4)=10×9×8×7=5040 بطاقة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2b",
+      "physicalPage": 168,
+      "printedPage": 155,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "في النموذج السابق ما احتمال البطاقة 3175؟",
+      "answer": "1/5040",
+      "steps": [
+        "نحدد 4 مواضع مرتبة من 10 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(10,4)=10×9×8×7=5040.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/5040=1/5040."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 169,
+      "printedPage": 156,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "رتبت البطاقات ذات الرموز S،T،A،T،I،S،T،I،C،S عشوائياً. ما احتمال ظهور الترتيب STATISTICS تحديداً؟",
+      "answer": "1/50400",
+      "steps": [
+        "عدد البطاقات 10؛ تكرارات الرموز S:3، T:3، A:1، I:2، C:1.",
+        "نقسم 10! على مضاريب تكرارات الرموز المتطابقة: 10!/(3!×3!×1!×2!×1!)=50400 ترتيبا مميزاً.",
+        "جميع الترتيبات المميزة متساوية الاحتمال؛ ترتيب واحد مطلوب، P=1/50400."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u03.l07.review_multiset_permutation"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3",
+      "physicalPage": 169,
+      "printedPage": 156,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "رتبت البطاقات ذات الرموز 1،1،2،2،3،3،4 عشوائياً. ما احتمال ظهور الترتيب 1122334 تحديداً؟",
+      "answer": "1/630",
+      "steps": [
+        "عدد البطاقات 7؛ تكرارات الرموز 1:2، 2:2، 3:2، 4:1.",
+        "نقسم 7! على مضاريب تكرارات الرموز المتطابقة: 7!/(2!×2!×2!×1!)=630 ترتيبا مميزاً.",
+        "جميع الترتيبات المميزة متساوية الاحتمال؛ ترتيب واحد مطلوب، P=1/630."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u03.l07.review_multiset_permutation"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4a",
+      "physicalPage": 170,
+      "printedPage": 157,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "رتب 5 عناصر مختلفة حول دائرة بلا مرجع ثابت؛ الدوران مكافئ والانعكاس مختلف. ما احتمال ترتيب دائري محدد؟",
+      "answer": "1/24",
+      "steps": [
+        "نثبت أحد العناصر 5 في موضع مرجعي كي لا نكرر الدورانات المتكافئة.",
+        "نرتب العناصر الأخرى 4؛ عدد الترتيبات الدائرية (5−1)!=24.",
+        "ترتيب دائري واحد مطلوب والانعكاس مختلف؛ الاحتمال 1/24."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4b",
+      "physicalPage": 170,
+      "printedPage": 157,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "يجلس 6 أشخاص على مقاعد دائرة مرقمة. ما احتمال أن يجلس شخص معين على المقعد 1؟",
+      "answer": "1/6",
+      "steps": [
+        "عدد المقاعد المميزة 6، وكل مقعد متساوي الاحتمال للشخص المحدد.",
+        "الحالات المناسبة مقعد واحد من 6.",
+        "P=1/6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4a",
+      "physicalPage": 171,
+      "printedPage": 158,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "يجلس 9 أشخاص مختلفين حول دائرة عشوائياً. ما احتمال أن يجلس شخصان معينان متجاورين؟",
+      "answer": "1/4",
+      "steps": [
+        "نثبت أحد الشخصين لإزالة تكرار الدورانات.",
+        "للشخص الثاني 8 مواضع نسبية متساوية الاحتمال، ومن بينها موضعان مجاوران.",
+        "P=2/8=1/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4b",
+      "physicalPage": 171,
+      "printedPage": 158,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "يجلس 9 أشخاص على مقاعد دائرة مرقمة. ما احتمال أن يجلس شخص معين على المقعد 1؟",
+      "answer": "1/9",
+      "steps": [
+        "عدد المقاعد المميزة 9، وكل مقعد متساوي الاحتمال للشخص المحدد.",
+        "الحالات المناسبة مقعد واحد من 9.",
+        "P=1/9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5",
+      "physicalPage": 171,
+      "printedPage": 158,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "اختير خمسة من 18 صديقاً عشوائياً. ما احتمال اختيار مجموعة معينة من خمسة؟",
+      "answer": "1/8568",
+      "steps": [
+        "نختار 5 عناصر من 18 دون اعتبار ترتيبها.",
+        "عدد المجموعات المتساوية الاحتمال C(18,5)=18!/(5!13!)=8568.",
+        "المجموعة المحددة واحدة من 8568، لذلك احتمالها 1/8568."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.combination_probability",
+        "uae.g10.general.u16.l02.combinations_two_members"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5",
+      "physicalPage": 171,
+      "printedPage": 158,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "اختر 3 من النقاط الثماني في الشكل G5 عشوائياً دون ترتيب. ما احتمال وقوعها على ضلع واحد؟",
+      "answer": "1/14",
+      "steps": [
+        "اختيار ثلاث نقاط من ثمان دون ترتيب له C(8,3)=56 مجموعة متساوية الاحتمال.",
+        "من الشكل، كل ضلع من الأضلاع الأربعة يحوي مجموعة واحدة من ثلاث نقاط؛ المجموع 4 مجموعات مناسبة.",
+        "P=4/56=1/14."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.combination_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "اختير شكلان مختلفان من ستة أشكال. ما احتمال المثلث ثم الخماسي؟",
+      "answer": "1/30",
+      "steps": [
+        "نحدد 2 مواضع مرتبة من 6 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(6,2)=6×5=30.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/30=1/30."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "عُين ثلاثة طلاب من 20 لأدوار مسرحية مميزة. ما احتمال إسناد الأدوار الثلاثة لأسماء معينة بالترتيب؟",
+      "answer": "1/6840",
+      "steps": [
+        "نحدد 3 مواضع مرتبة من 20 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(20,3)=20×19×18=6840.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/6840=1/6840."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "صف من 14 مقعداً؛ ما احتمال جلوس شخصين معينين في المقعدين 3 و4 بالترتيب؟",
+      "answer": "1/182",
+      "steps": [
+        "نحدد 2 مواضع مرتبة من 14 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(14,2)=14×13=182.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/182=1/182."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "وزعت 40 تذكرة مرقمة عشوائياً. ما احتمال حصول شخصين معينين على 5 و9 بالترتيب؟",
+      "answer": "1/1560",
+      "steps": [
+        "نحدد 2 مواضع مرتبة من 40 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(40,2)=40×39=1560.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/1560=1/1560."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "رمز من أربعة أرقام مختلفة من 1…8. ما احتمال الرمز 2417؟",
+      "answer": "1/1680",
+      "steps": [
+        "نحدد 4 مواضع مرتبة من 8 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(8,4)=8×7×6×5=1680.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/1680=1/1680."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "اختير شخصان بالترتيب من 11 شخصاً. ما احتمال شخصين معينين بهذا الترتيب؟",
+      "answer": "1/110",
+      "steps": [
+        "نحدد 2 مواضع مرتبة من 11 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(11,2)=11×10=110.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/110=1/110."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "رتبت البطاقات ذات الرموز A،A،B،1،1،2،2 عشوائياً. ما احتمال ظهور الترتيب AAB1122 تحديداً؟",
+      "answer": "1/630",
+      "steps": [
+        "عدد البطاقات 7؛ تكرارات الرموز 1:2، 2:2، A:2، B:1.",
+        "نقسم 7! على مضاريب تكرارات الرموز المتطابقة: 7!/(2!×2!×2!×1!)=630 ترتيبا مميزاً.",
+        "جميع الترتيبات المميزة متساوية الاحتمال؛ ترتيب واحد مطلوب، P=1/630."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u03.l07.review_multiset_permutation"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4a",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "رتب 7 عناصر مختلفة حول دائرة بلا مرجع ثابت؛ الدوران مكافئ والانعكاس مختلف. ما احتمال ترتيب دائري محدد؟",
+      "answer": "1/720",
+      "steps": [
+        "نثبت أحد العناصر 7 في موضع مرجعي كي لا نكرر الدورانات المتكافئة.",
+        "نرتب العناصر الأخرى 6؛ عدد الترتيبات الدائرية (7−1)!=720.",
+        "ترتيب دائري واحد مطلوب والانعكاس مختلف؛ الاحتمال 1/720."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4b",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "يجلس 7 أشخاص على مقاعد دائرة مرقمة. ما احتمال أن يجلس شخص معين على المقعد 1؟",
+      "answer": "1/7",
+      "steps": [
+        "عدد المقاعد المميزة 7، وكل مقعد متساوي الاحتمال للشخص المحدد.",
+        "الحالات المناسبة مقعد واحد من 7.",
+        "P=1/7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "سحب اسمان من 12 اسماً لتذكرتين متماثلتين. ما احتمال فوز شخصين معينين؟",
+      "answer": "1/66",
+      "steps": [
+        "نختار 2 عناصر من 12 دون اعتبار ترتيبها.",
+        "عدد المجموعات المتساوية الاحتمال C(12,2)=12!/(2!10!)=66.",
+        "المجموعة المحددة واحدة من 66، لذلك احتمالها 1/66."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.combination_probability",
+        "uae.g10.general.u16.l02.combinations_two_members"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8a",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "ثماني متسابقات رتبن عشوائياً. ما احتمال أن تكون ثلاث معينات في أول ثلاثة مراكز بأي ترتيب؟",
+      "answer": "1/56",
+      "steps": [
+        "نختار 3 عناصر من 8 دون اعتبار ترتيبها.",
+        "عدد المجموعات المتساوية الاحتمال C(8,3)=8!/(3!5!)=56.",
+        "المجموعة المحددة واحدة من 56، لذلك احتمالها 1/56."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.combination_probability",
+        "uae.g10.general.u16.l02.combinations_two_members"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8b",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "ما احتمال ترتيب المتسابقات الثلاث المعينات في المراكز الأولى بالترتيب المحدد؟",
+      "answer": "1/336",
+      "steps": [
+        "نحدد 3 مواضع مرتبة من 8 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(8,3)=8×7×6=336.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/336=1/336."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "رتبت البطاقات ذات الرموز T،A،L،L،T،A،L،L عشوائياً. ما احتمال ظهور الترتيب TALLTALL تحديداً؟",
+      "answer": "1/420",
+      "steps": [
+        "عدد البطاقات 8؛ تكرارات الرموز T:2، A:2، L:4.",
+        "نقسم 8! على مضاريب تكرارات الرموز المتطابقة: 8!/(2!×2!×4!)=420 ترتيبا مميزاً.",
+        "جميع الترتيبات المميزة متساوية الاحتمال؛ ترتيب واحد مطلوب، P=1/420."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u03.l07.review_multiset_permutation"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "رتبت البطاقات ذات الرموز 3،1،3،5،2 عشوائياً. ما احتمال ظهور الترتيب 31352 تحديداً؟",
+      "answer": "1/60",
+      "steps": [
+        "عدد البطاقات 5؛ تكرارات الرموز 1:1، 2:1، 3:2، 5:1.",
+        "نقسم 5! على مضاريب تكرارات الرموز المتطابقة: 5!/(1!×1!×2!×1!)=60 ترتيبا مميزاً.",
+        "جميع الترتيبات المميزة متساوية الاحتمال؛ ترتيب واحد مطلوب، P=1/60."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u03.l07.review_multiset_permutation"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "يجلس 8 أشخاص على مقاعد دائرة مرقمة. ما احتمال أن يجلس شخص معين على المقعد 1؟",
+      "answer": "1/8",
+      "steps": [
+        "عدد المقاعد المميزة 8، وكل مقعد متساوي الاحتمال للشخص المحدد.",
+        "الحالات المناسبة مقعد واحد من 8.",
+        "P=1/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "يجلس 10 أشخاص على مقاعد دائرة مرقمة. ما احتمال أن يجلس شخص معين على المقعد 1؟",
+      "answer": "1/10",
+      "steps": [
+        "عدد المقاعد المميزة 10، وكل مقعد متساوي الاحتمال للشخص المحدد.",
+        "الحالات المناسبة مقعد واحد من 10.",
+        "P=1/10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "اختيرت أربع صور من 20 دون ترتيب. ما احتمال اختيار أربع صور معينة؟",
+      "answer": "1/4845",
+      "steps": [
+        "نختار 4 عناصر من 20 دون اعتبار ترتيبها.",
+        "عدد المجموعات المتساوية الاحتمال C(20,4)=20!/(4!16!)=4845.",
+        "المجموعة المحددة واحدة من 4845، لذلك احتمالها 1/4845."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.combination_probability",
+        "uae.g10.general.u16.l02.combinations_two_members"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "اختيرت ثلاث وجهات من 12 دون ترتيب. ما احتمال اختيار ثلاث وجهات معينة؟",
+      "answer": "1/220",
+      "steps": [
+        "نختار 3 عناصر من 12 دون اعتبار ترتيبها.",
+        "عدد المجموعات المتساوية الاحتمال C(12,3)=12!/(3!9!)=220.",
+        "المجموعة المحددة واحدة من 220، لذلك احتمالها 1/220."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.combination_probability",
+        "uae.g10.general.u16.l02.combinations_two_members"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17a",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "تسع كرات مميزة في صف عشوائي. ما احتمال أن تكون كرتان محددتان أولى وثانية بالترتيب؟",
+      "answer": "1/72",
+      "steps": [
+        "نحدد 2 مواضع مرتبة من 9 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(9,2)=9×8=72.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/72=1/72."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17b",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "تسع كرات مميزة في صف عشوائي. ما احتمال ترتيب كامل معين؟",
+      "answer": "1/362880",
+      "steps": [
+        "نحدد 9 مواضع مرتبة من 9 عناصر مختلفة؛ الاختيارات دون إعادة.",
+        "عدد الترتيبات المتساوية الاحتمال P(9,9)=9×8×7×6×5×4×3×2×1=362880.",
+        "ترتيب واحد يطابق المطلوب؛ الاحتمال 1/362880=1/362880."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17c",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "رتبت البطاقات ذات الرموز A،A،A،B،C،C،C عشوائياً. ما احتمال ظهور الترتيب AAABCCC تحديداً؟",
+      "answer": "1/140",
+      "steps": [
+        "عدد البطاقات 7؛ تكرارات الرموز A:3، B:1، C:3.",
+        "نقسم 7! على مضاريب تكرارات الرموز المتطابقة: 7!/(3!×1!×3!)=140 ترتيبا مميزاً.",
+        "جميع الترتيبات المميزة متساوية الاحتمال؛ ترتيب واحد مطلوب، P=1/140."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u03.l07.review_multiset_permutation"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17d",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "يجلس 9 أشخاص مختلفين حول دائرة عشوائياً. ما احتمال أن يجلس شخصان معينان متجاورين؟",
+      "answer": "1/4",
+      "steps": [
+        "نثبت أحد الشخصين على الدائرة دون تغيير الاحتمال.",
+        "يبقى 8 مواضع نسبية للشخص الثاني؛ اثنان منها بجوار الأول.",
+        "P=2/8=1/4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "11 نقطة في مستوى، أربع منها على مستقيم واحد ولا توجد ثلاث أخرى على استقامة واحدة. كم مستقيماً مختلفاً يحددها زوج من النقاط؟",
+      "answer": "50",
+      "steps": [
+        "كل زوج من النقاط يحدد مستقيماً، وعدد الأزواج C(11,2)=55.",
+        "الأربع على مستقيم واحد تولد C(4,2)=6 أزواج تمثل المستقيم ذاته، ولا توجد تكرارات أخرى وفق المعطيات.",
+        "نستبدل الستة بمستقيم واحد: 55−6+1=50."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.combinations_two_members"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19a",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "على دائرة بلا مرجع ثابت ست نقاط مميزة؛ كم ترتيباً دائرياً مختلفاً للحروف A…F إذا عُدت الدورانات مكافئة؟",
+      "answer": "120",
+      "steps": [
+        "الدورانات متكافئة، فنثبت الحرف A في موضع مرجعي.",
+        "نرتب الحروف الخمسة الأخرى حوله، مع تمييز الانعكاس.",
+        "العدد 5!=5×4×3×2×1=120."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19b",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "إذا ثبت موضع A في النموذج السابق، كم ترتيباً للباقي؟",
+      "answer": "120",
+      "steps": [
+        "بعد تثبيت A يبقى خمس مواضع مميزة نسبياً للحروف B…F.",
+        "عدد الاختيارات المتعاقبة 5،4،3،2،1.",
+        "العدد 5!=120؛ يطابق عدد التباديل الدائرية دون تثبيت مرجع."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20a",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "دوارة بها ستة مقاعد فردية ومقعد مزدوج بمكانين مميزين؛ كم طريقة لإجلاس 8 أشخاص؟",
+      "answer": "40320",
+      "steps": [
+        "المواضع الستة الفردية والموضعان في المقعد المزدوج كلها مميزة، فيكون المجموع 8.",
+        "لكل موضع نختار شخصاً مختلفاً، وعدد الخيارات يتناقص من 8 إلى 1.",
+        "العدد 8!=40320."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20b",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "ما احتمال جلوس شخصين معينين في المكانين المزدوجين بأي ترتيب؟",
+      "answer": "1/28",
+      "steps": [
+        "الشخصان في المكانين المزدوجين يمثلان زوجاً غير مرتب.",
+        "كل زوج من الأشخاص الثمانية متساوي الاحتمال، وعدد الأزواج C(8,2)=28.",
+        "زوج واحد هو المطلوب، فالاحتمال 1/28."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.combination_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20c",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "في الدوارة ذات 8 أماكن المميزة ما احتمال أن يجلس شخص معين على المقعد الفردي الثابت؟",
+      "answer": "1/8",
+      "steps": [
+        "هناك ثمانية مواضع مميزة متساوية الاحتمال للشخص المحدد.",
+        "المقعد الفردي الثابت هو موضع واحد فقط من الثمانية.",
+        "P=1/8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "في لغز رموز مجرد: الرمز يتكون من A ثم واحد من B,C ثم واحد من D,E,F ثم 0 ثم رقمين 0…9. كم رمزاً؟",
+      "answer": "600",
+      "steps": [
+        "الموضعان الثابتان A و0 يعطيان خياراً واحداً لكل منهما.",
+        "الموضع الثاني له خياران والثالث ثلاثة، ولكل خانة رقمية أخيرة 10 خيارات.",
+        "عدد الرموز 1×2×3×1×10×10=600."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22a",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "عدد جميع تبديلات الأرقام 2،3،8 ثم احسب متوسط قيمها.",
+      "answer": "238،283،328،382،823،832؛ المتوسط 481؛ المتوسط/37=13",
+      "steps": [
+        "نرتب الأرقام المختلفة 2،3،8؛ عدد التباديل 3!=6، وهي 238،283،328،382،823،832.",
+        "المجموع 2886؛ المتوسط 2886/6=481.",
+        "481/37=13، وهو مجموع الأرقام 2+3+8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22b",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "كوّن جدول التباديل ومتوسطها ومتوسطها/37 للمجموعات (1,2,3)،(0,4,5)،(2,2,7)،(6,6,6).",
+      "answer": "123،132،213،231،312،321؛ المتوسط 222؛ المتوسط/37=6 | 45،54،405،450،504،540؛ المتوسط 333؛ المتوسط/37=9 | 227،272،722؛ المتوسط 407؛ المتوسط/37=11 | 666؛ المتوسط 666؛ المتوسط/37=18",
+      "steps": [
+        "للمجموعة (1,2,3) ستة ترتيبات متوسطها 222؛ ولـ(0,4,5) ستة، ونعد 045 و054 كقيم 45 و54، فيكون المتوسط 333.",
+        "لـ(2,2,7) ثلاثة ترتيبات مميزة 227،272،722 ومتوسطها 407؛ ولـ(6,6,6) ترتيب واحد 666.",
+        "نقسم المتوسطات على 37 فنحصل على 6،9،11،18، وهي مجاميع الأرقام في كل مجموعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22c",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "ما العلاقة بين المتوسط/37 ومجموع الأرقام الثلاثة؟",
+      "answer": "المتوسط/37 يساوي مجموع الأرقام.",
+      "steps": [
+        "بسبب التناظر، يظهر كل رقم (مع مراعاة تكراره) بالتواتر نفسه في كل موضع.",
+        "متوسط قيمة الرقم في كل خانة (x+y+z)/3؛ أوزان الخانات 100،10،1.",
+        "متوسط الأعداد =111(x+y+z)/3=37(x+y+z)، وقسمته على 37 تعطي مجموع الأرقام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22d",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "اشتق متوسط جميع التباديل المميزة للأرقام x,y,z بما فيها الأصفار في البداية.",
+      "answer": "A=37(x+y+z)",
+      "steps": [
+        "حتى عند وجود تكرار أو صفر أولاً، تبديل مواضع الخانات يطابق الترتيبات المميزة واحداً بواحد.",
+        "لذلك متوسط الرقم في كل خانة يساوي (x+y+z)/3.",
+        "بجمع المتوسطات الموزونة: A=(100+10+1)(x+y+z)/3=37(x+y+z)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "من 30 مشاركاً، 12 ينتمون للفئة A. اختير 4 فائزين دون ترتيب. ما احتمال أن يكون الأربعة من A؟",
+      "answer": "11/609",
+      "steps": [
+        "عدد مجموعات الفائزين المتساوية الاحتمال C(30,4)=27405.",
+        "عدد المجموعات التي يكون جميع أفرادها من A هو C(12,4)=495.",
+        "P=495/27405=11/609."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.combination_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "برهن P(n,r)=r!C(n,r) حيث 0≤r≤n.",
+      "answer": "كل مجموعة غير مرتبة من r عناصر تقابل r! ترتيبات؛ أو عوض الصيغ العاملية.",
+      "steps": [
+        "نختار أولاً r عناصر دون ترتيب من n: عدد المجموعات C(n,r).",
+        "كل مجموعة من r عناصر مختلفة يمكن ترتيبها داخلياً بـr! طريقة.",
+        "بمبدأ الضرب P(n,r)=r!C(n,r)؛ وتصح الصيغة عند r=0 لأن 0!=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "ابتكر تجربة احتمال نتيجة معينة فيها 1/C(9,3).",
+      "answer": "سحب 3 من 9 بطاقات مختلفة بلا ترتيب؛ مجموعة محددة من ثلاث.",
+      "steps": [
+        "نضع 9 بطاقات مختلفة ونسحب 3 عشوائياً دون إعادة، ولا نهتم بترتيبها.",
+        "هناك C(9,3)=84 مجموعة متساوية الاحتمال.",
+        "نحدد مجموعة واحدة قبل السحب؛ احتمالها 1/C(9,3)=1/84."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "متى P(n,r)=C(n,r) للأعداد الصحيحة 0≤r≤n؟",
+      "answer": "عند r=0 أو r=1 فقط.",
+      "steps": [
+        "من P(n,r)=r!C(n,r)، ومع 0≤r≤n يكون C(n,r)>0.",
+        "المساواة تتطلب r!=1 بعد القسمة على التوافيق.",
+        "0!=1 و1!=1؛ أما r≥2 فيكون r!≥2، لذا الحل r=0 أو1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "برهن C(n,r)=C(n,n−r).",
+      "answer": "الصيغتان لهما المقام r!(n−r)!؛ اختيار العناصر يكافئ استبعاد الباقي.",
+      "steps": [
+        "C(n,r)=n!/[r!(n−r)!].",
+        "C(n,n−r)=n!/[(n−r)!r!]، لأن n−(n−r)=r.",
+        "المقامات متساوية؛ واختيار r عناصر يكافئ استبعاد n−r عنصراً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "قارن التباديل والتوافيق.",
+      "answer": "كلاهما اختيار دون إعادة من عناصر مختلفة؛ التباديل تميز الترتيب، والتوافيق لا تميزه.",
+      "steps": [
+        "كلاهما يعد اختيارات r عناصر مختلفة من n دون إعادة.",
+        "في التباديل نميز الترتيب، مثل تعيين رئيس ونائب؛ وفي التوافيق نختار مجموعة، مثل عضوين.",
+        "كل مجموعة من r عناصر تقابل r! ترتيبات، لذلك P(n,r)=r!C(n,r)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "من 5 أشخاص بينهم فتاتان، رتب الجميع عشوائياً في صف. ما احتمال أن تقف الفتاتان عند الطرفين؟",
+      "answer": "1/10",
+      "steps": [
+        "عدد ترتيبات الأشخاص الخمسة في صف هو 5!=120.",
+        "نرتب الفتاتين في الطرفين بطريقتين، والثلاثة الباقين في الوسط بـ3!=6 طرق.",
+        "الاحتمال 2!×3!/5!=12/120=1/10."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.combination_probability"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "رتبت البطاقات ذات الرموز A،S،S،E،S،S عشوائياً. ما احتمال ظهور الترتيب ASSESS تحديداً؟",
+      "answer": "1/30",
+      "steps": [
+        "عدد البطاقات 6؛ تكرارات الرموز A:1، S:4، E:1.",
+        "نقسم 6! على مضاريب تكرارات الرموز المتطابقة: 6!/(1!×4!×1!)=30 ترتيبا مميزاً.",
+        "جميع الترتيبات المميزة متساوية الاحتمال؛ ترتيب واحد مطلوب، P=1/30."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u03.l07.review_multiset_permutation"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "يباع منتج بسعر 2 درهم وتكاليف ثابتة 70 درهماً. كم وحدة تحقق ربحاً لا يقل عن 250 درهماً؟",
+      "answer": "160",
+      "steps": [
+        "الإيراد 2n درهم والتكلفة الثابتة 70، وفق النموذج دون تكاليف أخرى.",
+        "الربح 2n−70؛ نطلب 2n−70≥250، أي 2n≥320.",
+        "n≥160؛ أقل عدد صحيح من الوحدات 160."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "إذا 12:8=(1/2):x، جد x.",
+      "answer": "1/3",
+      "steps": [
+        "نكتب التناسب 12/8=(1/2)/x، حيث x≠0.",
+        "بالضرب التبادلي 12x=8×(1/2)=4.",
+        "x=4/12=1/3؛ التناسب يتحقق."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "معطف بخمسة مقاسات وثلاثة ألوان، كم اختياراً؟",
+      "answer": "15",
+      "steps": [
+        "نختار مقاساً من خمسة مقاسات.",
+        "لكل مقاس ثلاثة ألوان متاحة.",
+        "بمبدأ الضرب 5×3=15 اختياراً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "منشوران متشابهان ومساحتا سطحيهما 100 و225. ما نسبة الارتفاعين؟",
+      "answer": "2:3",
+      "steps": [
+        "في المجسمات المتشابهة تكون نسبة المساحات مربع نسبة الأطوال المناظرة.",
+        "نسبة المساحتين 100/225=4/9.",
+        "نأخذ الجذر الموجب: نسبة الارتفاعين √(4/9)=2/3، أي 2:3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "وتران متقاطعان داخل دائرة؛ قطعتا الأول 4 و6 والثاني 8 وx.",
+      "answer": "3",
+      "steps": [
+        "عند تقاطع وترين داخل دائرة تتساوى حاصل ضرب قطعتَي كل وتر.",
+        "نكتب 4×6=8x، أي 24=8x.",
+        "x=24/8=3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "وتران متقاطعان داخل دائرة؛ قطعتا الأول 3 و12 والثاني x وx.",
+      "answer": "6",
+      "steps": [
+        "حاصل ضرب قطعتَي الوتر الأول 3×12=36.",
+        "في الوتر الثاني القطعتان x وx، إذن x²=36.",
+        "لأن x طول موجب نأخذ x=6 ونرفض −6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "وتران متقاطعان داخل دائرة؛ قطعتا الأول 5 و8 والثاني 10 وx.",
+      "answer": "4",
+      "steps": [
+        "نطبق نظرية الوترين المتقاطعين: 5×8=10x.",
+        "40=10x.",
+        "x=40/10=4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "على خط الأعداد A=−7,B=−3,C=−1,D=2,E=5,F=6، جد المسافة DF.",
+      "answer": "4",
+      "steps": [
+        "إحداثيا النقطتين D=2 وF=6.",
+        "المسافة على خط الأعداد هي القيمة المطلقة للفرق: |6−(2).|",
+        "الفرق 4؛ قيمته المطلقة 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "على خط الأعداد A=−7,B=−3,C=−1,D=2,E=5,F=6، جد المسافة AE.",
+      "answer": "12",
+      "steps": [
+        "إحداثيا النقطتين A=-7 وE=5.",
+        "المسافة على خط الأعداد هي القيمة المطلقة للفرق: |5−(-7).|",
+        "الفرق 12؛ قيمته المطلقة 12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "على خط الأعداد A=−7,B=−3,C=−1,D=2,E=5,F=6، جد المسافة EF.",
+      "answer": "1",
+      "steps": [
+        "إحداثيا النقطتين E=5 وF=6.",
+        "المسافة على خط الأعداد هي القيمة المطلقة للفرق: |6−(5).|",
+        "الفرق 1؛ قيمته المطلقة 1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "على خط الأعداد A=−7,B=−3,C=−1,D=2,E=5,F=6، جد المسافة BD.",
+      "answer": "5",
+      "steps": [
+        "إحداثيا النقطتين B=-3 وD=2.",
+        "المسافة على خط الأعداد هي القيمة المطلقة للفرق: |2−(-3).|",
+        "الفرق 5؛ قيمته المطلقة 5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "على خط الأعداد A=−7,B=−3,C=−1,D=2,E=5,F=6، جد المسافة AC.",
+      "answer": "6",
+      "steps": [
+        "إحداثيا النقطتين A=-7 وC=-1.",
+        "المسافة على خط الأعداد هي القيمة المطلقة للفرق: |-1−(-7).|",
+        "الفرق 6؛ قيمته المطلقة 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "على خط الأعداد A=−7,B=−3,C=−1,D=2,E=5,F=6، جد المسافة CF.",
+      "answer": "7",
+      "steps": [
+        "إحداثيا النقطتين C=-1 وF=6.",
+        "المسافة على خط الأعداد هي القيمة المطلقة للفرق: |6−(-1).|",
+        "الفرق 7؛ قيمته المطلقة 7."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 168,
+      "printedPage": 155,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "كم طريقة لاختيار رئيس ونائب من 7 أشخاص؟",
+      "answer": "42",
+      "steps": [
+        "الرئيس له 7 خيارات.",
+        "بعد اختياره يبقى 6 خيارات للنائب؛ المنصبان مختلفان.",
+        "عدد الطرق 7×6=42."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.permutations_two_positions"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 171,
+      "printedPage": 158,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "كم طريقة لاختيار عضوين من 7 دون ترتيب؟",
+      "answer": "21",
+      "steps": [
+        "نختار عضوين من 7 دون ترتيب.",
+        "الأزواج المرتبة عددها 7×6=42، لكن كل زوج غير مرتب يظهر مرتين.",
+        "42/2=21."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g10.general.u16.l02.combinations_two_members"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 170,
+      "printedPage": 157,
+      "topic": "التباديل والتوافيق والاحتمال",
+      "prompt": "ستة أشخاص في دائرة عشوائياً؛ ما احتمال تجاور اثنين معينين؟",
+      "answer": "2/5",
+      "steps": [
+        "نثبت أحد الشخصين على الدائرة.",
+        "للشخص الآخر خمسة مواضع نسبية متساوية الاحتمال، منها موضعان مجاوران.",
+        "الاحتمال 2/5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u17.l02.circular_permutation_probability"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "T1",
+      "physicalPage": 167,
+      "printedPage": 154,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 167,
+      "printedPage": 154,
+      "item": "G1",
+      "group": "G1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 168,
+      "printedPage": 155,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 168,
+      "printedPage": 155,
+      "item": "G2a",
+      "group": "G2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 168,
+      "printedPage": 155,
+      "item": "G2b",
+      "group": "G2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 169,
+      "printedPage": 156,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 169,
+      "printedPage": 156,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 170,
+      "printedPage": 157,
+      "item": "E4a",
+      "group": "E4a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 170,
+      "printedPage": 157,
+      "item": "E4b",
+      "group": "E4b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 171,
+      "printedPage": 158,
+      "item": "G4a",
+      "group": "G4a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 171,
+      "printedPage": 158,
+      "item": "G4b",
+      "group": "G4b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 171,
+      "printedPage": 158,
+      "item": "E5",
+      "group": "E5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 171,
+      "printedPage": 158,
+      "item": "G5",
+      "group": "G5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q4a",
+      "group": "Q4a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q4b",
+      "group": "Q4b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q8a",
+      "group": "Q8a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 172,
+      "printedPage": 159,
+      "item": "Q8b",
+      "group": "Q8b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q17a",
+      "group": "Q17a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q17b",
+      "group": "Q17b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q17c",
+      "group": "Q17c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q17d",
+      "group": "Q17d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q19a",
+      "group": "Q19a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 173,
+      "printedPage": 160,
+      "item": "Q19b",
+      "group": "Q19b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q20a",
+      "group": "Q20a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q20b",
+      "group": "Q20b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q20c",
+      "group": "Q20c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q22a",
+      "group": "Q22a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q22b",
+      "group": "Q22b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q22c",
+      "group": "Q22c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q22d",
+      "group": "Q22d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 174,
+      "printedPage": 161,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 175,
+      "printedPage": 162,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": null,
+      "physicalPage": 168,
+      "printedPage": 155,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 171,
+      "printedPage": 158,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 170,
+      "printedPage": 157,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "G5",
+      "expected": "ثماني نقاط على محيط مربع؛ ثلاث نقاط على كل ضلع.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "Q38–43",
+      "expected": "خط أعداد للمسافات.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-111-T1-167-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 167,
+        "printedPage": 154
+      },
+      "expectedMathematics": "المضروب",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-111-T1-168-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 168,
+        "printedPage": 155
+      },
+      "expectedMathematics": "التباديل",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-111-T1-169-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 169,
+        "printedPage": 156
+      },
+      "expectedMathematics": "التباديل مع عناصر مكررة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-111-T1-170-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 170,
+        "printedPage": 157
+      },
+      "expectedMathematics": "التباديل الدائرية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-111-T1-171-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 171,
+        "printedPage": 158
+      },
+      "expectedMathematics": "التوافيق",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-111-T1-171-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 171,
+        "printedPage": 158
+      },
+      "expectedMathematics": "الاحتمال",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-111-T1-174-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 174,
+        "printedPage": 161
+      },
+      "expectedMathematics": "القيود والعلاقات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l02-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "—",
+      "applied": "T1:3-2 (ص PDF 167)"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index T1 PDF167, direct visual review PDF167–175."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "T1"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l02-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "d7800d7593c3df734911af94d11cf5eebbf0cb561f0d430ffbbe68f9607e7ff1",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}

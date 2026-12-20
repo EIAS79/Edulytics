@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:11:06",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G3",
+      "file": "03 عام.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/03 عام.pdf",
+      "sha256": "7a2c15aaa321b393d8fff728d0f8f3103c433efbcb508ec9f822af66ac94b51e",
+      "edition": "2019–2020",
+      "start": 71,
+      "count": 10,
+      "printedStart": 628,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    },
+    {
+      "book": "G4",
+      "file": "03-1.pdf",
+      "location": "Grade_11/01_Student_Books/03-1.pdf",
+      "sha256": "f7c0fd2343bb8106dbf57e705356dfac2bdc05f0ab3420f161088e39fe59cb29",
+      "edition": "edition pending cover review",
+      "start": 53,
+      "count": 10,
+      "printedStart": 580,
+      "review": "DIRECT_LOCAL_TEXT_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment."
+  ],
+  "indexCode": "G11-073",
+  "stageA": "DIRECT_INDEXED_BODY_AND_RELATED_REVIEW_AUTHORING_RECONCILIATION",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_CANONICAL_SYNC; B_RUNTIME_UNVERIFIED",
+  "stageC": "5_CANDIDATE_FAMILIES; 138_BOUNDED_COMPANIONS; 50_TEACHER_REVIEW; TESTS_WRITTEN_NOT_RUN",
+  "sourceCounts": {
+    "primaryBooksConfirmed": 9,
+    "primaryBodySources": 1,
+    "supplementaryBodySources": 1,
+    "sourceParentLocationsRecorded": 144,
+    "sourceLearningActionsRecorded": 188,
+    "candidateExactCompanionActions": 138,
+    "explicitTeacherReviewActions": 50,
+    "nativeWorkedExamples": 75,
+    "nativeVisualEntries": 23,
+    "instructionalConceptCrosswalkEntries": 18,
+    "originalCooldownItems": 3
+  },
+  "sourceScope": "Local G3 PDF71–80 visual review and G4 PDF53–62 text review; chapter review and test G3 PDF85–86. Original scale, negative/positive dilation, arbitrary center, lengths, area, applications, lab and cumulative review; tests written not run.",
+  "firstIncompleteLessonOrdinal": 74,
+  "nextEligibleLessonOrdinal": 74,
+  "productionRouting": false,
+  "closureScope": "INSPECTED_SOURCE_AUTHORING_ONLY",
+  "authoringEvidence": {
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-073-content-draft.json",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u11-l06-ar.rich-lesson-v2.json",
+    "nativeRichV2Candidate": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-073-native-rich-v2-candidate.json",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-073-source-elements.json",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-073-teacher-rubric.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-073-stage-c-exact-contract.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-073-source-evidence.md",
+    "canonicalBodySha256": "e1e4b6cc69583cedfaf26616da070d4fdf49d2f06b91e4d7b4af29ebe0a3b259",
+    "tests": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson073DilationTests.cs"
+    ]
+  },
+  "startUtc": "2026-12-05T13:05:10.611054+00:00",
+  "endUtc": "2026-12-05T13:05:10.726766+00:00",
+  "timingNote": "Authoring script start/end only; local source reading preceded script."
+}

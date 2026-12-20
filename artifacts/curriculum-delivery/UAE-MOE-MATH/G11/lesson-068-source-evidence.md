@@ -1,0 +1,5 @@
+# G11-068 source evidence
+
+Direct local review: G3 PDF22–30 and G4 PDF4–12; G3/G4 next-lesson cumulative reflection Q40–43 and unit guide/test reflection entries. Original coordinate examples and diagrams; source-equivalent review pending independent Stage D.
+
+{"primaryBooksConfirmed": 9, "primaryBodySources": 1, "supplementaryBodySources": 1, "sourceParentLocationsRecorded": 174, "sourceLearningActionsRecorded": 250, "candidateExactCompanionActions": 174, "explicitTeacherReviewActions": 76, "nativeWorkedExamples": 90, "nativeVisualEntries": 44, "instructionalConceptCrosswalkEntries": 12, "originalCooldownItems": 3}. Canonical SHA256 b23b9efe4646625bc51543c8463cc474a3991f8b9af6329d2faf9e1235ab96eb. Status READY_FOR_STAGE_D. B_RUNTIME_UNVERIFIED: run Stage D written tests, exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow. Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage. Teacher guide unavailable; three original skill-aligned cooldowns. No CI, merge, production routing or deployment.

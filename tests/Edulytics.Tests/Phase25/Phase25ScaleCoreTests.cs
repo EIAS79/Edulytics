@@ -244,7 +244,7 @@ public sealed class Phase25ScaleCoreTests
             StringComparison.Ordinal);
 
         Assert.Contains(
-            "10.0.11",
+            "10.0.15",
             project,
             StringComparison.Ordinal);
     }

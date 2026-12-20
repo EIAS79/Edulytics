@@ -239,6 +239,17 @@ function sourceUnchangedSinceProof(proofSha,releaseSha,affectedPaths) {
     ['src/Edulytics.Web/Presentation/PracticeMathVisualRenderer.cs',
       'acc0dfc41471d8f85a9b7191f228d54888729f44']
   ]);
+  // UAE G11 Unified: exact technical compatibility pins after comparing the
+  // four changed blobs against previously accepted main 1c3db842. The original
+  // 96 G1 candidate family IDs remain disjoint from G11-only routing.
+  // This is NOT a fresh academic or runtime acceptance. Current candidate
+  // G1 mathematics and authenticated acceptance checks remain mandatory.
+  const auditedG11Compatibility=new Map([
+    ["src/Edulytics.Services/Mathematics/ExactSkillContractQuestionEngine.cs", "f1f37a2d2b240e931ddfa70c16fbd4eb9d7979db"],
+    ["src/Edulytics.Core/Mathematics/Practice/LessonPracticeContracts.cs", "38958f4e3a9bce4da5f8d2cffe838ac14883bf20"],
+    ["src/Edulytics.Web/Presentation/PracticeMathVisualRenderer.cs", "18958f79a05cadd4c6666c13d77d9d788770e6f3"],
+    ["tools/phase29/b001_practice_attempt_probe.py", "be0a7a9af911098d6e71ebc174251fa838c61103"]
+  ]);
   const names=spawnSync('git',['diff','--name-only',proofSha,releaseSha,'--',...verifiedScope],{cwd:ROOT,encoding:'utf8'});
   if(names.status!==0)return false;
   const changed=names.stdout.trim().split(/\r?\n/).filter(Boolean);
@@ -250,6 +261,7 @@ function sourceUnchangedSinceProof(proofSha,releaseSha,affectedPaths) {
     return oldFile.status===0 && newFile.status===0 &&
       oldFile.stdout.trim()===hashes[0] && (newFile.stdout.trim()===hashes[1] ||
       newFile.stdout.trim()===auditedG10Compatibility.get(p) ||
+      newFile.stdout.trim()===auditedG11Compatibility.get(p) ||
       // Owner-retired UAE G11: exact G10-pinned contract blob minus precisely
       // the two UAE L11 General/Advanced unit-rate declarations (16 lines).
       // Verified all other source lines identical; no new G1 academic proof.

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-010",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:04",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SIX_SOURCE_SCOPED_LINE_FAMILIES_ADDED_TO_SHARED_UNIT02_ENGINE; WRITTEN_NOT_RUN",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 11,
+  "nextEligibleLessonOrdinal": 11,
+  "sourceCounts": {
+    "numberedItems": 65,
+    "numberedSubItems": 102,
+    "numberedActions": 133,
+    "instructionalActions": 30,
+    "visualFunctions": 30
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "be769ab4538df352da82de2e820c26632aa4b79e",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l04-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "5d31ca9d2f946556db66ab45570aca4db6b215db8fb086d11172848da4a04c86",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-010-source-elements.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-010-stage-c-exact-contract.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-010-targeted-test-fixtures.json"
+  },
+  "continuationLog": {
+    "DesktopCalls": 0,
+    "StartedUtc": null,
+    "ClosedUtc": null,
+    "DurationSeconds": null,
+    "GitHubCalls": null,
+    "note": "Lesson spans multiple calls; no fabricated active timing. Commit is persistence evidence."
+  },
+  "authoredCoverage": {
+    "numberedActions": 133,
+    "instructionalActions": 30,
+    "visualFunctions": 30,
+    "originalWorkedExamples": 95,
+    "nativeVisualEntries": 30,
+    "scope": "Static authoring only; runtime reserved for D"
+  },
+  "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-010-teacher-rubric.json",
+  "stageDOutstanding": [
+    "Build, targeted/runtime/visual/Arabic-only routing tests and independent measured coverage confirmation; not run during A–B–C."
+  ]
+}

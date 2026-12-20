@@ -1,0 +1,106 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:06",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u17.l06.conditional_table_probability"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u17.l06.conditional_table_probability",
+      "skillId": "probability.events.independence_conditional",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-115-T1-201-E4-ACTION-1",
+        "G11-115-T1-201-G4-ACTION-1",
+        "G11-115-T1-202-Q5-ACTION-1",
+        "G11-115-T1-203-Q14-ACTION-1",
+        "G11-115-T1-203-Q15-ACTION-1",
+        "G11-115-T1-203-Q17-ACTION-1",
+        "G11-115-T1-203-Q18-ACTION-1",
+        "G11-115-T1-203-Q19-ACTION-1",
+        "G11-115-T1-203-Q22b-ACTION-1",
+        "G11-115-T1-206-LAB3-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u16.l06.dependent_without_replacement",
+    "uae.g10.general.u16.l06.independent_two_events"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u16.l06.dependent_without_replacement",
+      "sourceActionIds": [
+        "G11-115-T1-200-E3-ACTION-1",
+        "G11-115-T1-200-G3-ACTION-1",
+        "G11-115-T1-202-Q4-ACTION-1",
+        "G11-115-T1-202-Q7-ACTION-1",
+        "G11-115-T1-202-Q8-ACTION-1",
+        "G11-115-T1-202-Q11-ACTION-1",
+        "G11-115-T1-202-Q13-ACTION-1",
+        "G11-115-T1-204-Q30-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u16.l06.independent_two_events",
+      "sourceActionIds": [
+        "G11-115-T1-199-E2-ACTION-1",
+        "G11-115-T1-199-G2a-ACTION-1",
+        "G11-115-T1-199-G2b-ACTION-1",
+        "G11-115-T1-202-Q3-ACTION-1",
+        "G11-115-T1-202-Q6-ACTION-1",
+        "G11-115-T1-202-Q9-ACTION-1",
+        "G11-115-T1-202-Q10-ACTION-1",
+        "G11-115-T1-202-Q12-ACTION-1",
+        "G11-115-T1-203-Q21b-ACTION-1",
+        "G11-115-T1-204-Q28-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u16.l06.dependent_without_replacement",
+    "uae.g10.general.u16.l06.independent_two_events",
+    "uae.g11.unified.u17.l06.conditional_table_probability"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson115SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-115-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-115-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u17-l06-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

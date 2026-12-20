@@ -1,0 +1,48 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:02",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedNthRootTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "three-family-contracts",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedNthRootTests.cs",
+      "detail": "21 modes, correct/wrong values, slot length, malformed responses, invalid parameter and Arabic digits."
+    },
+    {
+      "id": "goldens",
+      "cases": [
+        {
+          "group": "Q59",
+          "expected": "Both expressions equivalent"
+        },
+        {
+          "group": "Q60",
+          "expected": "xy=0 and x+y≥0"
+        },
+        {
+          "group": "Q62",
+          "expected": "(-∞,-1)∪(0,1)"
+        },
+        {
+          "group": "Q68",
+          "expected": "3/4"
+        },
+        {
+          "group": "MID30",
+          "expected": "r=7"
+        },
+        {
+          "group": "COOLDOWN",
+          "expected": "2|x|; -2.714"
+        }
+      ]
+    },
+    {
+      "id": "native-visual-and-practice",
+      "detail": "Check root graphs, inverse restriction, original tables and diagrams; exact lesson identity, Arabic RTL, no answer leakage in question-only practice; Stage D pending."
+    }
+  ],
+  "remaining": []
+}

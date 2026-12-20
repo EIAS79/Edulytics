@@ -1,0 +1,65 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:07",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalZeroTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "two-family-contracts",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalZeroTests.cs",
+      "detail": "21 bounded modes, fixed-seed, correct/incorrect/malformed/slot-count/invalid parameter/Arabic digits."
+    },
+    {
+      "id": "none-versus-zero",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalZeroTests.cs",
+      "detail": "No rational roots must not accept zero; zero-root polynomial must include zero."
+    },
+    {
+      "id": "goldens",
+      "cases": [
+        {
+          "group": "Q3",
+          "expected": "x=4; base legs 4,7 and height15; V=70"
+        },
+        {
+          "group": "Q18",
+          "expected": "x=3 or12; x=27 outside domain; V(9)=5184"
+        },
+        {
+          "group": "Q39",
+          "expected": "x=2; V=2112"
+        },
+        {
+          "group": "Q41",
+          "expected": "r=4, h=8"
+        },
+        {
+          "group": "Q43",
+          "expected": "2014; outside-period prediction not established"
+        },
+        {
+          "group": "Q50",
+          "expected": "c=(b²−1)/4 for real roots"
+        },
+        {
+          "group": "Q63",
+          "expected": "210 ordered places"
+        },
+        {
+          "group": "Q54",
+          "expected": "n=144"
+        }
+      ]
+    },
+    {
+      "id": "ExactSourceLessonIdentity-WrongPathway-EnglishFallbackRejected",
+      "detail": "Check UAE-MOE-MATH G11 Unified ar/RTL exact PED:UAE-MOE-MATH:L11:UNIFIED:04:07; wrong grade/pathway/English fallback rejected. Stage D pending."
+    },
+    {
+      "id": "NoAnswerLeak-visual-alignment",
+      "detail": "Check question-only view; candidate test tables are worked solutions and must not expose answers to practice items. Check original diagrams, line graphs, and physical units. Stage D pending."
+    }
+  ],
+  "remaining": []
+}

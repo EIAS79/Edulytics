@@ -17,8 +17,10 @@ public sealed class UaeG9GeneralFirstPartyScopeReleaseTests
         var uae = Assert.Single(MathematicsCurriculumPackRegistry.All,
             x => x.Code == MathematicsCurriculumPackRegistry.UaeCode);
 
-        Assert.Equal(15, uae.Levels.Count);
-        Assert.DoesNotContain(uae.Levels, x => x.LogicalLevel == 11);
+        Assert.Equal(16, uae.Levels.Count);
+        Assert.Equal(15, uae.Levels.Count(x => x.LogicalLevel != 11));
+        var grade11 = Assert.Single(uae.Levels, x => x.LogicalLevel == 11);
+        Assert.Equal("Unified", grade11.Pathway);
         Assert.Contains(uae.Levels, x =>
             x.LogicalLevel == 9 && x.Pathway == "General");
         Assert.DoesNotContain(uae.Levels, x =>

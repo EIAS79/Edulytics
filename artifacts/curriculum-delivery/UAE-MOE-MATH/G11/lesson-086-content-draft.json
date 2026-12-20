@@ -1,0 +1,3983 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:05",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 37,
+      "count": 7,
+      "printedStart": 364,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-086",
+  "title": "تحديد القطوع المخروطية",
+  "sections": [
+    {
+      "title": "القطوع المخروطية",
+      "explanation": "تنتج عن تقاطع مستوى مع مخروط مزدوج؛ الدائرة والناقص والمكافئ والزائد هي الأنواع غير المنحلة.",
+      "example": "المستوى القاطع لفرعي المخروط يعطي قطعاً زائداً غير منحل."
+    },
+    {
+      "title": "الصيغة القياسية",
+      "explanation": "عندما لا يوجد حد xy، اجمع الحدود وأكمل المربعين. الدائرة والناقص مجموع مربعين، والزائد فرق مربعين، والمكافئ حد تربيعي واحد ومتغير خطي مستقل.",
+      "example": "x²+4y²=16 ⇒ x²/16+y²/4=1."
+    },
+    {
+      "title": "المميز",
+      "explanation": "يعتمد نوع الجزء التربيعي على Δ=B²−4AC. لقطع حقيقي غير منحل: الموجب زائد، والصفر مكافئ، والسالب ناقص، أو دائرة إذا A=C وB=0.",
+      "example": "A=1,B=3,C=1 ⇒ Δ=5، زائد غير منحل عند تحقق الشرط."
+    },
+    {
+      "title": "الدوران",
+      "explanation": "الحد المختلط Bxy غير الصفري يدل على أن المحاور الرئيسية ليست المحورين الأصليين، باستثناء حالات منحلّة خاصة. المميز ثابت الإشارة عند الدوران.",
+      "example": "x²+xy+y²=1 قطع ناقص مدور."
+    },
+    {
+      "title": "القطوع المنحلة",
+      "explanation": "لا يضمن المميز وحده وجود منحنى غير منحل. افحص المعادلة بعد التحويل: قد تنتج نقطة أو مستقيمان أو مجموعة فارغة.",
+      "example": "x²+y²=−1 لا حلول حقيقية."
+    },
+    {
+      "title": "التطبيق والرسم",
+      "explanation": "حدد النوع والاتجاه والمركز أو الرأس، ثم اختر النقاط المميزة وخطي التقارب عند الحاجة.",
+      "example": "y=−x²+4 له رأس (0,4)."
+    },
+    {
+      "title": "مختبر الرسم",
+      "explanation": "لعلاقة أفقية حل المتغير المربع إلى فرعين إن أمكن؛ قارن الرسم بالصيغة القياسية والمجال.",
+      "example": "صفرا دالة تربيعية r,s يعطيان y=a(x−r)(x−s)."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 37,
+      "printedPage": 364,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (9)x²+(-16)y²+(-54)x+(0)y+(-63)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(3))²/16−(y−(0))²/9=1؛ قطع زائد",
+      "steps": [
+        "أكمل المربعين: h=−(-54)/(2×9)=3، k=−(0)/(2×-16)=0.",
+        "بعد نقل الثوابت: (9)(x−(3))²+(-16)(y−(0))²=144؛ بالقسمة على 144 نحصل على (x−(3))²/16−(y−(0))²/9=1.",
+        "الحد الموجب x² يحدد اتجاه المحور القاطع؛ نصفه √16، ونصف المحور المرافق √9؛ ارسم الفرعين وخطي التقارب حول (3,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1",
+      "physicalPage": 37,
+      "printedPage": 364,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (9)x²+(25)y²+(-36)x+(150)y+(36)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(2))²/25+(y−(-3))²/9=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(-36)/(2×9)=2، k=−(150)/(2×25)=-3.",
+        "بعد نقل الثوابت: (9)(x−(2))²+(25)(y−(-3))²=225؛ بالقسمة على 225 نحصل على (x−(2))²/25+(y−(-3))²/9=1.",
+        "المقامات الموجبة 25 و9 تعطي نصفي المحور √25 أفقياً و√9 رأسياً؛ ارسم الناقص حول (2,-3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2a",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-72)x+(104)y+(16)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=73، B=−72، C=52.",
+        "Δ = B²−4AC = (−72)²−4(73)(52) = 5184 − (15184) = −10000.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "E2b",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(230)x+(-160)y+(-231)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=−55، B=120، C=−20.",
+        "Δ = B²−4AC = (120)²−4(−55)(−20) = 14400 − (4400) = 10000.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "E2c",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(-4)x+(1)y+(5)=0.",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=0.",
+        "Δ = B²−4AC = (0)²−4(1)(0) = 0 − (0) = 0.",
+        "بما أن القطع غير منحل وΔ صفر.",
+        "التصنيف: قطع مكافئ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(120)x+(-40)y+(-56)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=−55، B=120، C=−20.",
+        "Δ = B²−4AC = (120)²−4(−55)(−20) = 14400 − (4400) = 10000.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(230)x+(-160)y+(-231)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=−55، B=120، C=−20.",
+        "Δ = B²−4AC = (120)²−4(−55)(−20) = 14400 − (4400) = 10000.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "G2C",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-364)x+(248)y+(452)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=73، B=−72، C=52.",
+        "Δ = B²−4AC = (−72)²−4(73)(52) = 5184 − (15184) = −10000.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (16)x²+(9)y²+(32)x+(-18)y+(-119)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(y−(1))²/16+(x−(-1))²/9=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(32)/(2×16)=-1، k=−(-18)/(2×9)=1.",
+        "بعد نقل الثوابت: (16)(x−(-1))²+(9)(y−(1))²=144؛ بالقسمة على 144 نحصل على (y−(1))²/16+(x−(-1))²/9=1.",
+        "المقامات الموجبة 9 و16 تعطي نصفي المحور √9 أفقياً و√16 رأسياً؛ ارسم الناقص حول (-1,1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (1)x²+(1)y²+(0)x+(0)y+(-16)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(0))²+(y−(0))²=16؛ دائرة",
+      "steps": [
+        "أكمل المربعين باستعمال h=−D/(2A)=0 وk=−E/(2C)=0.",
+        "(1)(x−(0))²+(1)(y−(0))²=16؛ اقسم على 1 لتحصل على (x−(0))²+(y−(0))²=16.",
+        "المركز (0,0)، ونصف القطر √16؛ ارسم دائرة، والمميز -4<0 مع A=C."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (-16)x²+(9)y²+(32)x+(18)y+(-151)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(y−(-1))²/16−(x−(1))²/9=1؛ قطع زائد",
+      "steps": [
+        "أكمل المربعين: h=−(32)/(2×-16)=1، k=−(18)/(2×9)=-1.",
+        "بعد نقل الثوابت: (-16)(x−(1))²+(9)(y−(-1))²=144؛ بالقسمة على 144 نحصل على (y−(-1))²/16−(x−(1))²/9=1.",
+        "الحد الموجب y² يحدد اتجاه المحور القاطع؛ نصفه √16، ونصف المحور المرافق √9؛ ارسم الفرعين وخطي التقارب حول (1,-1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (0)x²+(16)y²+(-1)x+(64)y+(66)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "x=(16)(y−(-2))²+(2)؛ قطع مكافئ",
+      "steps": [
+        "أكمل مربع y عند k=−(64)/(2×16)=-2.",
+        "(16)(y−(-2))²+(-1)x=-2؛ اعزل x لتجد x=(16)(y−(-2))²+(2).",
+        "الرأس (2,-2)، والمحور y=-2، ويفتح يميناً؛ المميز صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(-2)x+(8)y+(-31)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=4.",
+        "Δ = B²−4AC = (0)²−4(1)(4) = 0 − (16) = −16.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(-4)y²+(-4)x+(-8)y+(-36)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=−4.",
+        "Δ = B²−4AC = (0)²−4(1)(−4) = 0 − (−16) = 16.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(-6)x+(2)y+(-6)=0.",
+      "answer": "دائرة",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=1.",
+        "Δ = B²−4AC = (0)²−4(1)(1) = 0 − (4) = −4.",
+        "بما أن القطع غير منحل وΔ سالب ومعاملا المربع متساويان ولا يوجد حد مختلط.",
+        "التصنيف: دائرة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع مكافئ",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(0)x+(1)y+(1)=0.",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=0.",
+        "Δ = B²−4AC = (0)²−4(1)(0) = 0 − (0) = 0.",
+        "بما أن القطع غير منحل وΔ صفر.",
+        "التصنيف: قطع مكافئ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(230)x+(-160)y+(-231)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=−55، B=120، C=−20.",
+        "Δ = B²−4AC = (120)²−4(−55)(−20) = 14400 − (4400) = 10000.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(340)x+(-280)y+(-516)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=−55، B=120، C=−20.",
+        "Δ = B²−4AC = (120)²−4(−55)(−20) = 14400 − (4400) = 10000.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-510)x+(320)y+(889)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=73، B=−72، C=52.",
+        "Δ = B²−4AC = (−72)²−4(73)(52) = 5184 − (15184) = −10000.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (9)x²+(24)xy+(16)y²+(20)x+(35)y+(19)=0.",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=9، B=24، C=16.",
+        "Δ = B²−4AC = (24)²−4(9)(16) = 576 − (576) = 0.",
+        "بما أن القطع غير منحل وΔ صفر.",
+        "التصنيف: قطع مكافئ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "Q13a",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "مسار ارتفاعه y=−x²/100+2x+20 بالقدم. اكتب الصيغة القياسية وحدد النوع.",
+      "answer": "y=−(x−100)²/100+120؛ قطع مكافئ",
+      "steps": [
+        "اكتب y=−(x²−200x)/100+20.",
+        "أكمل المربع: x²−200x=(x−100)²−10000.",
+        "إذن y=−(x−100)²/100+120، وهو قطع مكافئ مفتوح للأسفل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13b",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "مسار y=−(x−100)²/100+120؛ يبدأ الصعود عند x=0 وينتهي الهبوط عند الارتفاع الابتدائي. ما الإزاحة الأفقية؟",
+      "answer": "200 قدم",
+      "steps": [
+        "الارتفاع الابتدائي عند x=0 هو −100²/100+120=20.",
+        "ضع y=20: (x−100)²=10000، ومنه x=0 أو 200.",
+        "المسافة الأفقية بين البداية والنهاية 200 قدم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "100 قدم",
+        "120 قدم"
+      ]
+    },
+    {
+      "id": "Q13c",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "ما أقصى ارتفاع للمسار y=−(x−100)²/100+120؟",
+      "answer": "120 قدم",
+      "steps": [
+        "المربع (x−100)² غير سالب.",
+        "معامل المربع −1/100 سالب، فتبلغ y أقصاها عندما x=100.",
+        "بالتعويض y=120 قدماً."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "100 قدم",
+        "20 قدم"
+      ]
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (9)x²+(-25)y²+(-36)x+(-150)y+(-414)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(2))²/25−(y−(-3))²/9=1؛ قطع زائد",
+      "steps": [
+        "أكمل المربعين: h=−(-36)/(2×9)=2، k=−(-150)/(2×-25)=-3.",
+        "بعد نقل الثوابت: (9)(x−(2))²+(-25)(y−(-3))²=225؛ بالقسمة على 225 نحصل على (x−(2))²/25−(y−(-3))²/9=1.",
+        "الحد الموجب x² يحدد اتجاه المحور القاطع؛ نصفه √25، ونصف المحور المرافق √9؛ ارسم الفرعين وخطي التقارب حول (2,-3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (25)x²+(9)y²+(100)x+(36)y+(-89)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(y−(-2))²/25+(x−(-2))²/9=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(100)/(2×25)=-2، k=−(36)/(2×9)=-2.",
+        "بعد نقل الثوابت: (25)(x−(-2))²+(9)(y−(-2))²=225؛ بالقسمة على 225 نحصل على (y−(-2))²/25+(x−(-2))²/9=1.",
+        "المقامات الموجبة 9 و25 تعطي نصفي المحور √9 أفقياً و√25 رأسياً؛ ارسم الناقص حول (-2,-2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (1)x²+(1)y²+(2)x+(2)y+(-23)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(-1))²+(y−(-1))²=25؛ دائرة",
+      "steps": [
+        "أكمل المربعين باستعمال h=−D/(2A)=-1 وk=−E/(2C)=-1.",
+        "(1)(x−(-1))²+(1)(y−(-1))²=25؛ اقسم على 1 لتحصل على (x−(-1))²+(y−(-1))²=25.",
+        "المركز (-1,-1)، ونصف القطر √25؛ ارسم دائرة، والمميز -4<0 مع A=C."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (-2)x²+(0)y²+(0)x+(-1)y+(0)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "y=(-2)(x−(0))²+(0)؛ قطع مكافئ",
+      "steps": [
+        "أكمل مربع x عند h=−(0)/(2×-2)=0.",
+        "(-2)(x−(0))²+(-1)y=0؛ اعزل y لتجد y=(-2)(x−(0))²+(0).",
+        "الرأس (0,0)، والمحور x=0، ويفتح للأسفل؛ المميز صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (9)x²+(25)y²+(-18)x+(-50)y+(-191)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(1))²/25+(y−(1))²/9=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(-18)/(2×9)=1، k=−(-50)/(2×25)=1.",
+        "بعد نقل الثوابت: (9)(x−(1))²+(25)(y−(1))²=225؛ بالقسمة على 225 نحصل على (x−(1))²/25+(y−(1))²/9=1.",
+        "المقامات الموجبة 25 و9 تعطي نصفي المحور √25 أفقياً و√9 رأسياً؛ ارسم الناقص حول (1,1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (1)x²+(1)y²+(-4)x+(-4)y+(-17)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(2))²+(y−(2))²=25؛ دائرة",
+      "steps": [
+        "أكمل المربعين باستعمال h=−D/(2A)=2 وk=−E/(2C)=2.",
+        "(1)(x−(2))²+(1)(y−(2))²=25؛ اقسم على 1 لتحصل على (x−(2))²+(y−(2))²=25.",
+        "المركز (2,2)، ونصف القطر √25؛ ارسم دائرة، والمميز -4<0 مع A=C."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (0)x²+(-2)y²+(-1)x+(12)y+(-20)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "x=(-2)(y−(3))²+(-2)؛ قطع مكافئ",
+      "steps": [
+        "أكمل مربع y عند k=−(12)/(2×-2)=3.",
+        "(-2)(y−(3))²+(-1)x=2؛ اعزل x لتجد x=(-2)(y−(3))²+(-2).",
+        "الرأس (-2,3)، والمحور y=3، ويفتح يساراً؛ المميز صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (-25)x²+(9)y²+(-50)x+(54)y+(-169)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(y−(-3))²/25−(x−(-1))²/9=1؛ قطع زائد",
+      "steps": [
+        "أكمل المربعين: h=−(-50)/(2×-25)=-1، k=−(54)/(2×9)=-3.",
+        "بعد نقل الثوابت: (-25)(x−(-1))²+(9)(y−(-3))²=225؛ بالقسمة على 225 نحصل على (y−(-3))²/25−(x−(-1))²/9=1.",
+        "الحد الموجب y² يحدد اتجاه المحور القاطع؛ نصفه √25، ونصف المحور المرافق √9؛ ارسم الفرعين وخطي التقارب حول (-1,-3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (9)x²+(25)y²+(0)x+(100)y+(-125)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(0))²/25+(y−(-2))²/9=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(0)/(2×9)=0، k=−(100)/(2×25)=-2.",
+        "بعد نقل الثوابت: (9)(x−(0))²+(25)(y−(-2))²=225؛ بالقسمة على 225 نحصل على (x−(0))²/25+(y−(-2))²/9=1.",
+        "المقامات الموجبة 25 و9 تعطي نصفي المحور √25 أفقياً و√9 رأسياً؛ ارسم الناقص حول (0,-2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (-25)x²+(9)y²+(50)x+(18)y+(-241)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(y−(-1))²/25−(x−(1))²/9=1؛ قطع زائد",
+      "steps": [
+        "أكمل المربعين: h=−(50)/(2×-25)=1، k=−(18)/(2×9)=-1.",
+        "بعد نقل الثوابت: (-25)(x−(1))²+(9)(y−(-1))²=225؛ بالقسمة على 225 نحصل على (y−(-1))²/25−(x−(1))²/9=1.",
+        "الحد الموجب y² يحدد اتجاه المحور القاطع؛ نصفه √25، ونصف المحور المرافق √9؛ ارسم الفرعين وخطي التقارب حول (1,-1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(-8)x+(1)y+(17)=0.",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=0.",
+        "Δ = B²−4AC = (0)²−4(1)(0) = 0 − (0) = 0.",
+        "بما أن القطع غير منحل وΔ صفر.",
+        "التصنيف: قطع مكافئ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(0)x+(2)y+(-15)=0.",
+      "answer": "دائرة",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=1.",
+        "Δ = B²−4AC = (0)²−4(1)(1) = 0 − (4) = −4.",
+        "بما أن القطع غير منحل وΔ سالب ومعاملا المربع متساويان ولا يوجد حد مختلط.",
+        "التصنيف: دائرة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع مكافئ",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(-4)y²+(-2)x+(-8)y+(-39)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=−4.",
+        "Δ = B²−4AC = (0)²−4(1)(−4) = 0 − (−16) = 16.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(-4)x+(8)y+(-28)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=4.",
+        "Δ = B²−4AC = (0)²−4(1)(4) = 0 − (16) = −16.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-510)x+(320)y+(889)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=73، B=−72، C=52.",
+        "Δ = B²−4AC = (−72)²−4(73)(52) = 5184 − (15184) = −10000.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(560)x+(-520)y+(-1416)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=−55، B=120، C=−20.",
+        "Δ = B²−4AC = (120)²−4(−55)(−20) = 14400 − (4400) = 10000.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(0)x+(2)y+(-15)=0.",
+      "answer": "دائرة",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=1.",
+        "Δ = B²−4AC = (0)²−4(1)(1) = 0 − (4) = −4.",
+        "بما أن القطع غير منحل وΔ سالب ومعاملا المربع متساويان ولا يوجد حد مختلط.",
+        "التصنيف: دائرة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع مكافئ",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(230)x+(-160)y+(-231)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=−55، B=120، C=−20.",
+        "Δ = B²−4AC = (120)²−4(−55)(−20) = 14400 − (4400) = 10000.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-364)x+(248)y+(452)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=73، B=−72، C=52.",
+        "Δ = B²−4AC = (−72)²−4(73)(52) = 5184 − (15184) = −10000.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (-55)x²+(120)xy+(-20)y²+(450)x+(-400)y+(-911)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=−55، B=120، C=−20.",
+        "Δ = B²−4AC = (120)²−4(−55)(−20) = 14400 − (4400) = 10000.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (-9)x²+(16)y²+(18)x+(32)y+(-137)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(y−(-1))²/9−(x−(1))²/16=1؛ قطع زائد",
+      "steps": [
+        "أكمل المربعين: h=−(18)/(2×-9)=1، k=−(32)/(2×16)=-1.",
+        "بعد نقل الثوابت: (-9)(x−(1))²+(16)(y−(-1))²=144؛ بالقسمة على 144 نحصل على (y−(-1))²/9−(x−(1))²/16=1.",
+        "الحد الموجب y² يحدد اتجاه المحور القاطع؛ نصفه √9، ونصف المحور المرافق √16؛ ارسم الفرعين وخطي التقارب حول (1,-1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اربط الرسم الوارد في هذا المثال بالصيغة القياسية ونوع المنحنى: اكتب (9)x²+(16)y²+(-54)x+(-64)y+(1)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(3))²/16+(y−(2))²/9=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(-54)/(2×9)=3، k=−(-64)/(2×16)=2.",
+        "بعد نقل الثوابت: (9)(x−(3))²+(16)(y−(2))²=144؛ بالقسمة على 144 نحصل على (x−(3))²/16+(y−(2))²/9=1.",
+        "المقامات الموجبة 16 و9 تعطي نصفي المحور √16 أفقياً و√9 رأسياً؛ ارسم الناقص حول (3,2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اربط الرسم الوارد في هذا المثال بالصيغة القياسية ونوع المنحنى: اكتب (1)x²+(1)y²+(-6)x+(-4)y+(-3)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(3))²+(y−(2))²=16؛ دائرة",
+      "steps": [
+        "أكمل المربعين باستعمال h=−D/(2A)=3 وk=−E/(2C)=2.",
+        "(1)(x−(3))²+(1)(y−(2))²=16؛ اقسم على 1 لتحصل على (x−(3))²+(y−(2))²=16.",
+        "المركز (3,2)، ونصف القطر √16؛ ارسم دائرة، والمميز -4<0 مع A=C."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اربط الرسم الوارد في هذا المثال بالصيغة القياسية ونوع المنحنى: اكتب (9)x²+(-16)y²+(-54)x+(64)y+(-127)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(3))²/16−(y−(2))²/9=1؛ قطع زائد",
+      "steps": [
+        "أكمل المربعين: h=−(-54)/(2×9)=3، k=−(64)/(2×-16)=2.",
+        "بعد نقل الثوابت: (9)(x−(3))²+(-16)(y−(2))²=144؛ بالقسمة على 144 نحصل على (x−(3))²/16−(y−(2))²/9=1.",
+        "الحد الموجب x² يحدد اتجاه المحور القاطع؛ نصفه √16، ونصف المحور المرافق √9؛ ارسم الفرعين وخطي التقارب حول (3,2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "أي قطع يناسب حدود شبكة لاسلكية ذات مدى ثابت من نقطة واحدة في مستوى؟",
+      "answer": "دائرة",
+      "steps": [
+        "المعلم يمثل مركزاً ثابتاً O في المستوى.",
+        "كل نقطة على الحد تحقق OP=r حيث r مدى الإشارة الثابت.",
+        "محل النقاط على مسافة ثابتة من مركز واحد هو دائرة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع مكافئ",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "أي قطع يناسب مسار مغلق بيضاوي على جهاز رياضي؟",
+      "answer": "قطع ناقص",
+      "steps": [
+        "المسار البيضاوي المغلق له محوران متعامدان مختلفا الطول.",
+        "الصيغة المناسبة عند محاذاة المحاور x²/a²+y²/b²=1 مع a>b>0.",
+        "إنه قطع ناقص، وليس منحنى مفتوحاً."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "أي قطع يناسب محل نقاط فرق المسافتين عن برجين مقدار ثابت موجب؟",
+      "answer": "قطع زائد",
+      "steps": [
+        "اعتبر البرجين بؤرتين ثابتتين F₁,F₂.",
+        "إذا كان فرق البعدين المطلق ثابتاً 2a موجباً وأقل من F₁F₂، تحقق |PF₁−PF₂|=2a.",
+        "هذا هو تعريف القطع الزائد غير المنحل."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "أي قطع يناسب ارتفاع كرة مع الزمن في نموذج تسارع ثابت؟",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "عند تسارع ثابت يكون الارتفاع h(t)=h₀+v₀t+at²/2.",
+        "إذا كان التسارع غير صفري فالحد التربيعي في t موجود.",
+        "منحنى الارتفاع بدلالة الزمن قطع مكافئ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "كابل جسر مكافئ رأسه الأصل، ويعلو عند طرفيه بمقدار 100 م على بعد أفقي 250 م من المركز. اكتب المعادلة.",
+      "answer": "y=x²/625",
+      "steps": [
+        "الرأس عند الأصل والمحور رأسي، فالصيغة y=ax².",
+        "عند x=250 وy=100 نجد a=100/62500=1/625.",
+        "المعادلة y=x²/625؛ عند x=±250 تعطي 100."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "y=x²/250",
+        "y=−x²/625"
+      ]
+    },
+    {
+      "id": "Q43a",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "قطع ناقص مركزه (2,−1)، ورأسه (−3,−1)، ورأس مرافق (2,−4). اكتب الصيغة القياسية.",
+      "answer": "(x−2)²/25+(y+1)²/9=1",
+      "steps": [
+        "المركز (2,−1)، وبعد الرأس الأفقي |−3−2|=5، فيكون a=5.",
+        "بعد الرأس المرافق الرأسي |−4−(−1)|=3، فيكون b=3.",
+        "الصيغة الأفقية (x−2)²/25+(y+1)²/9=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43b",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "حوّل (x−2)²/25+(y+1)²/9=1 إلى صيغة عامة.",
+      "answer": "9x²+25y²−36x+50y−164=0",
+      "steps": [
+        "اضرب في 225: 9(x−2)²+25(y+1)²=225.",
+        "وسع: 9x²−36x+36+25y²+50y+25=225.",
+        "بنقل 225 وجمع الثوابت نحصل على 9x²+25y²−36x+50y−164=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43c",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (9)x²+(25)y²+(-36)x+(50)y+(-164)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(2))²/25+(y−(-1))²/9=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(-36)/(2×9)=2، k=−(50)/(2×25)=-1.",
+        "بعد نقل الثوابت: (9)(x−(2))²+(25)(y−(-1))²=225؛ بالقسمة على 225 نحصل على (x−(2))²/25+(y−(-1))²/9=1.",
+        "المقامات الموجبة 25 و9 تعطي نصفي المحور √25 أفقياً و√9 رأسياً؛ ارسم الناقص حول (2,-1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43d",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "حول المركز (2,−1)، دُوّر الرأس (−3,−1) إلى (2,−6). ما زاوية الدوران الموجبة وموقع الرأس المرافق (2,−4) بعد الدوران؟",
+      "answer": "90°؛ (5,−1)",
+      "steps": [
+        "بالنسبة للمركز (2,−1) متجه الرأس القديم (−5,0) والجديد (0,−5).",
+        "الدوران الموجب 90° يطبق (u,v)↦(−v,u)، فيحوّل المتجه الأول إلى الثاني.",
+        "متجه الرأس المرافق (0,−3) يصبح (3,0)؛ بإعادة المركز نحصل على (5,−1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44a",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "ما مجموعة حلول 3x²+5y²=0؟",
+      "answer": "نقطة الأصل فقط",
+      "steps": [
+        "لكل x,y حقيقيين 3x²≥0 و5y²≥0.",
+        "مجموعهما يساوي صفراً فقط عندما يساوي كل حد صفراً.",
+        "إذن x=y=0؛ مجموعة الحل هي {(0,0)}."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع ناقص غير منحل",
+        "دائرة نصف قطرها 3"
+      ]
+    },
+    {
+      "id": "Q44b",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "مثل 3x²+5y²=0 بيانياً.",
+      "answer": "النقطة (0,0) فقط",
+      "steps": [
+        "من 3x²+5y²=0 يلزم x²=y²=0.",
+        "الحل الحقيقي الوحيد (0,0).",
+        "مثّل نقطة واحدة عند الأصل؛ لا يوجد منحنى ممتد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44c",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "قارن 3x²+5y²=0 و3x²+5y²=15.",
+      "answer": "الأولى نقطة منحلة؛ الثانية قطع ناقص غير منحل.",
+      "steps": [
+        "في الأولى مجموع مربعين غير سالبين صفر، فلا تتحقق إلا (0,0).",
+        "في الثانية نقسم على 15: x²/5+y²/3=1.",
+        "لها نصفا محور √5 و√3 موجبان؛ الأولى نقطة منحلة والثانية قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "هل A=C وحده يكفي ليكون القطع دائرة؟",
+      "answer": "لا؛ يجب B=0 وتحقق نصف قطر حقيقي موجب.",
+      "steps": [
+        "في المعادلة العامة يجب فحص B أيضاً؛ تساوي A وC لا يحذف الحد المختلط.",
+        "مثلاً x²+xy+y²=1 له A=C=1 وB=1، وبعد دوران 45° تصبح المعاملات 3/2 و1/2.",
+        "المعاملان مختلفان، فهو قطع ناقص لا دائرة؛ للدائرة يلزم B=0 ونصف قطر موجب حقيقي."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "نعم دائماً",
+        "لا يمكن أن تكون دائرة عند A=C"
+      ]
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "أعط معادلة قطع مكافئ تحقق A=9C مع C غير صفري.",
+      "answer": "مثال 9x²+6xy+y²−x=0",
+      "steps": [
+        "اختر C=1 وA=9 وB=6؛ عندئذ B²−4AC=36−36=0.",
+        "اكتب الجزء التربيعي (3x+y)²، وأضف الحد الخطي −x.",
+        "المعادلة (3x+y)²=x تمثل مكافئاً غير منحل، وتحقق A=9C."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "قارن الصيغ والرسوم الأربعة للقطوع المخروطية.",
+      "answer": "دائرة مغلقة متساوية المحورين، ناقص مغلق مختلف المحورين، مكافئ مفتوح بفرع، زائد مفتوح بفرعين.",
+      "steps": [
+        "في المحاور الرئيسية: الدائرة x²/r²+y²/r²=1، والناقص x²/a²+y²/b²=1 بمقامين مختلفين؛ كلاهما مغلق.",
+        "المكافئ مثل y=ax² له متغير تربيعي واحد ويفتح في اتجاه واحد.",
+        "الزائد مثل x²/a²−y²/b²=1 له إشارتان مختلفتان وفرعان مفتوحان."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "10 طلاب متوسطهم 80 و15 متوسطهم 60. المتوسط الكلي؟",
+      "answer": "68",
+      "steps": [
+        "مجموع درجات المجموعة الأولى 10×80=800.",
+        "مجموع درجات الثانية 15×60=900، وعدد الطلاب الكلي 25.",
+        "المتوسط الموزون (800+900)/25=68."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "خمسة أمثال عدد ناقص 7 يساوي 38. جد العدد.",
+      "answer": "9",
+      "steps": [
+        "ليكن العدد x؛ المعادلة 5x−7=38.",
+        "أضف 7 للطرفين: 5x=45.",
+        "اقسم على 5: x=9؛ تحقق 45−7=38."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "كمية ماء L=−t²−3t+40. جد الكمية الابتدائية وزمن النفاد.",
+      "answer": "40؛ 5",
+      "steps": [
+        "القيمة الابتدائية L(0)=40.",
+        "للنفاد ضع L=0: t²+3t−40=(t+8)(t−5)=0.",
+        "الحلان −8 و5؛ الزمن غير سالب، فيكون زمن النفاد 5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "ورقة مربعة ضلعها 6 لفّت أسطوانة ارتفاعها 6 ومحيطها 6. حجمها؟",
+      "answer": "54/π",
+      "steps": [
+        "محيط قاعدة الأسطوانة 2πr=6، إذن r=3/π.",
+        "ارتفاعها h=6، ومساحة قاعدتها π(3/π)²=9/π.",
+        "الحجم V=9/π×6=54/π وحدة مكعبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "حدد رأسي y²/16−x²/9=1 والبؤرتين والتقارب.",
+      "answer": "(0,±4)، (0,±5)، y=±4x/3",
+      "steps": [
+        "الحد الموجب y²؛ a²=16 وb²=9، فـ a=4 وb=3.",
+        "c²=a²+b²=25، إذن c=5، والرأسان (0,±4) والبؤرتان (0,±5).",
+        "للزائد الرأسي خطا التقارب y=±(a/b)x=±4x/3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "حلل y²/25+x²/9=1.",
+      "answer": "مركز الأصل، البؤرتان (0,±4)، طول المحورين 10 و6",
+      "steps": [
+        "المركز الأصل والحد الأكبر مقاماً هو y²/25، إذن المحور الأكبر رأسي وa=5,b=3.",
+        "c²=25−9=16، إذن c=4 والبؤرتان (0,±4).",
+        "طولا المحورين 2a=10 و2b=6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "حلل 4x²+9y²=36.",
+      "answer": "x²/9+y²/4=1، البؤرتان (±√5,0)",
+      "steps": [
+        "اقسم على 36: x²/9+y²/4=1.",
+        "المحور الأكبر أفقي، a²=9 وb²=4.",
+        "c²=9−4=5؛ البؤرتان (±√5,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "حلل x²+4y²−4x+8y−8=0.",
+      "answer": "(x−2)²/16+(y+1)²/4=1",
+      "steps": [
+        "انقل الثابت: x²−4x+4(y²+2y)=8.",
+        "أكمل المربعين: (x−2)²+4(y+1)²=8+4+4=16.",
+        "اقسم على 16: (x−2)²/16+(y+1)²/4=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "مثل f(x)=4/x.",
+      "answer": "تقارب x=0 وy=0، فرعان الأول والثالث",
+      "steps": [
+        "المقام يمنع x=0؛ خط التقارب الرأسي x=0.",
+        "عند |x| كبير يقترب 4/x من الصفر؛ التقارب الأفقي y=0.",
+        "مثّل (1,4),(2,2),(4,1) ونظائرها السالبة؛ الفرعان في الربعين الأول والثالث."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "مثل f(x)=−3/(x+2).",
+      "answer": "تقارب x=−2 وy=0",
+      "steps": [
+        "مجال الدالة يستثني x=−2؛ التقارب الرأسي x=−2.",
+        "الدالة ناتجة عن −3/x بإزاحة وحدتين يساراً، وتقاربها الأفقي y=0.",
+        "مثّل (−1,−3),(−3,3),(1,−1),(−5,1) وارسم الفرعين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "مثل f(x)=5/(x−1)−2.",
+      "answer": "تقارب x=1 وy=−2",
+      "steps": [
+        "المقام x−1=0 عند x=1؛ خط التقارب الرأسي x=1.",
+        "إزاحة 5/x وحدة يميناً ووحدتين للأسفل تعطي التقارب الأفقي y=−2.",
+        "مثّل (2,3),(0,−7),(6,−1),(−4,−3) وارسم الفرعين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59a",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "صنف P=60e^(−t/200).",
+      "answer": "اضمحلال أسي",
+      "steps": [
+        "أعد كتابة P=60(e^(−1/200))^t.",
+        "الأساس e^(−1/200) بين الصفر والواحد.",
+        "لذلك تتناقص P عند زيادة t، وهو اضمحلال أسي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59b",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "جد P عند t=100.",
+      "answer": "60e^(−1/2)",
+      "steps": [
+        "عوّض t=100 في P=60e^(−t/200).",
+        "بسّط الأس −100/200=−1/2.",
+        "P=60e^(−1/2)، وتقريباً 36.39."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59c",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "متى P=10؟",
+      "answer": "200 ln 6",
+      "steps": [
+        "ضع P=10: 60e^(−t/200)=10.",
+        "اقسم على 60 وخذ اللوغاريتم الطبيعي: −t/200=ln(1/6)=−ln6.",
+        "اضرب في −200: t=200 ln6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "حل 2x+3y=13، x−y=4.",
+      "answer": "(5,1)",
+      "steps": [
+        "من x−y=4 نحصل على x=y+4.",
+        "عوّض في 2x+3y=13: 2y+8+3y=13، إذن y=1.",
+        "x=5؛ تحقق 2×5+3×1=13 و5−1=4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "حل 3x+y=7، 2x−y=3.",
+      "answer": "(2,1)",
+      "steps": [
+        "اجمع 3x+y=7 و2x−y=3 فينتج 5x=10.",
+        "إذن x=2؛ عوّض في 3x+y=7 فنجد y=1.",
+        "الحل (2,1)؛ يحقق 4−1=3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "حل 4x−3y=2، x+y=4.",
+      "answer": "(2,2)",
+      "steps": [
+        "من x+y=4 نحصل على y=4−x.",
+        "عوّض: 4x−3(4−x)=2، أي 7x=14.",
+        "x=2 وy=2؛ تحقق 8−6=2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "LAB1",
+      "physicalPage": 42,
+      "printedPage": 369,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "مثل f=2x²+1 وg=−(x−2)²+4 و(y−1)²=−4(x−3). حدد القيم القصوى ومحاور التماثل.",
+      "answer": "f صغرى 1 عند x=0؛ g عظمى 4 عند x=2؛ القطع الأفقي x أقصاه 3 ومحوره y=1.",
+      "steps": [
+        "للدالة f=2x²+1 رأس (0,1) ومحور x=0؛ معامل التربيع موجب فالقيمة الصغرى 1.",
+        "للدالة g=−(x−2)²+4 رأس (2,4) ومحور x=2؛ المعامل سالب فالعظمى 4.",
+        "للعلاقة (y−1)²=−4(x−3) نعزل x=3−(y−1)²/4، فأكبر x هو 3 ومحورها y=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB2",
+      "physicalPage": 42,
+      "printedPage": 369,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب قطعاً مكافئاً صفراه −3 و5 ويفتح للأسفل.",
+      "answer": "y=−(x+3)(x−5)",
+      "steps": [
+        "الصفران −3 و5 يقتضيان العاملين (x+3),(x−5).",
+        "اختر المعامل −1 ليكون اتجاه الفتح للأسفل.",
+        "إذن y=−(x+3)(x−5)؛ بالتعويض في أي صفر نحصل على y=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "LAB3",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (25)x²+(9)y²+(100)x+(18)y+(-116)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(y−(-1))²/25+(x−(-2))²/9=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(100)/(2×25)=-2، k=−(18)/(2×9)=-1.",
+        "بعد نقل الثوابت: (25)(x−(-2))²+(9)(y−(-1))²=225؛ بالقسمة على 225 نحصل على (y−(-1))²/25+(x−(-2))²/9=1.",
+        "المقامات الموجبة 9 و25 تعطي نصفي المحور √9 أفقياً و√25 رأسياً؛ ارسم الناقص حول (-2,-1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L1",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "باستخدام الرسم، حدد القيمة القصوى ومحور التماثل للدالة y=-1(x−1)²+3 وللعلاقة (y−1)²=4(x+2).",
+      "answer": "الدالة رأسها (1,3) ومحورها x=1، عظمى 3؛ العلاقة رأسها (−2,1) ومحورها y=1 وأصغر x=−2.",
+      "steps": [
+        "y=−(x−1)²+3 رأسها (1,3) ومحور x=1، والمعامل السالب يعطي العظمى 3.",
+        "من (y−1)²=4(x+2) نجد x=−2+(y−1)²/4.",
+        "أصغر x=−2 عند y=1؛ الرأس (−2,1)، ومحور التماثل y=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L2",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "باستخدام الرسم، حدد القيمة القصوى ومحور التماثل للدالة y=1(x−2)²+3 وللعلاقة (y−2)²=4(x+2).",
+      "answer": "الدالة رأسها (2,3) ومحورها x=2، صغرى 3؛ العلاقة رأسها (−2,2) ومحورها y=2 وأصغر x=−2.",
+      "steps": [
+        "y=(x−2)²+3 رأسها (2,3) ومحورها x=2، والمعامل الموجب يعطي الصغرى 3.",
+        "من (y−2)²=4(x+2) نحصل على x=−2+(y−2)²/4.",
+        "أصغر x=−2 عند y=2؛ الرأس (−2,2)، والمحور y=2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L3",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب قطعاً مكافئاً مفتوحاً للأعلى صفراه −2 و4.",
+      "answer": "y=(x+2)(x−4)",
+      "steps": [
+        "الصفران −2 و4 يعطيان العاملين (x+2),(x−4).",
+        "اختر معامل المقدمة +1 ليكون الفتح للأعلى.",
+        "المعادلة y=(x+2)(x−4)؛ تحقق الصفرين بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L4",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب قطعاً مكافئاً مفتوحاً للأسفل صفراه −4 و−2.",
+      "answer": "y=−(x+4)(x+2)",
+      "steps": [
+        "الصفران −4 و−2 يعطيان العاملين (x+4),(x+2).",
+        "اختر معامل المقدمة −1 ليفتح القطع للأسفل.",
+        "المعادلة y=−(x+4)(x+2)؛ تحقق الصفرين بالتعويض."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L5",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (36)x²+(9)y²+(288)x+(-18)y+(261)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(y−(1))²/36+(x−(-4))²/9=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(288)/(2×36)=-4، k=−(-18)/(2×9)=1.",
+        "بعد نقل الثوابت: (36)(x−(-4))²+(9)(y−(1))²=324؛ بالقسمة على 324 نحصل على (y−(1))²/36+(x−(-4))²/9=1.",
+        "المقامات الموجبة 9 و36 تعطي نصفي المحور √9 أفقياً و√36 رأسياً؛ ارسم الناقص حول (-4,1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L6",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (9)x²+(36)y²+(72)x+(-72)y+(-144)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(-4))²/36+(y−(1))²/9=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(72)/(2×9)=-4، k=−(-72)/(2×36)=1.",
+        "بعد نقل الثوابت: (9)(x−(-4))²+(36)(y−(1))²=324؛ بالقسمة على 324 نحصل على (x−(-4))²/36+(y−(1))²/9=1.",
+        "المقامات الموجبة 36 و9 تعطي نصفي المحور √36 أفقياً و√9 رأسياً؛ ارسم الناقص حول (-4,1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "RE5",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (1)x²+(1)y²+(-4)x+(8)y+(4)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(2))²+(y−(-4))²=16؛ دائرة",
+      "steps": [
+        "أكمل المربعين باستعمال h=−D/(2A)=2 وk=−E/(2C)=-4.",
+        "(1)(x−(2))²+(1)(y−(-4))²=16؛ اقسم على 1 لتحصل على (x−(2))²+(y−(-4))²=16.",
+        "المركز (2,-4)، ونصف القطر √16؛ ارسم دائرة، والمميز -4<0 مع A=C."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R45",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (0)x²+(2)y²+(-1)x+(4)y+(4)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "x=(2)(y−(-1))²+(2)؛ قطع مكافئ",
+      "steps": [
+        "أكمل مربع y عند k=−(4)/(2×2)=-1.",
+        "(2)(y−(-1))²+(-1)x=-2؛ اعزل x لتجد x=(2)(y−(-1))²+(2).",
+        "الرأس (2,-1)، والمحور y=-1، ويفتح يميناً؛ المميز صفر."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R46",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (9)x²+(16)y²+(-36)x+(32)y+(-92)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(2))²/16+(y−(-1))²/9=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(-36)/(2×9)=2، k=−(32)/(2×16)=-1.",
+        "بعد نقل الثوابت: (9)(x−(2))²+(16)(y−(-1))²=144؛ بالقسمة على 144 نحصل على (x−(2))²/16+(y−(-1))²/9=1.",
+        "المقامات الموجبة 16 و9 تعطي نصفي المحور √16 أفقياً و√9 رأسياً؛ ارسم الناقص حول (2,-1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R47",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (1)x²+(1)y²+(-4)x+(2)y+(-11)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(2))²+(y−(-1))²=16؛ دائرة",
+      "steps": [
+        "أكمل المربعين باستعمال h=−D/(2A)=2 وk=−E/(2C)=-1.",
+        "(1)(x−(2))²+(1)(y−(-1))²=16؛ اقسم على 1 لتحصل على (x−(2))²+(y−(-1))²=16.",
+        "المركز (2,-1)، ونصف القطر √16؛ ارسم دائرة، والمميز -4<0 مع A=C."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R48",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (9)x²+(-16)y²+(-36)x+(-32)y+(-124)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(2))²/16−(y−(-1))²/9=1؛ قطع زائد",
+      "steps": [
+        "أكمل المربعين: h=−(-36)/(2×9)=2، k=−(-32)/(2×-16)=-1.",
+        "بعد نقل الثوابت: (9)(x−(2))²+(-16)(y−(-1))²=144؛ بالقسمة على 144 نحصل على (x−(2))²/16−(y−(-1))²/9=1.",
+        "الحد الموجب x² يحدد اتجاه المحور القاطع؛ نصفه √16، ونصف المحور المرافق √9؛ ارسم الفرعين وخطي التقارب حول (2,-1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R49",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(-2)x+(8)y+(-31)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=4.",
+        "Δ = B²−4AC = (0)²−4(1)(4) = 0 − (16) = −16.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "R50",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(-4)y²+(-4)x+(-8)y+(-36)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=−4.",
+        "Δ = B²−4AC = (0)²−4(1)(−4) = 0 − (−16) = 16.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "R51",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(0)x+(1)y+(1)=0.",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=0.",
+        "Δ = B²−4AC = (0)²−4(1)(0) = 0 − (0) = 0.",
+        "بما أن القطع غير منحل وΔ صفر.",
+        "التصنيف: قطع مكافئ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "R52",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(-2)x+(2)y+(-14)=0.",
+      "answer": "دائرة",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=1.",
+        "Δ = B²−4AC = (0)²−4(1)(1) = 0 − (4) = −4.",
+        "بما أن القطع غير منحل وΔ سالب ومعاملا المربع متساويان ولا يوجد حد مختلط.",
+        "التصنيف: دائرة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع مكافئ",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "R53a",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (16)x²+(25)y²+(-32)x+(-100)y+(-284)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(1))²/25+(y−(2))²/16=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(-32)/(2×16)=1، k=−(-100)/(2×25)=2.",
+        "بعد نقل الثوابت: (16)(x−(1))²+(25)(y−(2))²=400؛ بالقسمة على 400 نحصل على (x−(1))²/25+(y−(2))²/16=1.",
+        "المقامات الموجبة 25 و16 تعطي نصفي المحور √25 أفقياً و√16 رأسياً؛ ارسم الناقص حول (1,2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R53b",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (16)x²+(25)y²+(-32)x+(-100)y+(-284)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(1))²/25+(y−(2))²/16=1؛ قطع ناقص",
+      "steps": [
+        "أكمل المربعين: h=−(-32)/(2×16)=1، k=−(-100)/(2×25)=2.",
+        "بعد نقل الثوابت: (16)(x−(1))²+(25)(y−(2))²=400؛ بالقسمة على 400 نحصل على (x−(1))²/25+(y−(2))²/16=1.",
+        "المقامات الموجبة 25 و16 تعطي نصفي المحور √25 أفقياً و√16 رأسياً؛ ارسم الناقص حول (1,2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T7",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(-6)x+(2)y+(-6)=0.",
+      "answer": "دائرة",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=1.",
+        "Δ = B²−4AC = (0)²−4(1)(1) = 0 − (4) = −4.",
+        "بما أن القطع غير منحل وΔ سالب ومعاملا المربع متساويان ولا يوجد حد مختلط.",
+        "التصنيف: دائرة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع مكافئ",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "T8",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(0)x+(8)y+(-32)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=4.",
+        "Δ = B²−4AC = (0)²−4(1)(4) = 0 − (16) = −16.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "T9",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(-4)y²+(-2)x+(-8)y+(-39)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=−4.",
+        "Δ = B²−4AC = (0)²−4(1)(−4) = 0 − (−16) = 16.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "T10",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(-4)x+(1)y+(5)=0.",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=0.",
+        "Δ = B²−4AC = (0)²−4(1)(0) = 0 − (0) = 0.",
+        "بما أن القطع غير منحل وΔ صفر.",
+        "التصنيف: قطع مكافئ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "T11",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(-6)x+(1)y+(10)=0.",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=0.",
+        "Δ = B²−4AC = (0)²−4(1)(0) = 0 − (0) = 0.",
+        "بما أن القطع غير منحل وΔ صفر.",
+        "التصنيف: قطع مكافئ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "T12",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(0)x+(8)y+(-32)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=4.",
+        "Δ = B²−4AC = (0)²−4(1)(4) = 0 − (16) = −16.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "T13",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(1)y²+(-2)x+(2)y+(-14)=0.",
+      "answer": "دائرة",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=1.",
+        "Δ = B²−4AC = (0)²−4(1)(1) = 0 − (4) = −4.",
+        "بما أن القطع غير منحل وΔ سالب ومعاملا المربع متساويان ولا يوجد حد مختلط.",
+        "التصنيف: دائرة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قطع مكافئ",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "T14",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(-4)y²+(-4)x+(-8)y+(-36)=0.",
+      "answer": "قطع زائد",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=−4.",
+        "Δ = B²−4AC = (0)²−4(1)(−4) = 0 − (−16) = 16.",
+        "بما أن القطع غير منحل وΔ موجب.",
+        "التصنيف: قطع زائد."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "T15",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(0)y²+(-6)x+(1)y+(10)=0.",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=0.",
+        "Δ = B²−4AC = (0)²−4(1)(0) = 0 − (0) = 0.",
+        "بما أن القطع غير منحل وΔ صفر.",
+        "التصنيف: قطع مكافئ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "T16",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (1)x²+(0)xy+(4)y²+(0)x+(8)y+(-32)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=1، B=0، C=4.",
+        "Δ = B²−4AC = (0)²−4(1)(4) = 0 − (16) = −16.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (73)x²+(-72)xy+(52)y²+(-364)x+(248)y+(452)=0.",
+      "answer": "قطع ناقص",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=73، B=−72، C=52.",
+        "Δ = B²−4AC = (−72)²−4(73)(52) = 5184 − (15184) = −10000.",
+        "بما أن القطع غير منحل وΔ سالب ولا يتحقق شرط الدائرة A=C وB=0.",
+        "التصنيف: قطع ناقص."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "دائرة",
+        "قطع مكافئ"
+      ]
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "دون إكمال المربع، صنف القطع غير المنحل (9)x²+(24)xy+(16)y²+(2)x+(11)y+(8)=0.",
+      "answer": "قطع مكافئ",
+      "steps": [
+        "معاملات الحدود التربيعية هي A=9، B=24، C=16.",
+        "Δ = B²−4AC = (24)²−4(9)(16) = 576 − (576) = 0.",
+        "بما أن القطع غير منحل وΔ صفر.",
+        "التصنيف: قطع مكافئ."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification",
+        "uae.g11.unified.u13.l05.conic_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "دائرة",
+        "قطع ناقص"
+      ]
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 37,
+      "printedPage": 364,
+      "topic": "تحديد القطوع المخروطية",
+      "prompt": "اكتب (4)x²+(-9)y²+(-8)x+(-36)y+(-68)=0 بالصيغة القياسية وصنف المنحنى ثم ارسمه.",
+      "answer": "(x−(1))²/9−(y−(-2))²/4=1؛ قطع زائد",
+      "steps": [
+        "أكمل المربعين: h=−(-8)/(2×4)=1، k=−(-36)/(2×-9)=-2.",
+        "بعد نقل الثوابت: (4)(x−(1))²+(-9)(y−(-2))²=36؛ بالقسمة على 36 نحصل على (x−(1))²/9−(y−(-2))²/4=1.",
+        "الحد الموجب x² يحدد اتجاه المحور القاطع؛ نصفه √9، ونصف المحور المرافق √4؛ ارسم الفرعين وخطي التقارب حول (1,-2)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u13.l05.discriminant_classification"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 37,
+      "printedPage": 364,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 37,
+      "printedPage": 364,
+      "item": "G1",
+      "group": "G1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "item": "E2c",
+      "group": "E2c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 38,
+      "printedPage": 365,
+      "item": "G2C",
+      "group": "G2C",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q13a",
+      "group": "Q13a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q13b",
+      "group": "Q13b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q13c",
+      "group": "Q13c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 39,
+      "printedPage": 366,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q43a",
+      "group": "Q43a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q43b",
+      "group": "Q43b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q43c",
+      "group": "Q43c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q43d",
+      "group": "Q43d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q44a",
+      "group": "Q44a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q44b",
+      "group": "Q44b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q44c",
+      "group": "Q44c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 40,
+      "printedPage": 367,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q59a",
+      "group": "Q59a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q59b",
+      "group": "Q59b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q59c",
+      "group": "Q59c",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 41,
+      "printedPage": 368,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 42,
+      "printedPage": 369,
+      "item": "LAB1",
+      "group": "LAB1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 42,
+      "printedPage": 369,
+      "item": "LAB2",
+      "group": "LAB2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "item": "LAB3",
+      "group": "LAB3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "item": "L1",
+      "group": "L1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "item": "L2",
+      "group": "L2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "item": "L3",
+      "group": "L3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "item": "L4",
+      "group": "L4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "item": "L5",
+      "group": "L5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 43,
+      "printedPage": 370,
+      "item": "L6",
+      "group": "L6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "item": "RE5",
+      "group": "RE5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "item": "R45",
+      "group": "R45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "item": "R46",
+      "group": "R46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "item": "R47",
+      "group": "R47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "item": "R48",
+      "group": "R48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "item": "R49",
+      "group": "R49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "item": "R50",
+      "group": "R50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "item": "R51",
+      "group": "R51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "item": "R52",
+      "group": "R52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "item": "R53a",
+      "group": "R53a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 73,
+      "printedPage": 400,
+      "item": "R53b",
+      "group": "R53b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T7",
+      "group": "T7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T8",
+      "group": "T8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T9",
+      "group": "T9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T10",
+      "group": "T10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T11",
+      "group": "T11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T12",
+      "group": "T12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T13",
+      "group": "T13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T14",
+      "group": "T14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T15",
+      "group": "T15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 76,
+      "printedPage": 403,
+      "item": "T16",
+      "group": "T16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 38,
+      "printedPage": 365,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 38,
+      "printedPage": 365,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 37,
+      "printedPage": 364,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E1 — قطع زائد",
+      "expected": "(x−(3))²/16−(y−(0))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "G1 — قطع ناقص",
+      "expected": "(x−(2))²/25+(y−(-3))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "Q1 — قطع ناقص",
+      "expected": "(y−(1))²/16+(x−(-1))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "Q2 — دائرة",
+      "expected": "(x−(0))²+(y−(0))²=16",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "Q3 — قطع زائد",
+      "expected": "(y−(-1))²/16−(x−(1))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "Q4 — قطع مكافئ",
+      "expected": "x=(16)(y−(-2))²+(2)",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "Q14 — قطع زائد",
+      "expected": "(x−(2))²/25−(y−(-3))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q17 — قطع مكافئ",
+      "expected": "y=(-2)(x−(0))²+(0)",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q20 — قطع مكافئ",
+      "expected": "x=(-2)(y−(3))²+(-2)",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q23 — قطع زائد",
+      "expected": "(y−(-1))²/25−(x−(1))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q34 — قطع زائد",
+      "expected": "(y−(-1))²/9−(x−(1))²/16=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q35 — قطع ناقص",
+      "expected": "(x−(3))²/16+(y−(2))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "Q36 — دائرة",
+      "expected": "(x−(3))²+(y−(2))²=16",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q37 — قطع زائد",
+      "expected": "(x−(3))²/16−(y−(2))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "Q43c — قطع ناقص",
+      "expected": "(x−(2))²/25+(y−(-1))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "LAB3 — قطع ناقص",
+      "expected": "(y−(-1))²/25+(x−(-2))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "L5 — قطع ناقص",
+      "expected": "(y−(1))²/36+(x−(-4))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "L6 — قطع ناقص",
+      "expected": "(x−(-4))²/36+(y−(1))²/9=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "RE5 — دائرة",
+      "expected": "(x−(2))²+(y−(-4))²=16",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
+    },
+    {
+      "group": "R53b — قطع ناقص",
+      "expected": "(x−(1))²/25+(y−(2))²/16=1",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-086-M2-37-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 37,
+        "printedPage": 364
+      },
+      "expectedMathematics": "القطوع المخروطية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-086-M2-37-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 37,
+        "printedPage": 364
+      },
+      "expectedMathematics": "الصيغة القياسية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-086-M2-38-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 38,
+        "printedPage": 365
+      },
+      "expectedMathematics": "المميز",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-086-M2-38-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 38,
+        "printedPage": 365
+      },
+      "expectedMathematics": "الدوران",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-086-M2-40-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 40,
+        "printedPage": 367
+      },
+      "expectedMathematics": "القطوع المنحلة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-086-M2-39-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 39,
+        "printedPage": 366
+      },
+      "expectedMathematics": "التطبيق والرسم",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-086-M2-42-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 42,
+        "printedPage": 369
+      },
+      "expectedMathematics": "مختبر الرسم",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:6-5 (ص PDF 37)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF37, direct visual review PDF37–43."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u13-l05-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "d1b6ca4007afa065850074e29a0cf2b2304ac0c87609b3ee18229590b2b1f421",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  },
+  "stageDSubstantiveDerivationRepair": {
+    "lessonOrdinal": 86,
+    "parent": "1a5e7e75073cafba3aa038fdddaba830b31900c8",
+    "patchSha": "351c347bf575f9920cef2fdd79ae980b4929c920",
+    "applied": [
+      "E1",
+      "G1",
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q13a",
+      "Q13b",
+      "Q13c",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q22",
+      "Q23",
+      "Q34",
+      "Q35",
+      "Q36",
+      "Q37",
+      "Q38",
+      "Q39",
+      "Q40",
+      "Q41",
+      "Q42",
+      "Q43a",
+      "Q43b",
+      "Q43c",
+      "Q43d",
+      "Q44a",
+      "Q44b",
+      "Q44c",
+      "Q45",
+      "Q46",
+      "Q47",
+      "Q48",
+      "Q49",
+      "Q50",
+      "Q51",
+      "Q52",
+      "Q53",
+      "Q54",
+      "Q55",
+      "Q56",
+      "Q57",
+      "Q58",
+      "Q59a",
+      "Q59b",
+      "Q59c",
+      "Q60",
+      "Q61",
+      "Q62",
+      "LAB1",
+      "LAB2",
+      "LAB3",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "RE5",
+      "R45",
+      "R46",
+      "R47",
+      "R48",
+      "R53a",
+      "R53b",
+      "COOLDOWN-3"
+    ],
+    "beforeResultMarkers": 0,
+    "beforeShortExamples": 72,
+    "remainingResultMarkers": 0,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "dc38bddd1ca3ed90abbe3c4a039c82fe3b1c16816df91b55586c63ad72208c92",
+    "newCanonicalBodySha256": "d1b6ca4007afa065850074e29a0cf2b2304ac0c87609b3ee18229590b2b1f421",
+    "hashDefinition": "nativeBytes",
+    "runtime": "NOT_RUN"
+  }
+}

@@ -52,12 +52,14 @@ test('Original independent arithmetic oracle catches incorrect polynomial exampl
   }
 });
 
-test('UAE Grade 10 Advanced and Grade 11 pathways are retired; adjacent levels preserved', () => {
+test('UAE Grade 10 Advanced and legacy Grade 11 pathways stay retired; approved Unified Grade 11 and adjacent levels preserved', () => {
   assert.doesNotMatch(registry, /new\(10,"Grade 10","Secondary","Advanced",true\)/);
   assert.match(registry, /new\(10,"Grade 10","Secondary","General",true\)/);
   assert.doesNotMatch(registry, /new\(11,"Grade 11","Secondary","(?:General|Advanced)",true\)/);
   assert.match(registry, /new\(12,"Grade 12","Secondary","Advanced",true\)/);
-  assert.match(registry, /uae\.Levels\.Count != 15/);
+  assert.match(registry, /new\(11,"Grade 11","Secondary","Unified",true\)/);
+  assert.equal((registry.match(/new\(11,"Grade 11","Secondary",/g)||[]).length,1);
+  assert.match(registry, /uae\.Levels\.Count != 16/);
 });
 
 test('U01L01 source-specified standard form, visual and original exit check are authored (not executed here)', () => {

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-038",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:01",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 39,
+  "nextEligibleLessonOrdinal": 39,
+  "sourceCounts": {
+    "numberedBodyLocations": 86,
+    "labNumberedLocations": 0,
+    "midpointReviewLocations": 0,
+    "unitReviewLocations": 0,
+    "unitTestLocations": 0,
+    "instructionalLocations": 26,
+    "sharedGroups": 113,
+    "nativeVisualEntries": 9,
+    "sourceLearningActions": 127,
+    "printedMultipartChildren": 23,
+    "visualFunctions": 8
+  },
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "bf2cc0c3c18f818ac3cad40b19b4b194f0933e14",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l01-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "20d35b40e731321db92ad777544df811b0a43ffa1cf6d778696b0ab570178565",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-038-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-038-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-038-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.PowerRadical.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalProductTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-038-teacher-rubric.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-038-targeted-test-fixtures.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-038-source-evidence.md"
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceLimitations": [
+    {
+      "id": "G11-038-COOLDOWN",
+      "reason": "Teacher-only original not inspected.",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "alternative": "Original skill-aligned cooldown authored."
+    },
+    {
+      "id": "G11-038-SOURCE-SCOPE",
+      "reason": "Approved index specifies G2 only.",
+      "status": "VISIBLE_EDITION_SCOPE_REVIEWED",
+      "alternative": "G2 PDF75–83 reviewed; no unsupported edition claim."
+    }
+  ],
+  "stageDOutstanding": [
+    "Independent measured source coverage",
+    "Targeted test execution, Arabic runtime rendering, interaction/answer verification and routing, security and CI"
+  ],
+  "continuationLog": {
+    "startUtc": "2026-12-02T03:44:55.552941+00:00",
+    "endUtc": "2026-12-02T03:44:55.756382+00:00",
+    "timingNote": "Local integration interval only; full elapsed time not established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalProductTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 38,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:01",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "patchBlob": "c89abf9114a46e2af0ad80af687650cdf403f890",
+    "repairedExamples": 58,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "9470a2c9ea0ec4f3317440086cc660f64da54b8396bf692095e278db092063b9",
+    "newCanonicalBodySha256": "20d35b40e731321db92ad777544df811b0a43ffa1cf6d778696b0ab570178565",
+    "hashDefinition": "SHA256 UTF-8 compact JSON.stringify(native.Lessons[0])",
+    "mirrorVerification": "exact old question, title, answer and steps; applied previously prepared derivations",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_CANDIDATE_PREPARATION"
+  }
+}

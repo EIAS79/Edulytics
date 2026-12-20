@@ -224,6 +224,101 @@ def grade8_syntactically_valid_wrong_answer(correct, family=None):
     return grade7_syntactically_valid_wrong_answer(correct, family)
 
 
+def grade11_syntactically_valid_wrong_answer(correct, family, parameter_json):
+    """Use only the declared answer schema for the G11 negative control."""
+    if family in {"uae.g11.unified.u03.l07.matrix_product_dimensions",
+                  "uae.g11.unified.u03.l07.matrix_product_full",
+                  "uae.g11.unified.u03.l07.matrix_inverse"}:
+        # The declared alternative to a numeric matrix response is "undefined".
+        payload = json.loads(parameter_json)
+        params = payload.get("parameters", payload)
+        undefined = "".join(correct.split()) == "غيرمعرف"
+        if family.endswith(".matrix_inverse"):
+            mode = params.get("mode")
+            if type(mode) is not int or not 0 <= mode <= 3:
+                raise ValueError("Invalid G11 inverse parameters")
+            count = (2 + mode % 2) ** 2
+        else:
+            m, k, p, n = (params.get(key) for key in ("m", "k", "p", "n"))
+            limit = 10 if family.endswith("_dimensions") else 4
+            if any(type(x) is not int or not 1 <= x <= limit for x in (m, k, p, n)):
+                raise ValueError("Invalid G11 product dimensions")
+            if undefined != (k != p):
+                raise ValueError("Inconsistent matrix product key")
+            if family.endswith("_dimensions") and undefined:
+                return f"{m},{n}"
+            count = 2 if family.endswith("_dimensions") else m * n
+        if undefined:
+            return ",".join(["0"] * count)
+        if len(correct.split(",")) != count:
+            raise ValueError("Unexpected matrix answer size")
+        return "غير معرف"
+    if family == "calculus.polynomial.derivative.exact":
+        # A derivative such as 2x has no standalone numeric token.
+        # Add a constant without changing any exponent.
+        if not isinstance(correct, str) or not re.fullmatch(
+                r"[+-]?(?:[0-9]*x(?:\^2)?|[0-9]+)(?:[+-](?:[0-9]*x(?:\^2)?|[0-9]+))*", correct):
+            raise ValueError("Invalid G11 polynomial response")
+        return correct + "+1"
+    if family == "uae.g11.unified.u04.l06.rational_candidate_set":
+        # The complete sorted divisor list can exceed the generic G6 length limit.
+        # Its least element is -abs(constant term). One less cannot divide it.
+        from fractions import Fraction
+        if not isinstance(correct, str) or not 1 <= len(correct) <= 4096:
+            raise ValueError("Invalid G11 rational candidate list length")
+        fields = correct.split(",")
+        if not all(re.fullmatch(r"-?[1-9][0-9]*(?:/[1-9][0-9]*)?", f) for f in fields):
+            raise ValueError("Invalid G11 rational candidate syntax")
+        values = [Fraction(f) for f in fields]
+        if (values != sorted(set(values)) or values[0].denominator != 1
+                or values[0] >= 0 or values[-1] != -values[0]):
+            raise ValueError("Invalid G11 rational candidate bounds")
+        fields[0] = str(values[0] - 1)
+        return ",".join(fields)
+    if family == "uae.g11.unified.u02.l07.parent_classify":
+        choices = ("\u062b\u0627\u0628\u062a\u0629", "\u062e\u0637\u064a\u0629", "\u062a\u0631\u0628\u064a\u0639\u064a\u0629", "\u062a\u0643\u0639\u064a\u0628\u064a\u0629", "\u062c\u0630\u0631\u064a\u0629", "\u0645\u0642\u0644\u0648\u0628", "\u0642\u064a\u0645\u0629 \u0645\u0637\u0644\u0642\u0629", "\u0623\u0643\u0628\u0631 \u0639\u062f\u062f \u0635\u062d\u064a\u062d")
+        # The engine stores compound Arabic category names without spaces.
+        # Compare normalized labels but submit a different declared display label.
+        canonical_choices = tuple(re.sub(r"\s+", "", choice) for choice in choices)
+        value = re.sub(r"\s+", "", correct)
+        if value not in canonical_choices:
+            raise ValueError("Unknown G11 parent function category")
+        return choices[(canonical_choices.index(value) + 1) % len(choices)]
+    if family == "uae.g11.unified.u01.l06.compound_interval":
+        value = re.sub(r"\s+", "", correct)
+        # The exact engine accepts empty and all-real solution sets.
+        # Either is a distinct, well-formed negative control for its opposite.
+        if value == "\u2205":
+            return "\u211d"
+        if value == "\u211d" or re.fullmatch(r"[\[(][^,]+,[^\])]+[\])](?:\u222a[\[(][^,]+,[^\])]+[\])])*", value):
+            return "\u2205"
+        raise ValueError("Unknown G11 compound interval schema")
+    if family == "uae.g11.unified.u05.l05.affine_nth_root_equation":
+        value = correct.strip()
+        if value in ("\u0644\u0627 \u064a\u0648\u062c\u062f", "\u0644\u0627 \u062a\u0648\u062c\u062f", "none"):
+            return "0"
+        if re.fullmatch(r"[+-]?\d+(?:/[1-9]\d*)?", value):
+            return "\u0644\u0627 \u064a\u0648\u062c\u062f"
+        raise ValueError("Unknown G11 affine root response")
+    if family == "uae.g11.unified.u01.l02.number_sets":
+        fields = correct.strip().upper().split(",")
+        if not fields or len(fields) != len(set(fields)) or not set(fields) <= set("NWZQIR") or "R" not in fields:
+            raise ValueError("Invalid G11 set-membership response schema")
+        # A mathematically false, but syntactically permitted membership list.
+        return "I,R" if "I" not in fields else "Q,R"
+    if family == "uae.g11.unified.u03.l06.matrix_linear_combination":
+        payload = json.loads(parameter_json)
+        params = payload.get("parameters", payload)
+        rows, cols, other = (params[k] for k in ("rows", "cols", "other"))
+        if any(type(x) is not int or not 1 <= x <= 4 for x in (rows, cols, other)):
+            raise ValueError("Invalid G11 matrix dimensions")
+        # Both forms are expressly allowed by the actual question prompt.
+        if cols != other:
+            return ",".join(["0"] * (rows * cols))
+        return "\u063a\u064a\u0631 \u0645\u0639\u0631\u0641\u0629"
+    return grade8_syntactically_valid_wrong_answer(correct, family)
+
+
 def syntactically_valid_wrong_answer(correct, family=None):
     """Create a real incorrect Grade 1 submission, preserving its answer
     field/schema; unlike a malformed sentinel, this exercises math grading.
@@ -336,7 +431,7 @@ def syntactically_valid_wrong_answer(correct, family=None):
         raise ValueError("Valid-wrong fixture not distinct from expected")
     return wrong
 
-def probe_lesson(opener,base,lesson_id,adoption_id,csrf,idempotency_key,sql,answer_mode="correct",wrong_answer_profile=None):
+def probe_lesson(opener,base,lesson_id,adoption_id,csrf,idempotency_key,sql,answer_mode="correct",wrong_answer_profile=None,expected_family=None):
     """Generate, submit and check one real scoped Practice question."""
     if answer_mode not in ("correct","malformed","well_formed_wrong"):
         return {"status":"INVALID_PROBE_ANSWER_MODE"}
@@ -395,6 +490,9 @@ def probe_lesson(opener,base,lesson_id,adoption_id,csrf,idempotency_key,sql,answ
         if len(row)!=5 or row[0].lower()!=lesson_id.lower() or not row[2] or not row[3].strip():
             return {"status":"QUESTION_FAMILY_OR_ANSWER_MISSING"}
         _,item_id,family,answer,parameter_json=row
+        if expected_family is not None and family != expected_family:
+            return {"status":"TARGET_FAMILY_NOT_SELECTED","family":family}
+
         # Original 2021 G1 U03 L14 Stage 2: only a genuinely generated
         # two-card mode must show the first-party two-blank SVG in the
         # authenticated student's real Practice page. This is a targeted
@@ -441,7 +539,9 @@ def probe_lesson(opener,base,lesson_id,adoption_id,csrf,idempotency_key,sql,answ
                 return {"status":"SURVEY_REQUIRES_HUMAN_NOT_VALID_WRONG_FIXTURE","family":family}
             # G2 reuses many first-party/shared numeric and category families.
             # Opt-in only: never change existing US or G1 negative controls.
-            if wrong_answer_profile == "uae-g7":
+            if wrong_answer_profile == "uae-g11":
+                answer=grade11_syntactically_valid_wrong_answer(answer,family,parameter_json)
+            elif wrong_answer_profile == "uae-g7":
                 answer=grade7_syntactically_valid_wrong_answer(answer,family)
             elif wrong_answer_profile in ("uae-g8", "uae-g9"):
                 # UAE G9 uses the same mathematically valid categorical
@@ -509,7 +609,8 @@ def probe_lesson(opener,base,lesson_id,adoption_id,csrf,idempotency_key,sql,answ
     except urllib.error.HTTPError as exc:
         return {"status":"HTTP_ERROR","httpStatus":exc.code}
     except (ValueError,TypeError,IndexError,AssertionError) as exc:
-        return {"status":"PROBE_ASSERTION_OR_PARSE_ERROR","errorType":type(exc).__name__}
+        return {"status":"PROBE_ASSERTION_OR_PARSE_ERROR","errorType":type(exc).__name__,
+                "family":locals().get("family")}
     except (urllib.error.URLError,TimeoutError,ConnectionError,OSError,
             subprocess.CalledProcessError) as exc:
         return {"status":"NETWORK_OR_DB_ERROR","errorType":type(exc).__name__}
@@ -536,6 +637,76 @@ def summarize(rows):
 if __name__=="__main__":
     import unittest
     class ProbeTests(unittest.TestCase):
+        def test_matrix_controls_use_declared_alternatives(self):
+            check = grade11_syntactically_valid_wrong_answer
+            prefix = "uae.g11.unified.u03.l07."
+            data = dict(m=2, k=3, p=4, n=2, mode=3)
+            for key, expected in (("matrix_product_dimensions", "2,2"),
+                                  ("matrix_product_full", "0,0,0,0"),
+                                  ("matrix_inverse", ",".join(["0"] * 9))):
+                self.assertEqual(check("غير معرف", prefix+key, json.dumps(data)), expected)
+            data["p"] = 3
+            self.assertEqual(check("2,2", prefix+"matrix_product_dimensions", json.dumps(data)), "غير معرف")
+            self.assertRaises(ValueError, check, "غير معرف", prefix+"matrix_product_full", json.dumps(data))
+
+        def test_derivative_negative_control_is_a_distinct_polynomial(self):
+            family = "calculus.polynomial.derivative.exact"
+            for value in ("0", "x", "-2x", "6x^2-2x+3", "-9x^2+2"):
+                self.assertEqual(grade11_syntactically_valid_wrong_answer(value, family, "{}"), value + "+1")
+            for bad in ("", "x^", "x/", "x+y"):
+                self.assertRaises(ValueError, grade11_syntactically_valid_wrong_answer, bad, family, "{}")
+
+        def test_g11_rational_candidate_control_preserves_long_sorted_schema(self):
+            family = "uae.g11.unified.u04.l06.rational_candidate_set"
+            fields = [str(n) for n in range(-60, 61) if n and 60 % n == 0]
+            from fractions import Fraction
+            candidates = sorted(
+                {Fraction(int(n), d) for n in fields for d in (1, 7, 11, 77)})
+            answer = ",".join(map(str, candidates))
+            self.assertGreater(len(answer), 128)
+            wrong = grade11_syntactically_valid_wrong_answer(answer, family, "{}")
+            self.assertEqual(wrong, "-61," + answer.split(",", 1)[1])
+            for bad in ("", "1,2", "-1,1,1", "-1,1/0,1", "-1,0,1"):
+                self.assertRaises(ValueError, grade11_syntactically_valid_wrong_answer, bad, family, "{}")
+
+        def test_g11_negative_controls_use_declared_response_domain(self):
+            parent="uae.g11.unified.u02.l07.parent_classify"
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("\u062b\u0627\u0628\u062a\u0629",parent,"{}"),"\u062e\u0637\u064a\u0629")
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("\u0623\u0643\u0628\u0631 \u0639\u062f\u062f \u0635\u062d\u064a\u062d",parent,"{}"),"\u062b\u0627\u0628\u062a\u0629")
+            # All eight actual engine outputs, including compact compound names.
+            categories = ("ثابتة", "خطية", "تربيعية", "تكعيبية", "جذرية", "مقلوب", "قيمة مطلقة", "أكبر عدد صحيح")
+            for index, category in enumerate(categories):
+                for stored in (category, category.replace(" ", "")):
+                    with self.subTest(category=category, stored=stored):
+                        wrong = grade11_syntactically_valid_wrong_answer(stored, parent, "{}")
+                        self.assertEqual(wrong, categories[(index + 1) % len(categories)])
+                        self.assertNotEqual(wrong.replace(" ", ""), stored.replace(" ", ""))
+            with self.assertRaises(ValueError):
+                grade11_syntactically_valid_wrong_answer("invalid", parent, "{}")
+            interval="uae.g11.unified.u01.l06.compound_interval"
+            for value in ("(-1/2,7)", "(-\u221e,-7)\u222a(11/2,\u221e)", "[2,4)", "\u211d"):
+                self.assertEqual(grade11_syntactically_valid_wrong_answer(value,interval,"{}"),"\u2205")
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("\u2205",interval,"{}"),"\u211d")
+            with self.assertRaises(ValueError):
+                grade11_syntactically_valid_wrong_answer("invalid",interval,"{}")
+
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("(-\u221e,-7) \u222a (11/2,\u221e)",interval,"{}"),"\u2205")
+            root="uae.g11.unified.u05.l05.affine_nth_root_equation"
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("\u0644\u0627 \u064a\u0648\u062c\u062f",root,"{}"),"0")
+            for value in ("0","-3/7","17"):
+                self.assertEqual(grade11_syntactically_valid_wrong_answer(value,root,"{}"),"\u0644\u0627 \u064a\u0648\u062c\u062f")
+            with self.assertRaises(ValueError):
+                grade11_syntactically_valid_wrong_answer("invalid",root,"{}")
+
+            sets="uae.g11.unified.u01.l02.number_sets"
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("N,W,Z,Q,R", sets, "{}"), "I,R")
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("I,R", sets, "{}"), "Q,R")
+            matrix="uae.g11.unified.u03.l06.matrix_linear_combination"
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("undefined", matrix,
+                '{"parameters":{"rows":2,"cols":2,"other":3}}'), "0,0,0,0")
+            self.assertEqual(grade11_syntactically_valid_wrong_answer("1,2,3,4", matrix,
+                '{"parameters":{"rows":2,"cols":2,"other":2}}'), "\u063a\u064a\u0631 \u0645\u0639\u0631\u0641\u0629")
+
         def test_g6_well_formed_wrong_is_numeric_and_g1_does_not_change(self):
             self.assertEqual(grade6_syntactically_valid_wrong_answer("-4"),"7")
             self.assertEqual(syntactically_valid_wrong_answer("7","uae.g2.u01.l01.commutative_add"),"18")

@@ -1,0 +1,6236 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-035",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+  "title": "العمليات الحسابية على التعابير الجذرية",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "T3",
+      "file": "03.pdf",
+      "start": 128,
+      "count": 7,
+      "review": "VISIBLE_PAGE_SPAN_REVIEWED",
+      "printedStart": 521,
+      "sha256": "163df65bd8ad56eec309210456922c7bd2e36952a8a29ad2486a4526c2c30d5b",
+      "edition": "2023–2024 cover; 2022–2023 interior",
+      "pathway": "Applied",
+      "term": "T3",
+      "location": "Grade_11/01_Student_Books/New folder/03.pdf"
+    },
+    {
+      "book": "G1",
+      "file": "العام01.pdf",
+      "edition": "2018 copyright",
+      "start": 323,
+      "count": 7,
+      "printedStart": 301,
+      "review": "VISIBLE_PAGE_SPAN_REVIEWED",
+      "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+      "pathway": "General",
+      "term": "T1",
+      "location": "Grade_11/01_Student_Books/New folder/العام01.pdf"
+    }
+  ],
+  "sections": [
+    {
+      "title": "تبسيط الجذور",
+      "explanation": "خاصيتا الضرب والقسمة تصلحان عندما تكون الجذور حقيقية والمقام غير صفر. استخرج القوى الكاملة واختزل الرتبة عند الإمكان، واستعمل القيمة المطلقة عند الحاجة.",
+      "example": "√72=6√2."
+    },
+    {
+      "title": "إنطاق المقام",
+      "explanation": "أكمل أسس عوامل المقام إلى مضاعف رتبة الجذر بضرب البسط والمقام في عامل مكافئ. لا تغير المجال الأصلي.",
+      "example": "1/∛2=∛4/2."
+    },
+    {
+      "title": "الجمع والطرح والضرب",
+      "explanation": "بسّط كل جذر أولًا. لا تجمع إلا الحدود المتساوية في الرتبة والمجذور. في الضرب وزع ثم بسّط.",
+      "example": "2√12+√27=7√3."
+    },
+    {
+      "title": "المرافق",
+      "explanation": "المرافق يغير إشارة الحد الثاني. حاصل ضرب (a+b√d)(a−b√d)=a²−b²d، ويساعد في إنطاق المقام بشرط عدم صفريته.",
+      "example": "1/(3+√2)=(3−√2)/7."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "INTRO",
+      "topic": "نسبة هندسية",
+      "prompt": "نسبة تعليمية r=3/(√7−2). اكتبها دون جذر في المقام.",
+      "answer": "r=√7+2؛ لأن (√7−2)(√7+2)=3.",
+      "steps": [
+        "مرافق المقام √7−2 هو √7+2؛ نضرب البسط والمقام فيه.",
+        "المقام (√7−2)(√7+2)=7−4=3.",
+        "إذن r=3(√7+2)/3=√7+2."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "r=√7+2؛ لأن (√7−2)(√7+2)=3."
+    },
+    {
+      "id": "PRODUCT",
+      "topic": "خاصية الضرب",
+      "prompt": "متى يصح ⁿ√(ab)=ⁿ√a·ⁿ√b في ℝ؟",
+      "answer": "للدليل الزوجي عندما a,b≥0؛ وللدليل الفردي لجميع a,b الحقيقيين.",
+      "steps": [
+        "إذا n زوجي، وجود الجذرين الحقيقيين ⁿ√a وⁿ√b يشترط a,b≥0.",
+        "حاصل ضرب الجذرين له القوة n تساوي ab؛ وفي الزوجي يكون حاصل الضرب غير سالب، فهو الجذر الرئيسي.",
+        "إذا n فردي، فالجذران معرفان لكل a,b∈ℝ، والقوة n تقابلية؛ فتثبت الخاصية دون قيد الإشارة."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "للدليل الزوجي عندما a,b≥0؛ وللدليل الفردي لجميع a,b الحقيقيين."
+    },
+    {
+      "id": "EX1A",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط √(50x¹⁰)، حيث x حقيقي.",
+      "answer": "5|x|⁵√2.",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "5|x|⁵√2."
+    },
+    {
+      "id": "EX1B",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط ⁴√(81a²⁰b⁹)، حيث a حقيقي وb≥0.",
+      "answer": "3|a|⁵b²⁴√b.",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "3|a|⁵b²⁴√b."
+    },
+    {
+      "id": "G1A",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط √(20c^4d^5)، بافتراض المتغيرات موجبة.",
+      "answer": "2c^2d^2√(5d)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "2c^2d^2√(5d)"
+    },
+    {
+      "id": "G1B",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط ³√(64y^9z^8)، بافتراض المتغيرات موجبة.",
+      "answer": "4y^3z^2³√(z^2)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "4y^3z^2³√(z^2)"
+    },
+    {
+      "id": "QUOT",
+      "topic": "خاصية القسمة",
+      "prompt": "متى يصح ⁿ√(a/b)=ⁿ√a/ⁿ√b؟",
+      "answer": "عندما تكون الجذور حقيقية والمقام غير صفر؛ للزوجي a≥0 وb>0، وللفردي b≠0.",
+      "steps": [
+        "يشترط أن يكون ⁿ√b معرفًا وغير صفر.",
+        "إذا n زوجي يلزم a≥0 وb>0؛ وإذا فردي يكفي b≠0 مع a,b حقيقيين.",
+        "نرفع (ⁿ√a)/(ⁿ√b) للقوة n فنحصل على a/b؛ ومع شرط الإشارة للزوجي نحصل على الجذر الرئيسي المطلوب."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "عندما تكون الجذور حقيقية والمقام غير صفر؛ للزوجي a≥0 وb>0، وللفردي b≠0."
+    },
+    {
+      "id": "RATIONAL",
+      "topic": "إنطاق المقام",
+      "prompt": "ما العامل الذي تضرب به مقام ⁵√(3²) لجعله عددًا صحيحًا؟",
+      "answer": "⁵√(3³)؛ حاصل الضرب ⁵√(3⁵)=3.",
+      "steps": [
+        "المقام ⁵√(3²)، ونحتاج داخل الجذر أسًا من مضاعفات 5.",
+        "الأس المكمل هو 5−2=3، لذا نضرب في ⁵√(3³).",
+        "حاصل الضرب ⁵√(3⁵)=3؛ في الكسر نضرب البسط أيضًا بالعامل نفسه."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "RATIONAL-table"
+      ],
+      "check": "⁵√(3³)؛ حاصل الضرب ⁵√(3⁵)=3."
+    },
+    {
+      "id": "EX2A",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط √((x^8)/(y^9))، والمتغيرات موجبة.",
+      "answer": "x^4√(y)/(y^5)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x^4√(y)/(y^5)"
+    },
+    {
+      "id": "EX2B",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط ⁴√((7)/(3x))، والمتغيرات موجبة.",
+      "answer": "⁴√(189x^3)/(3x)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "⁴√(189x^3)/(3x)"
+    },
+    {
+      "id": "G2A",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط √(a^7)/√(b^3)، والمتغيرات موجبة.",
+      "answer": "a^3√(ab)/(b^2)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "a^3√(ab)/(b^2)"
+    },
+    {
+      "id": "G2B",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط ⁵√((2)/(3y))، والمتغيرات موجبة.",
+      "answer": "⁵√(162y^4)/(3y)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "⁵√(162y^4)/(3y)"
+    },
+    {
+      "id": "LIKE",
+      "topic": "الجذور المتشابهة",
+      "prompt": "هل √12 و√27 متشابهان بعد التبسيط؟ وهل √3 و∛3 متشابهان؟",
+      "answer": "الأولان 2√3 و3√3 متشابهان؛ الثانيان مختلفا الرتبة.",
+      "steps": [
+        "نفكك 12=4×3 و27=9×3، فنحصل على 2√3 و3√3.",
+        "بعد التبسيط اتحد المجذور 3 والدليل 2، لذلك هما متشابهان ويمكن جمع المعاملين.",
+        "√3 و∛3 لهما دليلان مختلفان (2 و3)، فلا يجمعان بوصفهما حدين جذريين متشابهين."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "الأولان 2√3 و3√3 متشابهان؛ الثانيان مختلفا الرتبة."
+    },
+    {
+      "id": "NORMAL",
+      "topic": "أبسط صورة",
+      "prompt": "اذكر شروط أبسط صورة لتعبير جذري.",
+      "answer": "رتبة مختزلة عند الإمكان؛ لا قوة كاملة غير 1 داخل الجذر، ولا كسر داخل المجذور ولا جذر في المقام.",
+      "steps": [
+        "اختزل الدليل والأس المشترك عند إمكانه مع مراعاة القيمة المطلقة للجذر الزوجي.",
+        "أخرج عوامل القوى الكاملة من المجذور؛ مثل √12=2√3.",
+        "أزل الكسور من المجذور والجذور من المقام باستعمال خواص القسمة أو إنطاق المقام."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "رتبة مختزلة عند الإمكان؛ لا قوة كاملة غير 1 داخل الجذر، ولا كسر داخل المجذور ولا جذر في المقام."
+    },
+    {
+      "id": "EX3",
+      "topic": "ضرب الجذور المتساوية الرتبة",
+      "prompt": "بسّط 4·³√(-18ab^4) × 2·³√(12a^2b^2)، والمتغيرات موجبة.",
+      "answer": "-48ab^2",
+      "steps": [
+        "نضرب المعاملين 4×2=8 وندمج الجذرين التكعيبيين.",
+        "المجذور (−18ab⁴)(12a²b²)=−216a³b⁶=(−6ab²)³.",
+        "إذن 8∛((−6ab²)³)=−48ab²."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "-48ab^2"
+    },
+    {
+      "id": "G3A",
+      "topic": "ضرب الجذور المتساوية الرتبة",
+      "prompt": "بسّط 4·√(12c^3d^5) × 3·√(3cd^3)، والمتغيرات موجبة.",
+      "answer": "72c^2d^4",
+      "steps": [
+        "نضرب المعاملين 4×3=12، وندمج المجذورين.",
+        "(12c³d⁵)(3cd³)=36c⁴d⁸=(6c²d⁴)².",
+        "لأن المتغيرات موجبة فإن الناتج 12×6c²d⁴=72c²d⁴."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "72c^2d^4"
+    },
+    {
+      "id": "G3B",
+      "topic": "ضرب الجذور المتساوية الرتبة",
+      "prompt": "بسّط 3·³√(4x^3y^2) × 2·³√(2x^3y^4)، والمتغيرات موجبة.",
+      "answer": "12x^2y^2",
+      "steps": [
+        "المعامل 3×2=6، وداخل الجذر التكعيبي 4x³y²×2x³y⁴=8x⁶y⁶.",
+        "المجذور (2x²y²)³، لذا الجذر 2x²y².",
+        "الناتج 6×2x²y²=12x²y²."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "12x^2y^2"
+    },
+    {
+      "id": "EX4",
+      "topic": "جمع وطرح الجذور",
+      "prompt": "بسّط 1√72 − 3√8.",
+      "answer": "0",
+      "steps": [
+        "√72=√(36×2)=6√2.",
+        "√8=√(4×2)=2√2؛ إذن 3√8=6√2.",
+        "الفرق 6√2−6√2=0."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "0"
+    },
+    {
+      "id": "G4A",
+      "topic": "جمع وطرح الجذور",
+      "prompt": "بسّط 3√12 + 2√75.",
+      "answer": "16√3",
+      "steps": [
+        "√12=2√3، فيصبح الحد الأول 6√3.",
+        "√75=5√3، فيصبح الحد الثاني 10√3.",
+        "نجمع المعاملين: (6+10)√3=16√3."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "16√3"
+    },
+    {
+      "id": "G4B",
+      "topic": "جمع وطرح الجذور",
+      "prompt": "بسّط 4√20 + 3√45 − 1√180.",
+      "answer": "11√5",
+      "steps": [
+        "√20=2√5 و√45=3√5 و√180=6√5.",
+        "نعوض: 4×2√5+3×3√5−6√5.",
+        "نجمع 8+9−6=11؛ الناتج 11√5."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "11√5"
+    },
+    {
+      "id": "EX5",
+      "topic": "ضرب تعبيرين جذريين",
+      "prompt": "بسّط (4√2+3√3)(−5+2√2).",
+      "answer": "16−20√2−15√3+6√6",
+      "steps": [
+        "نوزع الحد الأول: 4√2(−5+2√2)=−20√2+16.",
+        "نوزع الحد الثاني: 3√3(−5+2√2)=−15√3+6√6.",
+        "نجمع: 16−20√2−15√3+6√6."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "16−20√2−15√3+6√6"
+    },
+    {
+      "id": "G5A",
+      "topic": "ضرب تعبيرين جذريين",
+      "prompt": "بسّط (−3+4√3)(2√2+3√5).",
+      "answer": "−6√2−9√5+8√6+12√15",
+      "steps": [
+        "نوزع −3: −6√2−9√5.",
+        "نوزع 4√3: 8√6+12√15.",
+        "نجمع الحدود المختلفة: −6√2−9√5+8√6+12√15."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "−6√2−9√5+8√6+12√15"
+    },
+    {
+      "id": "G5B",
+      "topic": "ضرب تعبيرين جذريين",
+      "prompt": "بسّط (5√2−2√3)(5√2+2√3).",
+      "answer": "38",
+      "steps": [
+        "نكتب التعبير على صورة (u−v)(u+v)، حيث u=5√2 وv=2√3.",
+        "نطبق فرق المربعين: u²−v²=25×2−4×3.",
+        "الناتج 50−12=38."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "38"
+    },
+    {
+      "id": "EX6",
+      "topic": "إنطاق المقام بالمرافق",
+      "prompt": "بسّط (4)/(−1+√5).",
+      "answer": "1+√5",
+      "steps": [
+        "مرافق −1+√5 هو −1−√5؛ نضرب البسط والمقام فيه.",
+        "المقام (−1)²−5=−4 والبسط 4(−1−√5).",
+        "القسمة على −4 تعطي 1+√5."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "1+√5"
+    },
+    {
+      "id": "G6",
+      "topic": "هندسة وإنطاق المقام",
+      "prompt": "مستطيل مساحته 480 قدم²، عرضه x+8√3 قدم (من مثلث قائم زاويته 60° وقاعدته 8). عبر عن طوله L دون جذر في المقام.",
+      "answer": "L=480/(x+8√3)=480(x−8√3)/(x²−192) إذا x≥0 وx≠8√3؛ وعند x=8√3، L=10√3 قدم.",
+      "steps": [
+        "من A=LW نحصل على L=480/(x+8√3) للمجال الفيزيائي x≥0.",
+        "إذا x≠8√3 نضرب في (x−8√3)/(x−8√3)، فيكون المقام x²−192.",
+        "إذن L=480(x−8√3)/(x²−192). عند x=8√3 نستخدم الصيغة الأصلية: 480/(16√3)=10√3 قدم."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "G6-rect"
+      ],
+      "check": "L=480/(x+8√3)=480(x−8√3)/(x²−192) إذا x≥0 وx≠8√3؛ وعند x=8√3، L=10√3 قدم."
+    },
+    {
+      "id": "Q1",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط √(49ab^4c^7)، بافتراض المتغيرات موجبة.",
+      "answer": "7b^2c^3√(ac)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "7b^2c^3√(ac)"
+    },
+    {
+      "id": "Q2",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط √(196x^5y^7)، بافتراض المتغيرات موجبة.",
+      "answer": "14x^2y^3√(xy)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "14x^2y^3√(xy)"
+    },
+    {
+      "id": "Q3",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط √(c^7)/√(d^5)، والمتغيرات موجبة.",
+      "answer": "c^3√(cd)/(d^3)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "c^3√(cd)/(d^3)"
+    },
+    {
+      "id": "Q4",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط ⁴√((7x)/(5y))، والمتغيرات موجبة.",
+      "answer": "⁴√(875xy^3)/(5y)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "⁴√(875xy^3)/(5y)"
+    },
+    {
+      "id": "Q5",
+      "topic": "ضرب الجذور المتساوية الرتبة",
+      "prompt": "بسّط 4·√(3x) × 2·√(12x)، والمتغيرات موجبة.",
+      "answer": "48x",
+      "steps": [
+        "المعامل 4×2=8 والمجذور 3x×12x=36x².",
+        "لأن x>0، √(36x²)=6x.",
+        "الناتج 8×6x=48x."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "48x"
+    },
+    {
+      "id": "Q6",
+      "topic": "ضرب الجذور المتساوية الرتبة",
+      "prompt": "بسّط 3·√(7a^5) × 1·√(63a^3)، والمتغيرات موجبة.",
+      "answer": "63a^4",
+      "steps": [
+        "المعامل 3×1=3 والمجذور 7a⁵×63a³=441a⁸.",
+        "√(441a⁸)=21a⁴.",
+        "الناتج 3×21a⁴=63a⁴."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "63a^4"
+    },
+    {
+      "id": "Q7",
+      "topic": "ضرب الجذور المتساوية الرتبة",
+      "prompt": "بسّط 2·³√(54xy) × 3·³√(4x^2y^2)، والمتغيرات موجبة.",
+      "answer": "36xy",
+      "steps": [
+        "المعامل 2×3=6 والمجذور 54xy×4x²y²=216x³y³.",
+        "∛(216x³y³)=6xy.",
+        "الناتج 6×6xy=36xy."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "36xy"
+    },
+    {
+      "id": "Q8",
+      "topic": "ضرب الجذور المتساوية الرتبة",
+      "prompt": "بسّط 1·⁴√(2x^3y^2) × 1·⁴√(8xy^2)، والمتغيرات موجبة.",
+      "answer": "2xy",
+      "steps": [
+        "ندمج الجذرين: ⁴√(2x³y²×8xy²)=⁴√(16x⁴y⁴).",
+        "نكتب المجذور (2xy)⁴.",
+        "لأن x,y موجبان، الجذر الرئيسي 2xy."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "2xy"
+    },
+    {
+      "id": "Q9",
+      "topic": "جمع وطرح الجذور",
+      "prompt": "بسّط 4√50 + 1√48 + 3√75.",
+      "answer": "20√2+19√3",
+      "steps": [
+        "√50=5√2 و√48=4√3 و√75=5√3.",
+        "نعوض: 20√2+4√3+15√3.",
+        "نجمع المتشابه: 20√2+19√3."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "20√2+19√3"
+    },
+    {
+      "id": "Q10",
+      "topic": "جمع وطرح الجذور",
+      "prompt": "بسّط 3√60 + 2√28 − 1√240.",
+      "answer": "4√7+2√15",
+      "steps": [
+        "√60=2√15 و√28=2√7 و√240=4√15.",
+        "نعوض: 6√15+4√7−4√15.",
+        "الناتج 4√7+2√15."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "4√7+2√15"
+    },
+    {
+      "id": "Q11",
+      "topic": "ضرب تعبيرين جذريين",
+      "prompt": "بسّط (3+4√5)(2√3+3√5).",
+      "answer": "60+6√3+9√5+8√15",
+      "steps": [
+        "نوزع 3: 6√3+9√5.",
+        "نوزع 4√5: 8√15+12×5=8√15+60.",
+        "الناتج 60+6√3+9√5+8√15."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "60+6√3+9√5+8√15"
+    },
+    {
+      "id": "Q12",
+      "topic": "ضرب تعبيرين جذريين",
+      "prompt": "بسّط (−3√2+6√3)(3√2+6√3).",
+      "answer": "90",
+      "steps": [
+        "نرتب العاملين على صورة (6√3−3√2)(6√3+3√2).",
+        "فرق المربعين (6√3)²−(3√2)²=36×3−9×2.",
+        "الناتج 108−18=90."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "90"
+    },
+    {
+      "id": "Q13",
+      "topic": "إنطاق المقام بالمرافق",
+      "prompt": "بسّط (7)/(2+√3).",
+      "answer": "14−7√3",
+      "steps": [
+        "نضرب البسط والمقام في 2−√3.",
+        "المقام 4−3=1؛ البسط 7(2−√3).",
+        "الناتج 14−7√3."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "14−7√3"
+    },
+    {
+      "id": "Q14",
+      "topic": "إنطاق المقام بالمرافق",
+      "prompt": "بسّط (6)/(−3+√7).",
+      "answer": "−9−3√7",
+      "steps": [
+        "نضرب في المرافق −3−√7.",
+        "المقام 9−7=2، والبسط −18−6√7.",
+        "القسمة على 2 تعطي −9−3√7."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "−9−3√7"
+    },
+    {
+      "id": "Q15",
+      "topic": "إنطاق المقام بالمرافق",
+      "prompt": "بسّط (3+√3)/(−2+√3).",
+      "answer": "−9−5√3",
+      "steps": [
+        "نضرب في المرافق −2−√3؛ المقام 4−3=1.",
+        "نوزع البسط (3+√3)(−2−√3)=−6−3√3−2√3−3.",
+        "الناتج −9−5√3."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "−9−5√3"
+    },
+    {
+      "id": "Q16",
+      "topic": "إنطاق المقام بالمرافق",
+      "prompt": "بسّط (7−√2)/(3+√2).",
+      "answer": "23/7−10/7√2",
+      "steps": [
+        "نضرب في 3−√2؛ المقام 9−2=7.",
+        "البسط (7−√2)(3−√2)=21−7√2−3√2+2=23−10√2.",
+        "الناتج 23/7−(10/7)√2."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "23/7−10/7√2"
+    },
+    {
+      "id": "Q17",
+      "topic": "ارتفاع مثلث",
+      "prompt": "مساحة مثلث 40+7√3 سم² وقاعدته 8+√3 سم. أوجد ارتفاعه بأبسط صورة.",
+      "answer": "h=2(40+7√3)/(8+√3)=(598+32√3)/61 سم.",
+      "steps": [
+        "من A=bh/2 نجد h=(80+14√3)/(8+√3).",
+        "نضرب في المرافق 8−√3؛ المقام 64−3=61.",
+        "البسط 640−80√3+112√3−42=598+32√3؛ إذن h=(598+32√3)/61 سم."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q17-triangle"
+      ],
+      "check": "h=2(40+7√3)/(8+√3)=(598+32√3)/61 سم."
+    },
+    {
+      "id": "Q18",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط √(98a^6b^7)، بافتراض المتغيرات موجبة.",
+      "answer": "7a^3b^3√(2b)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "7a^3b^3√(2b)"
+    },
+    {
+      "id": "Q19",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط √(25a^13b^5)، بافتراض المتغيرات موجبة.",
+      "answer": "5a^6b^2√(ab)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "5a^6b^2√(ab)"
+    },
+    {
+      "id": "Q20",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط √(45a^14b^6c)، بافتراض المتغيرات موجبة.",
+      "answer": "3a^7b^3√(5c)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "3a^7b^3√(5c)"
+    },
+    {
+      "id": "Q21",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط √(50a^4b^5c^3)، بافتراض المتغيرات موجبة.",
+      "answer": "5a^2b^2c√(2bc)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "5a^2b^2c√(2bc)"
+    },
+    {
+      "id": "Q22",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط √(3a^7)/√(b^9)، والمتغيرات موجبة.",
+      "answer": "a^3√(3ab)/(b^5)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "a^3√(3ab)/(b^5)"
+    },
+    {
+      "id": "Q23",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط √((5x)/(6y^5))، والمتغيرات موجبة.",
+      "answer": "√(30xy)/(6y^3)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "√(30xy)/(6y^3)"
+    },
+    {
+      "id": "Q24",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط ³√(5x^2)/³√(7y)، والمتغيرات موجبة.",
+      "answer": "³√(245x^2y^2)/(7y)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "³√(245x^2y^2)/(7y)"
+    },
+    {
+      "id": "Q25",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط ⁴√((5x^3)/(3b^2))، والمتغيرات موجبة.",
+      "answer": "⁴√(135x^3b^2)/(3b)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "⁴√(135x^3b^2)/(3b)"
+    },
+    {
+      "id": "Q26",
+      "topic": "ضرب الجذور المتساوية الرتبة",
+      "prompt": "بسّط 2·√(7y) × 6·√(14yz)، والمتغيرات موجبة.",
+      "answer": "84y√(2z)",
+      "steps": [
+        "المعامل 2×6=12 والمجذور 7y×14yz=98y²z.",
+        "نفصل 98y²z=49y²×2z؛ √(49y²)=7y لأن y>0.",
+        "الناتج 12×7y√(2z)=84y√(2z)."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "84y√(2z)"
+    },
+    {
+      "id": "Q27",
+      "topic": "ضرب الجذور المتساوية الرتبة",
+      "prompt": "بسّط 3·√(18a^3b^5) × 1·√(2a^5b^2)، والمتغيرات موجبة.",
+      "answer": "18a^4b^3√(b)",
+      "steps": [
+        "المعامل 3 والمجذور 18a³b⁵×2a⁵b²=36a⁸b⁷.",
+        "نكتب 36a⁸b⁷=(6a⁴b³)²b.",
+        "الناتج 3×6a⁴b³√b=18a⁴b³√b."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "18a^4b^3√(b)"
+    },
+    {
+      "id": "Q28",
+      "topic": "ضرب الجذور المتساوية الرتبة",
+      "prompt": "بسّط 4·√(5ab) × 3·√(20ab^3)، والمتغيرات موجبة.",
+      "answer": "120ab^2",
+      "steps": [
+        "المعامل 4×3=12 والمجذور 5ab×20ab³=100a²b⁴.",
+        "الجذر الرئيسي للمجذور 10ab² لأن a,b موجبان.",
+        "الناتج 12×10ab²=120ab²."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "120ab^2"
+    },
+    {
+      "id": "Q29",
+      "topic": "ضرب الجذور المتساوية الرتبة",
+      "prompt": "بسّط 4·√(x^6y^5) × 3·√(3x^7y^2)، والمتغيرات موجبة.",
+      "answer": "12x^6y^3√(3xy)",
+      "steps": [
+        "المعامل 4×3=12 والمجذور x⁶y⁵×3x⁷y²=3x¹³y⁷.",
+        "نكتب 3x¹³y⁷=(x⁶y³)²(3xy).",
+        "الناتج 12x⁶y³√(3xy)."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "12x^6y^3√(3xy)"
+    },
+    {
+      "id": "Q30",
+      "topic": "جمع وطرح الجذور",
+      "prompt": "بسّط 2√80 + 3√45 + 1√180.",
+      "answer": "23√5",
+      "steps": [
+        "√80=4√5 و√45=3√5 و√180=6√5.",
+        "نعوض: 8√5+9√5+6√5.",
+        "الناتج 23√5."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "23√5"
+    },
+    {
+      "id": "Q31",
+      "topic": "جمع وطرح الجذور",
+      "prompt": "بسّط 8√27 + 4√50 − 1√98.",
+      "answer": "13√2+24√3",
+      "steps": [
+        "√27=3√3 و√50=5√2 و√98=7√2.",
+        "نعوض: 24√3+20√2−7√2.",
+        "الناتج 13√2+24√3."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "13√2+24√3"
+    },
+    {
+      "id": "Q32",
+      "topic": "جمع وطرح الجذور",
+      "prompt": "بسّط 5√63 − 3√175 + 1√28.",
+      "answer": "2√7",
+      "steps": [
+        "√63=3√7 و√175=5√7 و√28=2√7.",
+        "نعوض: 15√7−15√7+2√7.",
+        "الناتج 2√7."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "2√7"
+    },
+    {
+      "id": "Q33",
+      "topic": "جمع وطرح الجذور",
+      "prompt": "بسّط 2√96 + 5√150 − 1√54.",
+      "answer": "30√6",
+      "steps": [
+        "√96=4√6 و√150=5√6 و√54=3√6.",
+        "نعوض: 8√6+25√6−3√6.",
+        "الناتج 30√6."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "30√6"
+    },
+    {
+      "id": "Q34",
+      "topic": "محيط مستطيل",
+      "prompt": "طولا مستطيل 7+√5 و√10 قدم. أوجد المحيط.",
+      "answer": "14+2√5+2√10 قدم.",
+      "steps": [
+        "محيط المستطيل P=2(L+W).",
+        "نعوض P=2(7+√5+√10).",
+        "نوزع: P=14+2√5+2√10 قدم."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q34-rect"
+      ],
+      "check": "14+2√5+2√10 قدم."
+    },
+    {
+      "id": "Q35",
+      "topic": "مساحة مستطيل",
+      "prompt": "طولا مستطيل 7+√5 و√10 قدم. أوجد المساحة.",
+      "answer": "7√10+5√2 قدم².",
+      "steps": [
+        "مساحة المستطيل A=LW=(7+√5)√10.",
+        "نوزع: 7√10+√50.",
+        "نبسط √50=5√2؛ المساحة 7√10+5√2 قدم²."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q35-rect"
+      ],
+      "check": "7√10+5√2 قدم²."
+    },
+    {
+      "id": "Q36",
+      "topic": "مساحة سطح كرة",
+      "prompt": "كرة نصف قطرها 3+√7 سم. أوجد مساحة سطحها.",
+      "answer": "4π(3+√7)²=(64+24√7)π سم².",
+      "steps": [
+        "مساحة سطح الكرة S=4πr².",
+        "(3+√7)²=9+6√7+7=16+6√7.",
+        "S=4π(16+6√7)=(64+24√7)π سم²."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "4π(3+√7)²=(64+24√7)π سم²."
+    },
+    {
+      "id": "Q37",
+      "topic": "ضرب تعبيرين جذريين",
+      "prompt": "بسّط (5√2−2√3)(3√6+4√12).",
+      "answer": "−48−18√2+30√3+40√6",
+      "steps": [
+        "نبسط 4√12=8√3 ثم نوزع 5√2: 15√12+40√6=30√3+40√6.",
+        "نوزع −2√3: −6√18−16×3=−18√2−48.",
+        "الناتج −48−18√2+30√3+40√6."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "−48−18√2+30√3+40√6"
+    },
+    {
+      "id": "Q38",
+      "topic": "ضرب تعبيرين جذريين",
+      "prompt": "بسّط (−4√3+7√5)(4√3+7√5).",
+      "answer": "197",
+      "steps": [
+        "نرتب العاملين (7√5−4√3)(7√5+4√3).",
+        "فرق المربعين 49×5−16×3.",
+        "الناتج 245−48=197."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "197"
+    },
+    {
+      "id": "Q39",
+      "topic": "ضرب تعبيرين جذريين",
+      "prompt": "بسّط (−5√5+9√10)(5√5+9√10).",
+      "answer": "685",
+      "steps": [
+        "نرتب العاملين (9√10−5√5)(9√10+5√5).",
+        "فرق المربعين 81×10−25×5.",
+        "الناتج 810−125=685."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "685"
+    },
+    {
+      "id": "Q40",
+      "topic": "ضرب تعبيرين جذريين",
+      "prompt": "بسّط (3√2+4√3)(5√6+2√8).",
+      "answer": "24+60√2+30√3+16√6",
+      "steps": [
+        "نوزع 3√2: 15√12+6√16=30√3+24.",
+        "نوزع 4√3: 20√18+8√24=60√2+16√6.",
+        "الناتج 24+60√2+30√3+16√6."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "24+60√2+30√3+16√6"
+    },
+    {
+      "id": "Q41",
+      "topic": "إنطاق المقام بالمرافق",
+      "prompt": "بسّط (5)/(−√2+√5).",
+      "answer": "5/3√2+5/3√5",
+      "steps": [
+        "نضرب في √5+√2، وهو المرافق المناسب للمقام √5−√2.",
+        "المقام 5−2=3؛ البسط 5(√5+√2).",
+        "الناتج (5/3)√2+(5/3)√5."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "5/3√2+5/3√5"
+    },
+    {
+      "id": "Q42",
+      "topic": "إنطاق المقام بالمرافق",
+      "prompt": "بسّط (√3)/(−√2+√7).",
+      "answer": "1/5√6+1/5√21",
+      "steps": [
+        "نضرب في √7+√2؛ المقام 7−2=5.",
+        "البسط √3(√7+√2)=√21+√6.",
+        "الناتج (1/5)√6+(1/5)√21."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "1/5√6+1/5√21"
+    },
+    {
+      "id": "Q43",
+      "topic": "إنطاق المقام بالمرافق",
+      "prompt": "بسّط (8−2√5)/(3+√5).",
+      "answer": "17/2−7/2√5",
+      "steps": [
+        "نضرب في 3−√5؛ المقام 9−5=4.",
+        "البسط (8−2√5)(3−√5)=24−8√5−6√5+10=34−14√5.",
+        "الناتج 17/2−(7/2)√5."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "17/2−7/2√5"
+    },
+    {
+      "id": "Q44",
+      "topic": "إنطاق المقام بالمرافق",
+      "prompt": "بسّط (3√2+3√7)/(√2+√7).",
+      "answer": "3",
+      "steps": [
+        "نحلل البسط 3√2+3√7=3(√2+√7).",
+        "المقام √2+√7>0، لذلك الاختزال جائز.",
+        "الناتج 3، ولا جذر في المقام."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "3"
+    },
+    {
+      "id": "Q45",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط ³√(54y^5z^10)، بافتراض المتغيرات موجبة.",
+      "answer": "3yz^3³√(2y^2z)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "3yz^3³√(2y^2z)"
+    },
+    {
+      "id": "Q46",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط ³√(-128x^5y^10)، بافتراض المتغيرات موجبة.",
+      "answer": "-4xy^3³√(2x^2y)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "-4xy^3³√(2x^2y)"
+    },
+    {
+      "id": "Q47",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط ⁴√(48a^5b^10c)، بافتراض المتغيرات موجبة.",
+      "answer": "2ab^2⁴√(3ab^2c)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "2ab^2⁴√(3ab^2c)"
+    },
+    {
+      "id": "Q48",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط ⁴√(80a^7b^5c^14)، بافتراض المتغيرات موجبة.",
+      "answer": "2abc^3⁴√(5a^3bc^2)",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "2abc^3⁴√(5a^3bc^2)"
+    },
+    {
+      "id": "Q49",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط ⁴√((10x^4y^3)/(3a^2b))، والمتغيرات موجبة.",
+      "answer": "x⁴√(270y^3a^2b^3)/(3ab)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x⁴√(270y^3a^2b^3)/(3ab)"
+    },
+    {
+      "id": "Q50",
+      "topic": "تبسيط القسمة وإنطاق المقام",
+      "prompt": "بسّط ³√(54xy^2)/³√(14xz)، والمتغيرات موجبة.",
+      "answer": "3³√(49y^2z^2)/(7z)",
+      "steps": [
+        "اختزل العوامل المشتركة واستعمل خاصية القسمة.",
+        "اضرب داخل الجذر في العوامل المكملة لرتبة المقام، في البسط والمقام.",
+        "استخرج المقام الكامل ثم بسّط البسط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "3³√(49y^2z^2)/(7z)"
+    },
+    {
+      "id": "Q51",
+      "topic": "إنطاق مقام متغير",
+      "prompt": "بسّط (x+2)/(√x−2) وحدد المجال الحقيقي.",
+      "answer": "(x+2)(√x+2)/(x−4)، x≥0 وx≠4.",
+      "steps": [
+        "وجود √x يشترط x≥0؛ المقام √x−2≠0 ⇒ x≠4.",
+        "نضرب البسط والمقام في √x+2، وهو موجب على المجال.",
+        "المقام x−4؛ الناتج (x+2)(√x+2)/(x−4) مع حفظ المجال."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x+2)(√x+2)/(x−4)، x≥0 وx≠4."
+    },
+    {
+      "id": "Q52",
+      "topic": "إنطاق مقام متغير",
+      "prompt": "بسّط (x−3)/√(x²−9) وحدد المجال الحقيقي.",
+      "answer": "(x−3)√(x²−9)/(x²−9)=√(x²−9)/(x+3)، |x|>3.",
+      "steps": [
+        "المقام √(x²−9) يجب أن يكون موجبًا؛ x²−9>0 ⇒ |x|>3.",
+        "نضرب في √(x²−9)/√(x²−9)، فنحصل على (x−3)√(x²−9)/(x²−9).",
+        "نحلل x²−9=(x−3)(x+3)، ونختزل x−3 غير الصفري على المجال؛ الناتج √(x²−9)/(x+3)."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x−3)√(x²−9)/(x²−9)=√(x²−9)/(x+3)، |x|>3."
+    },
+    {
+      "id": "Q53",
+      "topic": "إنطاق مقام متغير",
+      "prompt": "بسّط √x/√(x²−4) وحدد المجال الحقيقي.",
+      "answer": "√(x(x²−4))/(x²−4)، x>2.",
+      "steps": [
+        "يشترط x≥0 من البسط وx²−4>0 من المقام؛ التقاطع x>2.",
+        "نضرب في √(x²−4)/√(x²−4).",
+        "بما أن المجذورين غير سالبين على المجال، الناتج √(x(x²−4))/(x²−4) مع x>2."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.rationalize_conjugate",
+        "uae.g11.unified.u05.l03.rationalize_nth_denominator"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "√(x(x²−4))/(x²−4)، x>2."
+    },
+    {
+      "id": "Q54",
+      "topic": "نموذج قطر ثمرة",
+      "prompt": "قطر ثمرة في نموذج تعليمي d=∛(4w) سم، w بالجرام. أوجد d عند w=150.",
+      "answer": "≈8.434 سم.",
+      "steps": [
+        "نعوض w=150 في d=∛(4w).",
+        "المجذور 4×150=600.",
+        "نأخذ الجذر التكعيبي: ∛600≈8.434 سم."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l02.nth_root_approximation"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "≈8.434 سم."
+    },
+    {
+      "id": "Q55",
+      "topic": "تبسيط أس رمزي زوجي",
+      "prompt": "بسّط ⁴√(a^b) حيث a حقيقي وb عدد صحيح زوجي موجب.",
+      "answer": "إذا b=4k فالناتج |a|^k؛ وإذا b=4k+2 فالناتج |a|^k√|a|. وهذا يختزل الرتبة ويحافظ على الجذر غير السالب.",
+      "steps": [
+        "لأن b موجب زوجي نكتب b=2m وa^b=|a|^b.",
+        "إذا b=4k فإن ⁽⁴⁾√(|a|⁴ᵏ)=|a|^k.",
+        "إذا b=4k+2 فإن ⁽⁴⁾√(|a|^(4k+2))=|a|^k√|a|؛ في الحالتين الناتج غير سالب."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "إذا b=4k فالناتج |a|^k؛ وإذا b=4k+2 فالناتج |a|^k√|a|. وهذا يختزل الرتبة ويحافظ على الجذر غير السالب."
+    },
+    {
+      "id": "Q56",
+      "topic": "تبسيط أس رمزي زوجي",
+      "prompt": "بسّط 8√(a^(4b)) إذا b عدد صحيح زوجي موجب وa حقيقي.",
+      "answer": "|a|^(b/2)؛ لأن ⁸√(a^(4b))=|a|^(b/2).",
+      "steps": [
+        "نكتب b=2k، k صحيح موجب؛ يصبح 4b=8k.",
+        "a^(8k)=(a^k)^8، والجذر الثامن الرئيسي يساوي |a^k|.",
+        "|a^k|=|a|^k=|a|^(b/2)."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "|a|^(b/2)؛ لأن ⁸√(a^(4b))=|a|^(b/2)."
+    },
+    {
+      "id": "Q57",
+      "topic": "تبسيط أس رمزي زوجي",
+      "prompt": "بسّط 4√(a^(2b)) إذا b عدد صحيح زوجي موجب وa حقيقي.",
+      "answer": "|a|^(b/2).",
+      "steps": [
+        "نكتب b=2k فيكون 2b=4k.",
+        "المجذور a^(4k)=(a^k)^4؛ الجذر الرابع الرئيسي |a^k|.",
+        "الناتج |a|^k=|a|^(b/2)."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "|a|^(b/2)."
+    },
+    {
+      "id": "Q58",
+      "topic": "تبسيط أس رمزي زوجي",
+      "prompt": "بسّط 6√(a^(3b)) إذا b عدد صحيح زوجي موجب وa حقيقي.",
+      "answer": "|a|^(b/2).",
+      "steps": [
+        "نكتب b=2k فيكون 3b=6k.",
+        "المجذور (a^k)^6، والجذر السادس الرئيسي |a^k|.",
+        "الناتج |a|^k=|a|^(b/2)."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "|a|^(b/2)."
+    },
+    {
+      "id": "Q59",
+      "topic": "هندسة الجذور المتشابهة",
+      "prompt": "ارسم مثلثًا قائمًا ضلعاه 2 و2، ثم مثّل مجموع وترين. ارسم مربعًا طول ضلعه الوتر وقارن المساحة.",
+      "answer": "الوتر √8=2√2؛ مجموع وترين 4√2≠√16=4؛ مساحة المربع (2√2)²=8 وحدات².",
+      "steps": [
+        "بفيثاغورس طول الوتر √(2²+2²)=√8=2√2؛ ارسم مثلثًا قائمًا بضلعي قائمة طولهما 2.",
+        "مجموع وترين 2√2+2√2=4√2، وليس √(8+8)=4.",
+        "مربع طول ضلعه 2√2 مساحته (2√2)²=8 وحدات²."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q59-grid"
+      ],
+      "check": "الوتر √8=2√2؛ مجموع وترين 4√2≠√16=4؛ مساحة المربع (2√2)²=8 وحدات²."
+    },
+    {
+      "id": "Q60",
+      "topic": "نقد خطأ",
+      "prompt": "طالب حسب 3√50+4√8=15√2+8√2؛ آخر كتب 75√2+16√2. أيهما صحيح؟",
+      "answer": "الأول؛ 23√2.",
+      "steps": [
+        "√50=5√2؛ إذن 3√50=15√2.",
+        "√8=2√2؛ إذن 4√8=8√2.",
+        "نجمع 15√2+8√2=23√2؛ الطالب الأول صحيح."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "الأول؛ 23√2."
+    },
+    {
+      "id": "Q61",
+      "topic": "جذر تكعيبي مركب",
+      "prompt": "أثبت أن z=(−1+i√3)/2 يحقق z³=1.",
+      "answer": "z²=(−1−i√3)/2، ومنه z³=(1+3)/4=1.",
+      "steps": [
+        "نربع z: z²=(1−2i√3−3)/4=(−1−i√3)/2.",
+        "نضرب z²z: (−1−i√3)(−1+i√3)/4.",
+        "فرق مربعين يعطي (1−(i√3)²)/4=(1+3)/4=1."
+      ],
+      "families": [
+        "uae.g10.general.u04.l03.product_real",
+        "uae.g10.general.u04.l03.product_imag"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "z²=(−1−i√3)/2، ومنه z³=(1+3)/4=1."
+    },
+    {
+      "id": "Q62",
+      "topic": "حقيقية حاصل ضرب جذرين",
+      "prompt": "لأي a∈ℝ يكون √a·√(−a) عددًا حقيقيًا عند استعمال الجذور الرئيسية المركبة؟",
+      "answer": "a=0 فقط؛ إذا a≠0 يكون الناتج i|a| غير حقيقي.",
+      "steps": [
+        "إذا a>0 فإن √a حقيقي موجب و√(−a)=i√a، فحاصل الضرب ia.",
+        "إذا a<0 فإن √a=i√(−a)، و√(−a) حقيقي؛ حاصل الضرب i(−a).",
+        "عندما a≠0 يكون الناتج i|a| تخيليًا غير حقيقي، وعند a=0 الناتج 0؛ الحل a=0 فقط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "a=0 فقط؛ إذا a≠0 يكون الناتج i|a| غير حقيقي."
+    },
+    {
+      "id": "Q63",
+      "topic": "أزواج الرتبة والجذر",
+      "prompt": "أوجد أربعة أزواج (n,b) من الأعداد الصحيحة الموجبة تحقق ⁿ√4096=b، n>1.",
+      "answer": "(2,64)،(3,16)،(4,8)،(6,4)؛ لأن 4096=2¹².",
+      "steps": [
+        "نفكك 4096=2¹²، ونختار أدلة n>1 تقسم 12.",
+        "n=2 يعطي 2⁶=64، وn=3 يعطي 2⁴=16.",
+        "n=4 يعطي 2³=8، وn=6 يعطي 2²=4؛ كل b^n=4096."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(2,64)،(3,16)،(4,8)،(6,4)؛ لأن 4096=2¹²."
+    },
+    {
+      "id": "Q64",
+      "topic": "قوى كاملة مشتركة",
+      "prompt": "أعط عددًا أكبر من 1 له جذر تربيعي وتكعيبي ورابع صحيحة.",
+      "answer": "4096=2¹²؛ الجذور 64،16،8.",
+      "steps": [
+        "المضاعف المشترك الأصغر للأدلة 2,3,4 هو 12.",
+        "نختار 2¹²=4096>1.",
+        "√4096=64 و∛4096=16 و⁴√4096=8؛ كلها صحيحة."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "4096=2¹²؛ الجذور 64،16،8."
+    },
+    {
+      "id": "Q65",
+      "topic": "القيمة المطلقة والرتبة",
+      "prompt": "لماذا قد لا نحتاج | | عند استخراج قوة كاملة من جذر زوجي؟",
+      "answer": "إذا كان العامل المستخرج غير سالب أصلًا، مثل x²، فإن |x²|=x²؛ أما الجذر الفردي فيحفظ الإشارة.",
+      "steps": [
+        "الجذر الزوجي الرئيسي لـu^n يساوي |u|.",
+        "إذا كان u غير سالب أصلًا، مثل u=x²، فإن |u|=u.",
+        "لذلك مثلًا ⁴√(x⁸)=x²، بينما ⁴√(x⁴)=|x|؛ الجذر الفردي لا يحتاج القيمة المطلقة."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "إذا كان العامل المستخرج غير سالب أصلًا، مثل x²، فإن |x²|=x²؛ أما الجذر الفردي فيحفظ الإشارة."
+    },
+    {
+      "id": "Q66",
+      "topic": "احتمال بسيط",
+      "prompt": "نرد عادل ستة أوجه. ما احتمال ظهور 5 مرة واحدة عند رمية واحدة؟",
+      "answer": "1/6.",
+      "steps": [
+        "فضاء النرد العادل {1,2,3,4,5,6}، ست نتائج متساوية الاحتمال.",
+        "الحالة المرغوبة واحدة فقط، وهي {5}.",
+        "P(5)=1/6."
+      ],
+      "families": [
+        "uae.g10.general.u16.l05.repeated_result_probability"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "1/6."
+    },
+    {
+      "id": "Q67",
+      "topic": "قواعد القسمة",
+      "prompt": "أي السنوات 1996،2100،2000،2028 ليست كبيسة؟",
+      "answer": "2100؛ تقبل القسمة على 100 ولا تقبل على 400.",
+      "steps": [
+        "القاعدة: تقبل السنة القسمة على 4، إلا سنة القرن التي لا تكون كبيسة إلا إذا قبلت القسمة على 400.",
+        "1996 و2028 تقبلان القسمة على 4، و2000 تقبل القسمة على 400.",
+        "2100 تقبل القسمة على 100 ولا تقبل على 400؛ هي غير الكبيسة."
+      ],
+      "families": [
+        "uae.g11.unified.u01.l02.number_sets"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "2100؛ تقبل القسمة على 100 ولا تقبل على 400."
+    },
+    {
+      "id": "Q68",
+      "topic": "خاصية محايد الجمع",
+      "prompt": "ما الخاصية في 7x+0=7x؟",
+      "answer": "المحايد الجمعي.",
+      "steps": [
+        "الحد 7x يجمع مع العدد صفر.",
+        "لكل عدد حقيقي a، a+0=a؛ لا يتغير المقدار.",
+        "بوضع a=7x نحصل على 7x+0=7x؛ الخاصية هي المحايد الجمعي."
+      ],
+      "families": [
+        "uae.g11.unified.u01.l02.property_identification"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "المحايد الجمعي."
+    },
+    {
+      "id": "Q69",
+      "topic": "تبسيط تعبير جذري",
+      "prompt": "بسّط √(245a²b⁸) للمتغيرات الحقيقية.",
+      "answer": "7|a|b⁴√5.",
+      "steps": [
+        "حلل المعامل إلى عوامل أولية، واكتب الأسس على صورة nq+r.",
+        "استخرج القوى الكاملة واترك البواقي داخل الجذر.",
+        "تحقق برفع العوامل المستخرجة إلى الرتبة n."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.nth_radical_normal_form",
+        "uae.g10.general.u02.l05.nth_root_extract_coefficient",
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "7|a|b⁴√5."
+    },
+    {
+      "id": "Q70",
+      "topic": "مراجعة تبسيط الجذر",
+      "prompt": "بسّط √(121x⁶) للمتغيرات الحقيقية.",
+      "answer": "11|x|³",
+      "steps": [
+        "نكتب 121x⁶=(11x³)².",
+        "الجذر التربيعي الرئيسي يساوي |11x³|.",
+        "بما أن 11>0 و|x³|=|x|³، الناتج 11|x|³."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "11|x|³"
+    },
+    {
+      "id": "Q71",
+      "topic": "مراجعة تبسيط الجذر",
+      "prompt": "بسّط ∛(512a³b⁹) للمتغيرات الحقيقية.",
+      "answer": "8ab³",
+      "steps": [
+        "نكتب 512=8³ وb⁹=(b³)³.",
+        "المجذور (8ab³)³، والجذر التكعيبي معرف لكل عدد حقيقي.",
+        "الناتج 8ab³ مع حفظ الإشارة."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "8ab³"
+    },
+    {
+      "id": "Q72",
+      "topic": "مراجعة تبسيط الجذر",
+      "prompt": "بسّط √((g−4)²) للمتغيرات الحقيقية.",
+      "answer": "|g−4|",
+      "steps": [
+        "المجذور (g−4)² غير سالب لكل g∈ℝ.",
+        "الجذر الرئيسي لمربع مقدار حقيقي u يساوي |u|.",
+        "بوضع u=g−4 نحصل على |g−4|."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l02.nth_root_symbolic"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "|g−4|"
+    },
+    {
+      "id": "Q73",
+      "topic": "مراجعة متباينة جذرية",
+      "prompt": "ارسم y≤√(x−3).",
+      "answer": "x≥3؛ الحد متصل والتظليل أسفله داخل المجال.",
+      "steps": [
+        "شرط الجذر x−3≥0 ⇒ x≥3.",
+        "ارسم الحد y=√(x−3) بخط متصل لأن المساواة مشمولة؛ نقاط مثل (3,0),(4,1),(7,2).",
+        "اختر النقطة (4,0): 0≤1 صحيحة، لذا ظلل أسفل الحد داخل x≥3 فقط."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l01.radical_inequality_membership"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q73-shade"
+      ],
+      "check": "x≥3؛ الحد متصل والتظليل أسفله داخل المجال."
+    },
+    {
+      "id": "Q74",
+      "topic": "مراجعة حل معادلات كثيرة الحدود",
+      "prompt": "حل في ℂ: x⁴−25x²+144=0",
+      "answer": "x=±3،±4",
+      "steps": [
+        "نعوض t=x²؛ تصبح t²−25t+144=0.",
+        "نحلل (t−9)(t−16)=0، فيكون t=9 أو16.",
+        "نعيد x²=9 أو16؛ الجذور x=±3،±4."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution",
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x=±3،±4"
+    },
+    {
+      "id": "Q75",
+      "topic": "مراجعة حل معادلات كثيرة الحدود",
+      "prompt": "حل في ℂ: x⁴−8x²−9=0",
+      "answer": "x=±3،±i",
+      "steps": [
+        "نعوض t=x²: t²−8t−9=(t−9)(t+1)=0.",
+        "إذن x²=9 أو x²=−1.",
+        "في ℂ نحصل على x=±3 أو x=±i."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution",
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x=±3،±i"
+    },
+    {
+      "id": "Q76",
+      "topic": "مراجعة حل معادلات كثيرة الحدود",
+      "prompt": "حل في ℂ: x⁴+7x²−18=0",
+      "answer": "x=±√2،±3i",
+      "steps": [
+        "نعوض t=x²: t²+7t−18=(t−2)(t+9)=0.",
+        "إذن x²=2 أو x²=−9.",
+        "في ℂ الجذور x=±√2،±3i."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution",
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x=±√2،±3i"
+    },
+    {
+      "id": "Q77",
+      "topic": "مراجعة حل معادلات كثيرة الحدود",
+      "prompt": "حل في ℂ: x³+125=0",
+      "answer": "x=−5، (5±5i√3)/2",
+      "steps": [
+        "نحلل مجموع المكعبين x³+5³=(x+5)(x²−5x+25).",
+        "العامل الأول يعطي x=−5؛ للثاني المميز 25−100=−75.",
+        "بالصيغة التربيعية x=(5±5i√3)/2."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution",
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x=−5، (5±5i√3)/2"
+    },
+    {
+      "id": "Q78",
+      "topic": "مراجعة حل معادلات كثيرة الحدود",
+      "prompt": "حل في ℂ: 8x³+1=0",
+      "answer": "x=−1/2، (1±i√3)/4",
+      "steps": [
+        "نحلل (2x)³+1³=(2x+1)(4x²−2x+1).",
+        "العامل الأول يعطي −1/2، والمميز للعامل الثاني (−2)²−16=−12.",
+        "x=(2±2i√3)/8=(1±i√3)/4."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution",
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x=−1/2، (1±i√3)/4"
+    },
+    {
+      "id": "Q79",
+      "topic": "مراجعة حل معادلات كثيرة الحدود",
+      "prompt": "حل في ℂ: 27x³−8=0",
+      "answer": "x=2/3، (−1±i√3)/3",
+      "steps": [
+        "نحلل (3x)³−2³=(3x−2)(9x²+6x+4).",
+        "العامل الأول x=2/3؛ المميز للثاني 36−144=−108.",
+        "x=(−6±6i√3)/18=(−1±i√3)/3."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.quadratic_substitution",
+        "uae.g11.unified.u04.l04.cubic_complex"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x=2/3، (−1±i√3)/3"
+    },
+    {
+      "id": "Q80",
+      "topic": "قيد محيط ومساحة",
+      "prompt": "مستطيل محيطه 28 قدمًا ومساحته لا تتجاوز 40 قدم². ما قيم العرض w إذا w≤الطول؟",
+      "answer": "L=14−w؛ w(14−w)≤40 ⇒ (w−4)(w−10)≥0؛ 0<w≤4 قدم.",
+      "steps": [
+        "من 2(L+w)=28 نحصل على L=14−w؛ شرط الأبعاد 0<w≤7 لأن w≤L.",
+        "شرط المساحة w(14−w)≤40 يكافئ w²−14w+40≥0.",
+        "نحلل (w−4)(w−10)≥0 ⇒ w≤4 أو w≥10؛ بالتقاطع مع 0<w≤7 نحصل على 0<w≤4 قدم."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l04.physical_root"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "L=14−w؛ w(14−w)≤40 ⇒ (w−4)(w−10)≥0؛ 0<w≤4 قدم."
+    },
+    {
+      "id": "Q81",
+      "topic": "نظام خطي في نموذج ربح",
+      "prompt": "ربح بيع قطعة صغيرة 1200 درهم وكبيرة 2000 درهم. عدد الصغيرة يزيد على الكبيرة بخمسة. الربح 22000 درهم. أوجد العددين.",
+      "answer": "s=l+5؛ 1200s+2000l=22000 ⇒ l=5،s=10.",
+      "steps": [
+        "نرمز للصغيرة s والكبيرة l، ومن المعطيات s=l+5.",
+        "نعوض في 1200s+2000l=22000: 1200(l+5)+2000l=22000.",
+        "3200l=16000 ⇒ l=5، ومنه s=10؛ تحقق 12000+10000=22000."
+      ],
+      "families": [
+        "uae.g11.unified.u03.l01.system_solution",
+        "uae.g11.unified.u02.l04.line_crossing"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "s=l+5؛ 1200s+2000l=22000 ⇒ l=5،s=10."
+    },
+    {
+      "id": "Q82",
+      "topic": "نظام أسعار ثلاثة أصناف",
+      "prompt": "وجبة شطيرة ومشروب 6 دراهم؛ شطيرة وبطاطس 8؛ مشروب وبطاطس 5. أوجد أسعار الأصناف.",
+      "answer": "s=4.5،d=1.5،p=3.5 درهم.",
+      "steps": [
+        "المعادلات s+d=6، s+p=8، d+p=5.",
+        "نجمع المعادلتين الأوليين ونطرح الثالثة: 2s=6+8−5=9 ⇒ s=4.5.",
+        "d=6−4.5=1.5، p=8−4.5=3.5؛ تحقق 1.5+3.5=5."
+      ],
+      "families": [
+        "uae.g11.unified.u03.l04.context_three_variable_solution",
+        "uae.g11.unified.u03.l04.three_variable_solution"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q82-table"
+      ],
+      "check": "s=4.5،d=1.5،p=3.5 درهم."
+    },
+    {
+      "id": "Q83",
+      "topic": "مراجعة عمليات الكسور",
+      "prompt": "احسب 3×(1/7).",
+      "answer": "3/7",
+      "steps": [
+        "نكتب 3=3/1.",
+        "نضرب البسطين والمقامين: (3×1)/(1×7).",
+        "الناتج 3/7، وهو في أبسط صورة."
+      ],
+      "families": [
+        "uae.g11.unified.u01.l02.signed_fractional_distribution"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "3/7"
+    },
+    {
+      "id": "Q84",
+      "topic": "مراجعة عمليات الكسور",
+      "prompt": "احسب 4×(1/9).",
+      "answer": "4/9",
+      "steps": [
+        "نكتب 4=4/1.",
+        "نضرب (4×1)/(1×9).",
+        "الناتج 4/9 ولا قاسم مشترك غير 1."
+      ],
+      "families": [
+        "uae.g11.unified.u01.l02.signed_fractional_distribution"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "4/9"
+    },
+    {
+      "id": "Q85",
+      "topic": "مراجعة عمليات الكسور",
+      "prompt": "احسب 1/5+1/3.",
+      "answer": "8/15",
+      "steps": [
+        "المقام المشترك الأصغر لـ5 و3 هو 15.",
+        "نحول 1/5=3/15 و1/3=5/15.",
+        "نجمع: (3+5)/15=8/15."
+      ],
+      "families": [
+        "uae.g11.unified.u01.l02.signed_fractional_distribution"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "8/15"
+    },
+    {
+      "id": "Q86",
+      "topic": "مراجعة عمليات الكسور",
+      "prompt": "احسب 1/3+3/7.",
+      "answer": "16/21",
+      "steps": [
+        "المقام المشترك الأصغر لـ3 و7 هو 21.",
+        "نحول 1/3=7/21 و3/7=9/21.",
+        "نجمع: (7+9)/21=16/21."
+      ],
+      "families": [
+        "uae.g11.unified.u01.l02.signed_fractional_distribution"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "16/21"
+    },
+    {
+      "id": "Q87",
+      "topic": "مراجعة عمليات الكسور",
+      "prompt": "احسب 3/4−1/6.",
+      "answer": "7/12",
+      "steps": [
+        "المقام المشترك الأصغر لـ4 و6 هو 12.",
+        "نحول 3/4=9/12 و1/6=2/12.",
+        "نطرح: (9−2)/12=7/12."
+      ],
+      "families": [
+        "uae.g11.unified.u01.l02.signed_fractional_distribution"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "7/12"
+    },
+    {
+      "id": "Q88",
+      "topic": "مراجعة عمليات الكسور",
+      "prompt": "احسب 7/8−2/3.",
+      "answer": "5/24",
+      "steps": [
+        "المقام المشترك الأصغر لـ8 و3 هو 24.",
+        "نحول 7/8=21/24 و2/3=16/24.",
+        "نطرح: (21−16)/24=5/24."
+      ],
+      "families": [
+        "uae.g11.unified.u01.l02.signed_fractional_distribution"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "5/24"
+    },
+    {
+      "id": "COOLDOWN",
+      "topic": "تقويم ختامي",
+      "prompt": "بسّط 2√45−√20، ثم أنطق مقام 4/(√5−1).",
+      "answer": "4√5؛ √5+1.",
+      "steps": [
+        "نبسط √45=3√5 و√20=2√5؛ إذن 2√45−√20=6√5−2√5=4√5.",
+        "لإنطاق 4/(√5−1) نضرب البسط والمقام في √5+1.",
+        "المقام 5−1=4، والناتج 4(√5+1)/4=√5+1."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l03.radical_sum_product",
+        "uae.g11.unified.u05.l03.rationalize_conjugate"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "4√5؛ √5+1."
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "T3",
+      "physicalPage": 128,
+      "printedPage": 521,
+      "item": "OBJECTIVES",
+      "group": "INTRO",
+      "expected": "تبسيط التعبير والعمليات الأربعة؛ سياق نسبة هندسية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 128,
+      "printedPage": 521,
+      "item": "PRODUCT-RULE",
+      "group": "PRODUCT",
+      "expected": "خاصية الضرب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 128,
+      "printedPage": 521,
+      "item": "EX1A",
+      "group": "EX1A",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 128,
+      "printedPage": 521,
+      "item": "EX1B",
+      "group": "EX1B",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 128,
+      "printedPage": 521,
+      "item": "G1A",
+      "group": "G1A",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 128,
+      "printedPage": 521,
+      "item": "G1B",
+      "group": "G1B",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 129,
+      "printedPage": 522,
+      "item": "QUOTIENT-RULE",
+      "group": "QUOT",
+      "expected": "خاصية القسمة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 129,
+      "printedPage": 522,
+      "item": "RATIONALIZATION",
+      "group": "RATIONAL",
+      "expected": "إنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 129,
+      "printedPage": 522,
+      "item": "EX2A",
+      "group": "EX2A",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 129,
+      "printedPage": 522,
+      "item": "EX2B",
+      "group": "EX2B",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 129,
+      "printedPage": 522,
+      "item": "G2A",
+      "group": "G2A",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 129,
+      "printedPage": 522,
+      "item": "G2B",
+      "group": "G2B",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 130,
+      "printedPage": 523,
+      "item": "SIMPLEST-FORM",
+      "group": "NORMAL",
+      "expected": "أبسط صورة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 130,
+      "printedPage": 523,
+      "item": "EX3",
+      "group": "EX3",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 130,
+      "printedPage": 523,
+      "item": "G3A",
+      "group": "G3A",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 130,
+      "printedPage": 523,
+      "item": "G3B",
+      "group": "G3B",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 130,
+      "printedPage": 523,
+      "item": "LIKE-RADICALS",
+      "group": "LIKE",
+      "expected": "الجذور المتشابهة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 130,
+      "printedPage": 523,
+      "item": "EX4",
+      "group": "EX4",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 130,
+      "printedPage": 523,
+      "item": "G4A",
+      "group": "G4A",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 130,
+      "printedPage": 523,
+      "item": "G4B",
+      "group": "G4B",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 131,
+      "printedPage": 524,
+      "item": "EX5",
+      "group": "EX5",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 131,
+      "printedPage": 524,
+      "item": "G5A",
+      "group": "G5A",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 131,
+      "printedPage": 524,
+      "item": "G5B",
+      "group": "G5B",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 131,
+      "printedPage": 524,
+      "item": "EX6",
+      "group": "EX6",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 131,
+      "printedPage": 524,
+      "item": "G6",
+      "group": "G6",
+      "expected": "هندسة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q1",
+      "group": "Q1",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q2",
+      "group": "Q2",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q18",
+      "group": "Q18",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q19",
+      "group": "Q19",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q20",
+      "group": "Q20",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q21",
+      "group": "Q21",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q45",
+      "group": "Q45",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q46",
+      "group": "Q46",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q47",
+      "group": "Q47",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q48",
+      "group": "Q48",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q69",
+      "group": "Q69",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q3",
+      "group": "Q3",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q4",
+      "group": "Q4",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q22",
+      "group": "Q22",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q23",
+      "group": "Q23",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q24",
+      "group": "Q24",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q25",
+      "group": "Q25",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q49",
+      "group": "Q49",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q50",
+      "group": "Q50",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q5",
+      "group": "Q5",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q6",
+      "group": "Q6",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q7",
+      "group": "Q7",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q8",
+      "group": "Q8",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q26",
+      "group": "Q26",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q27",
+      "group": "Q27",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q28",
+      "group": "Q28",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q29",
+      "group": "Q29",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q9",
+      "group": "Q9",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q10",
+      "group": "Q10",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q30",
+      "group": "Q30",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q31",
+      "group": "Q31",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q32",
+      "group": "Q32",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q33",
+      "group": "Q33",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q11",
+      "group": "Q11",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q12",
+      "group": "Q12",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q37",
+      "group": "Q37",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q38",
+      "group": "Q38",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q39",
+      "group": "Q39",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q40",
+      "group": "Q40",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q13",
+      "group": "Q13",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q14",
+      "group": "Q14",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q15",
+      "group": "Q15",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q16",
+      "group": "Q16",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q41",
+      "group": "Q41",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q42",
+      "group": "Q42",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q43",
+      "group": "Q43",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q44",
+      "group": "Q44",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q17",
+      "group": "Q17",
+      "expected": "ارتفاع مثلث",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q34",
+      "group": "Q34",
+      "expected": "محيط مستطيل",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q35",
+      "group": "Q35",
+      "expected": "مساحة مستطيل",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "item": "Q36",
+      "group": "Q36",
+      "expected": "مساحة سطح كرة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q51",
+      "group": "Q51",
+      "expected": "إنطاق مقام متغير",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q52",
+      "group": "Q52",
+      "expected": "إنطاق مقام متغير",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q53",
+      "group": "Q53",
+      "expected": "إنطاق مقام متغير",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q54",
+      "group": "Q54",
+      "expected": "نموذج قطر ثمرة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q55",
+      "group": "Q55",
+      "expected": "تبسيط أس رمزي زوجي",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q56",
+      "group": "Q56",
+      "expected": "تبسيط أس رمزي زوجي",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q57",
+      "group": "Q57",
+      "expected": "تبسيط أس رمزي زوجي",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q58",
+      "group": "Q58",
+      "expected": "تبسيط أس رمزي زوجي",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q59",
+      "group": "Q59",
+      "expected": "هندسة الجذور المتشابهة",
+      "parts": [
+        "إثبات طول الوتر",
+        "تمثيل مجموع الوترين",
+        "تبرير عدم جمع المجذورات",
+        "رسم مربع",
+        "إثبات المساحة"
+      ],
+      "printedParts": true,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q60",
+      "group": "Q60",
+      "expected": "نقد خطأ",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q61",
+      "group": "Q61",
+      "expected": "جذر تكعيبي مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q62",
+      "group": "Q62",
+      "expected": "حقيقية حاصل ضرب جذرين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q63",
+      "group": "Q63",
+      "expected": "أزواج الرتبة والجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q64",
+      "group": "Q64",
+      "expected": "قوى كاملة مشتركة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "item": "Q65",
+      "group": "Q65",
+      "expected": "القيمة المطلقة والرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q66",
+      "group": "Q66",
+      "expected": "احتمال بسيط",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q67",
+      "group": "Q67",
+      "expected": "قواعد القسمة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q68",
+      "group": "Q68",
+      "expected": "خاصية محايد الجمع",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q70",
+      "group": "Q70",
+      "expected": "مراجعة تبسيط الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q71",
+      "group": "Q71",
+      "expected": "مراجعة تبسيط الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q72",
+      "group": "Q72",
+      "expected": "مراجعة تبسيط الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q73",
+      "group": "Q73",
+      "expected": "مراجعة متباينة جذرية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q74",
+      "group": "Q74",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q75",
+      "group": "Q75",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q76",
+      "group": "Q76",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q77",
+      "group": "Q77",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q78",
+      "group": "Q78",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q79",
+      "group": "Q79",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q80",
+      "group": "Q80",
+      "expected": "قيد محيط ومساحة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q81",
+      "group": "Q81",
+      "expected": "نظام خطي في نموذج ربح",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q82",
+      "group": "Q82",
+      "expected": "نظام أسعار ثلاثة أصناف",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q83",
+      "group": "Q83",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q84",
+      "group": "Q84",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q85",
+      "group": "Q85",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q86",
+      "group": "Q86",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q87",
+      "group": "Q87",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "T3",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "item": "Q88",
+      "group": "Q88",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 323,
+      "printedPage": 301,
+      "item": "OBJECTIVES",
+      "group": "INTRO",
+      "expected": "تبسيط التعبير والعمليات الأربعة؛ سياق نسبة هندسية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 323,
+      "printedPage": 301,
+      "item": "PRODUCT-RULE",
+      "group": "PRODUCT",
+      "expected": "خاصية الضرب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 323,
+      "printedPage": 301,
+      "item": "EX1A",
+      "group": "EX1A",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 323,
+      "printedPage": 301,
+      "item": "EX1B",
+      "group": "EX1B",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 323,
+      "printedPage": 301,
+      "item": "G1A",
+      "group": "G1A",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 323,
+      "printedPage": 301,
+      "item": "G1B",
+      "group": "G1B",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 324,
+      "printedPage": 302,
+      "item": "QUOTIENT-RULE",
+      "group": "QUOT",
+      "expected": "خاصية القسمة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 324,
+      "printedPage": 302,
+      "item": "RATIONALIZATION",
+      "group": "RATIONAL",
+      "expected": "إنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 324,
+      "printedPage": 302,
+      "item": "EX2A",
+      "group": "EX2A",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 324,
+      "printedPage": 302,
+      "item": "EX2B",
+      "group": "EX2B",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 324,
+      "printedPage": 302,
+      "item": "G2A",
+      "group": "G2A",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 324,
+      "printedPage": 302,
+      "item": "G2B",
+      "group": "G2B",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 325,
+      "printedPage": 303,
+      "item": "SIMPLEST-FORM",
+      "group": "NORMAL",
+      "expected": "أبسط صورة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 325,
+      "printedPage": 303,
+      "item": "EX3",
+      "group": "EX3",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 325,
+      "printedPage": 303,
+      "item": "G3A",
+      "group": "G3A",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 325,
+      "printedPage": 303,
+      "item": "G3B",
+      "group": "G3B",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 325,
+      "printedPage": 303,
+      "item": "LIKE-RADICALS",
+      "group": "LIKE",
+      "expected": "الجذور المتشابهة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 325,
+      "printedPage": 303,
+      "item": "EX4",
+      "group": "EX4",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 325,
+      "printedPage": 303,
+      "item": "G4A",
+      "group": "G4A",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 325,
+      "printedPage": 303,
+      "item": "G4B",
+      "group": "G4B",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 326,
+      "printedPage": 304,
+      "item": "EX5",
+      "group": "EX5",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 326,
+      "printedPage": 304,
+      "item": "G5A",
+      "group": "G5A",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 326,
+      "printedPage": 304,
+      "item": "G5B",
+      "group": "G5B",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 326,
+      "printedPage": 304,
+      "item": "EX6",
+      "group": "EX6",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 326,
+      "printedPage": 304,
+      "item": "G6",
+      "group": "G6",
+      "expected": "هندسة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q1",
+      "group": "Q1",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q2",
+      "group": "Q2",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q18",
+      "group": "Q18",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q19",
+      "group": "Q19",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q20",
+      "group": "Q20",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q21",
+      "group": "Q21",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q45",
+      "group": "Q45",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q46",
+      "group": "Q46",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q47",
+      "group": "Q47",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q48",
+      "group": "Q48",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q69",
+      "group": "Q69",
+      "expected": "تبسيط تعبير جذري",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q3",
+      "group": "Q3",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q4",
+      "group": "Q4",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q22",
+      "group": "Q22",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q23",
+      "group": "Q23",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q24",
+      "group": "Q24",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q25",
+      "group": "Q25",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q49",
+      "group": "Q49",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q50",
+      "group": "Q50",
+      "expected": "تبسيط القسمة وإنطاق المقام",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q5",
+      "group": "Q5",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q6",
+      "group": "Q6",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q7",
+      "group": "Q7",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q8",
+      "group": "Q8",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q26",
+      "group": "Q26",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q27",
+      "group": "Q27",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q28",
+      "group": "Q28",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q29",
+      "group": "Q29",
+      "expected": "ضرب الجذور المتساوية الرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q9",
+      "group": "Q9",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q10",
+      "group": "Q10",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q30",
+      "group": "Q30",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q31",
+      "group": "Q31",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q32",
+      "group": "Q32",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q33",
+      "group": "Q33",
+      "expected": "جمع وطرح الجذور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q11",
+      "group": "Q11",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q12",
+      "group": "Q12",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q37",
+      "group": "Q37",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q38",
+      "group": "Q38",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q39",
+      "group": "Q39",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q40",
+      "group": "Q40",
+      "expected": "ضرب تعبيرين جذريين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q13",
+      "group": "Q13",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q14",
+      "group": "Q14",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q15",
+      "group": "Q15",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q16",
+      "group": "Q16",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q41",
+      "group": "Q41",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q42",
+      "group": "Q42",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q43",
+      "group": "Q43",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q44",
+      "group": "Q44",
+      "expected": "إنطاق المقام بالمرافق",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q17",
+      "group": "Q17",
+      "expected": "ارتفاع مثلث",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q34",
+      "group": "Q34",
+      "expected": "محيط مستطيل",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q35",
+      "group": "Q35",
+      "expected": "مساحة مستطيل",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "item": "Q36",
+      "group": "Q36",
+      "expected": "مساحة سطح كرة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q51",
+      "group": "Q51",
+      "expected": "إنطاق مقام متغير",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q52",
+      "group": "Q52",
+      "expected": "إنطاق مقام متغير",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q53",
+      "group": "Q53",
+      "expected": "إنطاق مقام متغير",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q54",
+      "group": "Q54",
+      "expected": "نموذج قطر ثمرة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q55",
+      "group": "Q55",
+      "expected": "تبسيط أس رمزي زوجي",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q56",
+      "group": "Q56",
+      "expected": "تبسيط أس رمزي زوجي",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q57",
+      "group": "Q57",
+      "expected": "تبسيط أس رمزي زوجي",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q58",
+      "group": "Q58",
+      "expected": "تبسيط أس رمزي زوجي",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q59",
+      "group": "Q59",
+      "expected": "هندسة الجذور المتشابهة",
+      "parts": [
+        "إثبات طول الوتر",
+        "تمثيل مجموع الوترين",
+        "تبرير عدم جمع المجذورات",
+        "رسم مربع",
+        "إثبات المساحة"
+      ],
+      "printedParts": true,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q60",
+      "group": "Q60",
+      "expected": "نقد خطأ",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q61",
+      "group": "Q61",
+      "expected": "جذر تكعيبي مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q62",
+      "group": "Q62",
+      "expected": "حقيقية حاصل ضرب جذرين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q63",
+      "group": "Q63",
+      "expected": "أزواج الرتبة والجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q64",
+      "group": "Q64",
+      "expected": "قوى كاملة مشتركة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "item": "Q65",
+      "group": "Q65",
+      "expected": "القيمة المطلقة والرتبة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q66",
+      "group": "Q66",
+      "expected": "احتمال بسيط",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q67",
+      "group": "Q67",
+      "expected": "قواعد القسمة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q68",
+      "group": "Q68",
+      "expected": "خاصية محايد الجمع",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q70",
+      "group": "Q70",
+      "expected": "مراجعة تبسيط الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q71",
+      "group": "Q71",
+      "expected": "مراجعة تبسيط الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q72",
+      "group": "Q72",
+      "expected": "مراجعة تبسيط الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q73",
+      "group": "Q73",
+      "expected": "مراجعة متباينة جذرية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q74",
+      "group": "Q74",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q75",
+      "group": "Q75",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q76",
+      "group": "Q76",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q77",
+      "group": "Q77",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q78",
+      "group": "Q78",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q79",
+      "group": "Q79",
+      "expected": "مراجعة حل معادلات كثيرة الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q80",
+      "group": "Q80",
+      "expected": "قيد محيط ومساحة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q81",
+      "group": "Q81",
+      "expected": "نظام خطي في نموذج ربح",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q82",
+      "group": "Q82",
+      "expected": "نظام أسعار ثلاثة أصناف",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q83",
+      "group": "Q83",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q84",
+      "group": "Q84",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q85",
+      "group": "Q85",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q86",
+      "group": "Q86",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q87",
+      "group": "Q87",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G1",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "item": "Q88",
+      "group": "Q88",
+      "expected": "مراجعة عمليات الكسور",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    }
+  ],
+  "visibleParentInventory": [
+    {
+      "book": "T3",
+      "item": "Q1",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q2",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q18",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q19",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q20",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q21",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q45",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q46",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q47",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q48",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q69",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q3",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q4",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q22",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q23",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q24",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q25",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q49",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q50",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q5",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q6",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q7",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q8",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q26",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q27",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q28",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q29",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q9",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q10",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q30",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q31",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q32",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q33",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q11",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q12",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q37",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q38",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q39",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q40",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q13",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q14",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q15",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q16",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q41",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q42",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q43",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q44",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q17",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q34",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q35",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q36",
+      "physicalPage": 132,
+      "printedPage": 525,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q51",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q52",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q53",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q54",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q55",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q56",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q57",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q58",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q59",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q60",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q61",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q62",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q63",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q64",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q65",
+      "physicalPage": 133,
+      "printedPage": 526,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q66",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q67",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q68",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q70",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q71",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q72",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q73",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q74",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q75",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q76",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q77",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q78",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q79",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q80",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q81",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q82",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q83",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q84",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q85",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q86",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q87",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "T3",
+      "item": "Q88",
+      "physicalPage": 134,
+      "printedPage": 527,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q1",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q2",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q18",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q19",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q20",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q21",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q45",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q46",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q47",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q48",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q69",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q3",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q4",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q22",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q23",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q24",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q25",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q49",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q50",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q5",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q6",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q7",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q8",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q26",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q27",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q28",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q29",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q9",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q10",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q30",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q31",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q32",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q33",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q11",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q12",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q37",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q38",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q39",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q40",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q13",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q14",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q15",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q16",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q41",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q42",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q43",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q44",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q17",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q34",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q35",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q36",
+      "physicalPage": 327,
+      "printedPage": 305,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q51",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q52",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q53",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q54",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q55",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q56",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q57",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q58",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q59",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q60",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q61",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q62",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q63",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q64",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q65",
+      "physicalPage": 328,
+      "printedPage": 306,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q66",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q67",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q68",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q70",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q71",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q72",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q73",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q74",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q75",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q76",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q77",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q78",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q79",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q80",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q81",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q82",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q83",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q84",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q85",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q86",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q87",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    },
+    {
+      "book": "G1",
+      "item": "Q88",
+      "physicalPage": 329,
+      "printedPage": 307,
+      "mapped": true
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "sourceElementId": "G11-035-G1-VIS-RATIONALIZATION-VIS",
+      "sourceLocation": {
+        "book": "G1",
+        "physicalPage": 324,
+        "printedPage": 302,
+        "sourcePdfSha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+        "sourcePdfPath": "العام01.pdf",
+        "selectedSourceEdition": "2018 copyright",
+        "term": "T1",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "إنطاق المقام",
+      "originalEquivalentGroup": "RATIONAL",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-T3-VIS-RATIONALIZATION-VIS",
+      "sourceLocation": {
+        "book": "T3",
+        "physicalPage": 129,
+        "printedPage": 522,
+        "sourcePdfSha256": "163df65bd8ad56eec309210456922c7bd2e36952a8a29ad2486a4526c2c30d5b",
+        "sourcePdfPath": "03.pdf",
+        "selectedSourceEdition": "2023–2024 cover; 2022–2023 interior",
+        "term": "T3",
+        "originalPathway": "Applied"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "إنطاق المقام",
+      "originalEquivalentGroup": "RATIONAL",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-G1-VIS-G6-VIS",
+      "sourceLocation": {
+        "book": "G1",
+        "physicalPage": 326,
+        "printedPage": 304,
+        "sourcePdfSha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+        "sourcePdfPath": "العام01.pdf",
+        "selectedSourceEdition": "2018 copyright",
+        "term": "T1",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "هندسة وإنطاق المقام",
+      "originalEquivalentGroup": "G6",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-T3-VIS-G6-VIS",
+      "sourceLocation": {
+        "book": "T3",
+        "physicalPage": 131,
+        "printedPage": 524,
+        "sourcePdfSha256": "163df65bd8ad56eec309210456922c7bd2e36952a8a29ad2486a4526c2c30d5b",
+        "sourcePdfPath": "03.pdf",
+        "selectedSourceEdition": "2023–2024 cover; 2022–2023 interior",
+        "term": "T3",
+        "originalPathway": "Applied"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "هندسة وإنطاق المقام",
+      "originalEquivalentGroup": "G6",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-G1-VIS-Q17-VIS",
+      "sourceLocation": {
+        "book": "G1",
+        "physicalPage": 327,
+        "printedPage": 305,
+        "sourcePdfSha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+        "sourcePdfPath": "العام01.pdf",
+        "selectedSourceEdition": "2018 copyright",
+        "term": "T1",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "ارتفاع مثلث",
+      "originalEquivalentGroup": "Q17",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-T3-VIS-Q17-VIS",
+      "sourceLocation": {
+        "book": "T3",
+        "physicalPage": 132,
+        "printedPage": 525,
+        "sourcePdfSha256": "163df65bd8ad56eec309210456922c7bd2e36952a8a29ad2486a4526c2c30d5b",
+        "sourcePdfPath": "03.pdf",
+        "selectedSourceEdition": "2023–2024 cover; 2022–2023 interior",
+        "term": "T3",
+        "originalPathway": "Applied"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "ارتفاع مثلث",
+      "originalEquivalentGroup": "Q17",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-G1-VIS-Q34-VIS",
+      "sourceLocation": {
+        "book": "G1",
+        "physicalPage": 327,
+        "printedPage": 305,
+        "sourcePdfSha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+        "sourcePdfPath": "العام01.pdf",
+        "selectedSourceEdition": "2018 copyright",
+        "term": "T1",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "محيط مستطيل",
+      "originalEquivalentGroup": "Q34",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-T3-VIS-Q34-VIS",
+      "sourceLocation": {
+        "book": "T3",
+        "physicalPage": 132,
+        "printedPage": 525,
+        "sourcePdfSha256": "163df65bd8ad56eec309210456922c7bd2e36952a8a29ad2486a4526c2c30d5b",
+        "sourcePdfPath": "03.pdf",
+        "selectedSourceEdition": "2023–2024 cover; 2022–2023 interior",
+        "term": "T3",
+        "originalPathway": "Applied"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "محيط مستطيل",
+      "originalEquivalentGroup": "Q34",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-G1-VIS-Q35-VIS",
+      "sourceLocation": {
+        "book": "G1",
+        "physicalPage": 327,
+        "printedPage": 305,
+        "sourcePdfSha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+        "sourcePdfPath": "العام01.pdf",
+        "selectedSourceEdition": "2018 copyright",
+        "term": "T1",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مساحة مستطيل",
+      "originalEquivalentGroup": "Q35",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-T3-VIS-Q35-VIS",
+      "sourceLocation": {
+        "book": "T3",
+        "physicalPage": 132,
+        "printedPage": 525,
+        "sourcePdfSha256": "163df65bd8ad56eec309210456922c7bd2e36952a8a29ad2486a4526c2c30d5b",
+        "sourcePdfPath": "03.pdf",
+        "selectedSourceEdition": "2023–2024 cover; 2022–2023 interior",
+        "term": "T3",
+        "originalPathway": "Applied"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مساحة مستطيل",
+      "originalEquivalentGroup": "Q35",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-G1-VIS-Q59-VIS",
+      "sourceLocation": {
+        "book": "G1",
+        "physicalPage": 328,
+        "printedPage": 306,
+        "sourcePdfSha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+        "sourcePdfPath": "العام01.pdf",
+        "selectedSourceEdition": "2018 copyright",
+        "term": "T1",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "هندسة الجذور المتشابهة",
+      "originalEquivalentGroup": "Q59",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-T3-VIS-Q59-VIS",
+      "sourceLocation": {
+        "book": "T3",
+        "physicalPage": 133,
+        "printedPage": 526,
+        "sourcePdfSha256": "163df65bd8ad56eec309210456922c7bd2e36952a8a29ad2486a4526c2c30d5b",
+        "sourcePdfPath": "03.pdf",
+        "selectedSourceEdition": "2023–2024 cover; 2022–2023 interior",
+        "term": "T3",
+        "originalPathway": "Applied"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "هندسة الجذور المتشابهة",
+      "originalEquivalentGroup": "Q59",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-G1-VIS-Q73-VIS",
+      "sourceLocation": {
+        "book": "G1",
+        "physicalPage": 329,
+        "printedPage": 307,
+        "sourcePdfSha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+        "sourcePdfPath": "العام01.pdf",
+        "selectedSourceEdition": "2018 copyright",
+        "term": "T1",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة متباينة جذرية",
+      "originalEquivalentGroup": "Q73",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-T3-VIS-Q73-VIS",
+      "sourceLocation": {
+        "book": "T3",
+        "physicalPage": 134,
+        "printedPage": 527,
+        "sourcePdfSha256": "163df65bd8ad56eec309210456922c7bd2e36952a8a29ad2486a4526c2c30d5b",
+        "sourcePdfPath": "03.pdf",
+        "selectedSourceEdition": "2023–2024 cover; 2022–2023 interior",
+        "term": "T3",
+        "originalPathway": "Applied"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة متباينة جذرية",
+      "originalEquivalentGroup": "Q73",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-G1-VIS-Q82-VIS",
+      "sourceLocation": {
+        "book": "G1",
+        "physicalPage": 329,
+        "printedPage": 307,
+        "sourcePdfSha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+        "sourcePdfPath": "العام01.pdf",
+        "selectedSourceEdition": "2018 copyright",
+        "term": "T1",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "نظام أسعار ثلاثة أصناف",
+      "originalEquivalentGroup": "Q82",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-035-T3-VIS-Q82-VIS",
+      "sourceLocation": {
+        "book": "T3",
+        "physicalPage": 134,
+        "printedPage": 527,
+        "sourcePdfSha256": "163df65bd8ad56eec309210456922c7bd2e36952a8a29ad2486a4526c2c30d5b",
+        "sourcePdfPath": "03.pdf",
+        "selectedSourceEdition": "2023–2024 cover; 2022–2023 interior",
+        "term": "T3",
+        "originalPathway": "Applied"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "نظام أسعار ثلاثة أصناف",
+      "originalEquivalentGroup": "Q82",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    }
+  ],
+  "remainingGaps": [],
+  "sourceElementDenominatorVerified": true,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u05-l03-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "134e8a3da384591b7206406488a85c219b13e8e5962c32ea0fdce7250da9560e",
+  "sourceLimitations": [
+    {
+      "id": "G11-035-COOLDOWN",
+      "reason": "Teacher-only original not inspected.",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "alternative": "Original skill-aligned cooldown authored."
+    },
+    {
+      "id": "G11-035-EDITION-COMPARE",
+      "reason": "Two visible editions share matching exercise functions; no pixel-identity claim.",
+      "status": "VISIBLE_EDITION_SCOPE_REVIEWED",
+      "alternative": "Separate source locators, shared original equivalents."
+    }
+  ],
+  "sourceInventoryStatus": "VISIBLE_NUMBERED_INSTRUCTIONAL_AND_SOURCE_VISUAL_INVENTORY_STATICALLY_AUTHORED"
+}

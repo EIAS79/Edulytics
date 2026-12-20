@@ -1,0 +1,3529 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:08",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 272,
+      "count": 5,
+      "printedStart": 599,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    },
+    {
+      "book": "G2",
+      "file": "02-1.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+      "sha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+      "edition": "UNKNOWN",
+      "start": 164,
+      "count": 4,
+      "printedStart": 514,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-108",
+  "title": "البرهان بالاستقراء الرياضي",
+  "sections": [
+    {
+      "title": "مبدأ الاستقراء",
+      "explanation": "لإثبات P(n) على الأعداد الصحيحة من n₀، أثبت P(n₀) ثم أن P(k) تستلزم P(k+1) لكل k≥n₀.",
+      "example": "الدرج أو الدومينو يوضح الانتقال."
+    },
+    {
+      "title": "المرتكز",
+      "explanation": "اختبر أول عدد في المجال، وليس بالضرورة 1.",
+      "example": "للمضلعات يبدأ n=3."
+    },
+    {
+      "title": "فرض الاستقراء والخطوة",
+      "explanation": "افترض P(k) مؤقتاً لإثبات التالية، دون افتراض النتيجة نفسها.",
+      "example": "إذا S(k)=k² لمجموع الفرديات، S(k+1)=k²+2k+1."
+    },
+    {
+      "title": "قابلية القسمة",
+      "explanation": "إثبات القسمة يعني كتابة العدد d·r حيث r صحيح.",
+      "example": "6^(k+1)−1=6(6^k−1)+5."
+    },
+    {
+      "title": "المثال المضاد",
+      "explanation": "ادعاء كلي يسقط بحالة واحدة صحيحة المجال تخالفه؛ عدم العثور على مثال مضاد لا يثبت الادعاء.",
+      "example": "n=2 يدحض n²=n."
+    },
+    {
+      "title": "مجاميع وأعداد مثلثية",
+      "explanation": "تطبيقات الاستقراء تشمل مجاميع القوى والهندسية والمتسلسلات الكسرية والمضلعات.",
+      "example": "Σ Tⱼ=n(n+1)(n+2)/6."
+    },
+    {
+      "title": "خواص الأسس والمتطابقات",
+      "explanation": "يمكن استخدام الاستقراء للخواص التي تتكرر عند ضرب حد إضافي.",
+      "example": "إذا y≠0، (x/y)^n=x^n/y^n."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 272,
+      "printedPage": 599,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 2j³ = 2n²(n+1)²/4 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ 2k²(k+1)²/4+2(k+1)³=2(k+1)²(k+2)²/4.",
+      "steps": [
+        "المرتكز n=1: الطرفان 2.",
+        "فرض الاستقراء: المجموع حتى k يساوي 2k²(k+1)²/4.",
+        "أضف الحد عند j=k+1: 2k²(k+1)²/4+2(k+1)³=2(k+1)²(k+2)²/4.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1",
+      "physicalPage": 272,
+      "printedPage": 599,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 2j² = 2n(n+1)(2n+1)/6 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ 2k(k+1)(2k+1)/6+2(k+1)²=2(k+1)(k+2)(2k+3)/6.",
+      "steps": [
+        "المرتكز n=1: الطرفان 2.",
+        "فرض الاستقراء: المجموع حتى k يساوي 2k(k+1)(2k+1)/6.",
+        "أضف الحد عند j=k+1: 2k(k+1)(2k+1)/6+2(k+1)²=2(k+1)(k+2)(2k+3)/6.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2",
+      "physicalPage": 273,
+      "printedPage": 600,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 9^n+(-1) يقبل القسمة على 8 لكل n≥1.",
+      "answer": "صحيحة؛ 9^(k+1)+(-1)=8[9r+1]",
+      "steps": [
+        "المرتكز: 8 من مضاعفات 8.",
+        "افترض 9^k+(-1)=8r حيث r عدد صحيح.",
+        "اضرب في 9 وأضف 8؛ تحصل على 8(9r+1).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2",
+      "physicalPage": 273,
+      "printedPage": 600,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 6^n+(-1) يقبل القسمة على 5 لكل n≥1.",
+      "answer": "صحيحة؛ 6^(k+1)+(-1)=5[6r+1]",
+      "steps": [
+        "المرتكز: 5 من مضاعفات 5.",
+        "افترض 6^k+(-1)=5r حيث r عدد صحيح.",
+        "اضرب في 6 وأضف 5؛ تحصل على 5(6r+1).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3",
+      "physicalPage": 273,
+      "printedPage": 600,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: 3^n+n² من مضاعفات 4 لكل n≥1.",
+      "answer": "n=2؛ 9+4=13 ليس مضاعفاً لـ4",
+      "steps": [
+        "نختار n=2 وهو ضمن المجال n≥1.",
+        "بالتعويض 3²+2²=9+4=13.",
+        "13=4×3+1؛ ليس من مضاعفات 4، فيدحض المثال الادعاء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3",
+      "physicalPage": 273,
+      "printedPage": 600,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: Σ j² من 1 إلى n = n².",
+      "answer": "n=2؛ 5≠4",
+      "steps": [
+        "نختار n=2.",
+        "مجموع مربعات الأعداد من 1 إلى 2 هو 1²+2²=5.",
+        "بينما n²=4، و5≠4؛ لذا الادعاء غير صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 2j+(-1) = n(2n+(0))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(2k+(0))/2 + 2(k+1)+(-1) = (k+1)(2(k+1)+(0))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 1.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(2k+(0))/2.",
+        "أضف الحد عند j=k+1: k(2k+(0))/2 + 2(k+1)+(-1) = (k+1)(2(k+1)+(0))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 3j+(0) = n(3n+(3))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(3k+(3))/2 + 3(k+1)+(0) = (k+1)(3(k+1)+(3))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 3.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(3k+(3))/2.",
+        "أضف الحد عند j=k+1: k(3k+(3))/2 + 3(k+1)+(0) = (k+1)(3(k+1)+(3))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3a",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "اكتب خمسة أعداد مثلثية بعد T₁=1.",
+      "answer": "3،6،10،15،21",
+      "steps": [
+        "نبدأ من T₁=1؛ نضيف n+1 للانتقال من Tₙ إلى Tₙ₊₁.",
+        "T₂=1+2=3، T₃=3+3=6، T₄=6+4=10.",
+        "T₅=10+5=15، T₆=15+6=21؛ الأعداد الخمسة 3،6،10،15،21."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3b",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "اكتب Tₙ بدلالة n.",
+      "answer": "n(n+1)/2",
+      "steps": [
+        "العدد المثلثي Tₙ=1+2+…+n.",
+        "نجمعه مع المجموع المعكوس: 2Tₙ=(1+n)+(2+n−1)+…+(n+1)=n(n+1).",
+        "نقسم على 2 فنحصل على Tₙ=n(n+1)/2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3c",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد j(j+1)/2 = n(n+1)(n+2)/6 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(k+1)(k+2)/6+(k+1)(k+2)/2=(k+1)(k+2)(k+3)/6.",
+      "steps": [
+        "المرتكز n=1: الطرفان 1.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(k+1)(k+2)/6.",
+        "أضف الحد عند j=k+1: k(k+1)(k+2)/6+(k+1)(k+2)/2=(k+1)(k+2)(k+3)/6.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 11^n+(-1) يقبل القسمة على 10 لكل n≥1.",
+      "answer": "صحيحة؛ 11^(k+1)+(-1)=10[11r+1]",
+      "steps": [
+        "المرتكز: 10 من مضاعفات 10.",
+        "افترض 11^k+(-1)=10r حيث r عدد صحيح.",
+        "اضرب في 11 وأضف 10؛ تحصل على 10(11r+1).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 5^n+(-1) يقبل القسمة على 4 لكل n≥1.",
+      "answer": "صحيحة؛ 5^(k+1)+(-1)=4[5r+1]",
+      "steps": [
+        "المرتكز: 4 من مضاعفات 4.",
+        "افترض 5^k+(-1)=4r حيث r عدد صحيح.",
+        "اضرب في 5 وأضف 4؛ تحصل على 4(5r+1).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: 5^n+1 يقبل القسمة على 4 لكل n≥1.",
+      "answer": "n=1؛ 6 ليس من مضاعفات 4",
+      "steps": [
+        "نختار n=1 الذي يحقق n≥1.",
+        "5¹+1=6.",
+        "6=4×1+2؛ لا يقبل القسمة على 4، فيسقط الادعاء العام."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: 2^n+5^n يقبل القسمة على 3 لكل n≥1.",
+      "answer": "n=1؛ 7 ليس من مضاعفات 3",
+      "steps": [
+        "نختار n=1 من المجال المحدد.",
+        "2¹+5¹=7.",
+        "7=3×2+1؛ ليس من مضاعفات 3، وهو مثال مضاد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 1/3(1/3)^(j−1) = 1/3(1−(1/3)^n)/(1−(1/3)) لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=1/3,r=1/3.",
+      "steps": [
+        "المرتكز n=1: الطرفان 1/3.",
+        "فرض الاستقراء: المجموع حتى k يساوي 1/3(1−(1/3)^k)/(1−(1/3)).",
+        "أضف الحد عند j=k+1: a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=1/3,r=1/3.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 4j+(-2) = n(4n+(0))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(4k+(0))/2 + 4(k+1)+(-2) = (k+1)(4(k+1)+(0))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 2.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(4k+(0))/2.",
+        "أضف الحد عند j=k+1: k(4k+(0))/2 + 4(k+1)+(-2) = (k+1)(4(k+1)+(0))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 1(3)^(j−1) = 1(1−(3)^n)/(1−(3)) لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=1,r=3.",
+      "steps": [
+        "المرتكز n=1: الطرفان 1.",
+        "فرض الاستقراء: المجموع حتى k يساوي 1(1−(3)^k)/(1−(3)).",
+        "أضف الحد عند j=k+1: a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=1,r=3.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 5j+(-4) = n(5n+(-3))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(5k+(-3))/2 + 5(k+1)+(-4) = (k+1)(5(k+1)+(-3))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 1.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(5k+(-3))/2.",
+        "أضف الحد عند j=k+1: k(5k+(-3))/2 + 5(k+1)+(-4) = (k+1)(5(k+1)+(-3))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 3j+(-1) = n(3n+(1))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(3k+(1))/2 + 3(k+1)+(-1) = (k+1)(3(k+1)+(1))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 2.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(3k+(1))/2.",
+        "أضف الحد عند j=k+1: k(3k+(1))/2 + 3(k+1)+(-1) = (k+1)(3(k+1)+(1))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 4j+(-2) = n(4n+(0))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(4k+(0))/2 + 4(k+1)+(-2) = (k+1)(4(k+1)+(0))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 2.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(4k+(0))/2.",
+        "أضف الحد عند j=k+1: k(4k+(0))/2 + 4(k+1)+(-2) = (k+1)(4(k+1)+(0))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 2/[j(j+1)] = 2n/(n+1) لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ 2k/(k+1)+2/[(k+1)(k+2)]=2(k+1)/(k+2).",
+      "steps": [
+        "المرتكز n=1: الطرفان 1.",
+        "فرض الاستقراء: المجموع حتى k يساوي 2k/(k+1).",
+        "أضف الحد عند j=k+1: 2k/(k+1)+2/[(k+1)(k+2)]=2(k+1)/(k+2).",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 2(2j−1)² = 2n(2n−1)(2n+1)/3 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ 2k(2k−1)(2k+1)/3+2(2k+1)²=2(k+1)(2k+1)(2k+3)/3.",
+      "steps": [
+        "المرتكز n=1: الطرفان 2.",
+        "فرض الاستقراء: المجموع حتى k يساوي 2k(2k−1)(2k+1)/3.",
+        "أضف الحد عند j=k+1: 2k(2k−1)(2k+1)/3+2(2k+1)²=2(k+1)(2k+1)(2k+3)/3.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن مجموع الزوايا الداخلية لمضلع محدب ذي n أضلاع هو 180(n−2) درجة لكل n≥3.",
+      "answer": "عند n=3 يساوي 180؛ إضافة رأس مع تقسيم المضلع تضيف مثلثاً، فيصبح المجموع 180(k−2)+180=180((k+1)−2).",
+      "steps": [
+        "المرتكز مثلث.",
+        "فرض صحة العلاقة لمضلع ذي k أضلاع.",
+        "اقطع مثلثاً من مضلع محدب ذي k+1 أضلاع؛ المتبقي k أضلاع؛ اجمع 180."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 7^n+(5) يقبل القسمة على 6 لكل n≥1.",
+      "answer": "صحيحة؛ 7^(k+1)+(5)=6[7r+-5]",
+      "steps": [
+        "المرتكز: 12 من مضاعفات 6.",
+        "افترض 7^k+(5)=6r حيث r عدد صحيح.",
+        "اضرب في 7 وأضف -30؛ تحصل على 6(7r+-5).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 10^n+(-1) يقبل القسمة على 9 لكل n≥1.",
+      "answer": "صحيحة؛ 10^(k+1)+(-1)=9[10r+1]",
+      "steps": [
+        "المرتكز: 9 من مضاعفات 9.",
+        "افترض 10^k+(-1)=9r حيث r عدد صحيح.",
+        "اضرب في 10 وأضف 9؛ تحصل على 9(10r+1).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 14^n+(12) يقبل القسمة على 13 لكل n≥1.",
+      "answer": "صحيحة؛ 14^(k+1)+(12)=13[14r+-12]",
+      "steps": [
+        "المرتكز: 26 من مضاعفات 13.",
+        "افترض 14^k+(12)=13r حيث r عدد صحيح.",
+        "اضرب في 14 وأضف -156؛ تحصل على 13(14r+-12).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 15^n+(13) يقبل القسمة على 14 لكل n≥1.",
+      "answer": "صحيحة؛ 15^(k+1)+(13)=14[15r+-13]",
+      "steps": [
+        "المرتكز: 28 من مضاعفات 14.",
+        "افترض 15^k+(13)=14r حيث r عدد صحيح.",
+        "اضرب في 15 وأضف -182؛ تحصل على 14(15r+-13).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: 1+2+…+n=n.",
+      "answer": "n=2؛ 3≠2",
+      "steps": [
+        "نختار n=2.",
+        "الطرف الأيسر 1+2=3، والطرف الأيمن n=2.",
+        "3≠2؛ إذن المساواة لا تصح لكل n."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: 1³+2³+…+n³=n³.",
+      "answer": "n=2؛ 9≠8",
+      "steps": [
+        "عند n=2 يكون مجموع المكعبات 1³+2³=1+8=9.",
+        "الطرف الأيمن n³=2³=8.",
+        "بما أن 9≠8 فإن n=2 يدحض الادعاء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: n²−n+7 أولي لكل n≥1.",
+      "answer": "n=7؛ 49 مركب",
+      "steps": [
+        "نعوض n=7 وهو عدد صحيح موجب.",
+        "7²−7+7=49.",
+        "49=7×7 عدد مركب؛ هذا مثال مضاد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: n²+n+11 أولي لكل n≥1.",
+      "answer": "n=11؛ 143=11×13",
+      "steps": [
+        "نعوض n=11 في n²+n+11.",
+        "121+11+11=143.",
+        "143=11×13 عدد مركب، فلا تصح العبارة لجميع n."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "لتكن F₁=F₂=1 وFₙ₊₂=Fₙ₊₁+Fₙ. برهن Σ من j=1 إلى n لـ Fⱼ = Fₙ₊₂−1.",
+      "answer": "عند n=1:1=2−1؛ عند k+1: Fₖ₊₂−1+Fₖ₊₁=Fₖ₊₃−1.",
+      "steps": [
+        "المرتكز n=1: F₁=1 وF₃−1=2−1=1.",
+        "نفترض Σ من j=1 إلى k لـFⱼ=Fₖ₊₂−1.",
+        "بإضافة Fₖ₊₁ نحصل على Fₖ₊₂+Fₖ₊₁−1=Fₖ₊₃−1؛ وهذا يثبت الانتقال والهوية بالاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 9^n+(7) يقبل القسمة على 8 لكل n≥1.",
+      "answer": "صحيحة؛ 9^(k+1)+(7)=8[9r+-7]",
+      "steps": [
+        "المرتكز: 16 من مضاعفات 8.",
+        "افترض 9^k+(7)=8r حيث r عدد صحيح.",
+        "اضرب في 9 وأضف -56؛ تحصل على 8(9r+-7).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 16^n+(-1) يقبل القسمة على 15 لكل n≥1.",
+      "answer": "صحيحة؛ 16^(k+1)+(-1)=15[16r+1]",
+      "steps": [
+        "المرتكز: 15 من مضاعفات 15.",
+        "افترض 16^k+(-1)=15r حيث r عدد صحيح.",
+        "اضرب في 16 وأضف 15؛ تحصل على 15(16r+1).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: n²+3n+5 أولي لكل n≥1.",
+      "answer": "n=5؛ 45 مركب",
+      "steps": [
+        "نختار n=5 من الأعداد الصحيحة الموجبة.",
+        "5²+3×5+5=25+15+5=45.",
+        "45=5×9 عدد مركب؛ يكفي ذلك لدحض الادعاء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: n²+2n+3 أولي لكل n≥1.",
+      "answer": "n=3؛ 18 مركب",
+      "steps": [
+        "نعوض n=3 في n²+2n+3.",
+        "9+6+3=18.",
+        "18=2×9 عدد مركب، إذن الادعاء خاطئ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 240(1/4)^(j−1) = 240(1−(1/4)^n)/(1−(1/4)) لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=240,r=1/4.",
+      "steps": [
+        "المرتكز n=1: الطرفان 240.",
+        "فرض الاستقراء: المجموع حتى k يساوي 240(1−(1/4)^k)/(1−(1/4)).",
+        "أضف الحد عند j=k+1: a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=240,r=1/4.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 1/[j(j+1)(j+2)] = n(n+3)/[4(n+1)(n+2)] لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(k+3)/[4(k+1)(k+2)]+1/[(k+1)(k+2)(k+3)]=(k+1)(k+4)/[4(k+2)(k+3)].",
+      "steps": [
+        "المرتكز n=1: الطرفان 1/6.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(k+3)/[4(k+1)(k+2)].",
+        "أضف الحد عند j=k+1: k(k+3)/[4(k+1)(k+2)]+1/[(k+1)(k+2)(k+3)]=(k+1)(k+4)/[4(k+2)(k+3)].",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32a",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "كم مربعاً من جميع الأحجام في شبكة 4×4؟",
+      "answer": "30",
+      "steps": [
+        "في شبكة 4×4 توجد 16 وحدة مربعة، و9 مربعات ضلعها وحدتان.",
+        "عدد المربعات ذات ضلع ثلاث وحدات 2²=4، وذات ضلع أربع وحدات 1.",
+        "المجموع 16+9+4+1=30 مربعاً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32b",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "اكتب أعداد المربعات في الشبكات من 1×1 إلى 5×5.",
+      "answer": "1،5،14،30،55",
+      "steps": [
+        "في شبكة n×n عدد المربعات ذات ضلع s يساوي (n−s+1)².",
+        "لذلك مجموعها 1²+2²+…+n²؛ نضيف في كل انتقال مربع n الجديد.",
+        "للرتب 1…5 نحصل على 1،1+4=5،5+9=14،14+16=30،30+25=55."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32c",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "كم مربعاً من جميع الأحجام في شبكة 8×8؟",
+      "answer": "204",
+      "steps": [
+        "مجموع مربعات الشبكة 8×8 هو Σ من s=1 إلى 8 لـs².",
+        "نستخدم صيغة مجموع المربعات n(n+1)(2n+1)/6.",
+        "عند n=8: 8×9×17/6=204."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32d",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "اكتب صيغة مجموع المربعات في شبكة n×n.",
+      "answer": "n(n+1)(2n+1)/6",
+      "steps": [
+        "عدد المربعات ذات الضلع s في شبكة n×n هو (n−s+1)².",
+        "نجمع على s=1…n فيكون العدد Σ من j=1 إلى n لـj².",
+        "صيغة هذا المجموع n(n+1)(2n+1)/6؛ ويمكن التحقق منها باستقراء الفرق (n+1)²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 4j+(0) = n(4n+(4))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(4k+(4))/2 + 4(k+1)+(0) = (k+1)(4(k+1)+(4))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 4.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(4k+(4))/2.",
+        "أضف الحد عند j=k+1: k(4k+(4))/2 + 4(k+1)+(0) = (k+1)(4(k+1)+(4))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "هل عدم العثور على مثال مضاد بعد فحص 100 قيمة يثبت العبارة لكل n؟",
+      "answer": "لا؛ لا يكفي الفحص المنتهي.",
+      "steps": [
+        "فحص 100 قيمة يثبت العبارة عند هذه القيم فقط.",
+        "قد يظهر مثال مضاد عند قيمة لاحقة؛ المجال غير منتهٍ.",
+        "لإثباتها لكل n نحتاج برهاناً عاماً، مثل مرتكز صحيح وانتقال استقرائي."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l08.induction_step_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "نعم؛ مئة حالة كافية.",
+        "نعم؛ إذا كانت أول قيمة صحيحة."
+      ]
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "إذا ثبت الانتقال P(k)⇒P(k+1) دون إثبات P(1)، فهل اكتمل البرهان؟",
+      "answer": "لا؛ المرتكز مفقود.",
+      "steps": [
+        "الانتقال P(k)⇒P(k+1) يثبت وراثة الصفة بشرط صحة P(k).",
+        "لكن لا يثبت أن هناك قيمة ابتدائية صحيحة.",
+        "يلزم إثبات P(1)؛ من دونه لا يكتمل الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l08.induction_step_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "نعم؛ الانتقال يكفي.",
+        "نعم؛ إذا كان k كبيراً."
+      ]
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 3j³ = 3n²(n+1)²/4 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ 3k²(k+1)²/4+3(k+1)³=3(k+1)²(k+2)²/4.",
+      "steps": [
+        "المرتكز n=1: الطرفان 3.",
+        "فرض الاستقراء: المجموع حتى k يساوي 3k²(k+1)²/4.",
+        "أضف الحد عند j=k+1: 3k²(k+1)²/4+3(k+1)³=3(k+1)²(k+2)²/4.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: n³+10>n²+10n لكل n≥1.",
+      "answer": "n=2؛ 18<24",
+      "steps": [
+        "نختار n=2 وهو في المجال.",
+        "الطرف الأول 2³+10=18، والثاني 2²+10×2=24.",
+        "18<24، مخالف للمتباينة المطلوبة؛ إذن n=2 مثال مضاد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 7j+(1) = n(7n+(9))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(7k+(9))/2 + 7(k+1)+(1) = (k+1)(7(k+1)+(9))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 8.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(7k+(9))/2.",
+        "أضف الحد عند j=k+1: k(7k+(9))/2 + 7(k+1)+(1) = (k+1)(7(k+1)+(9))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "اشرح نموذج قطع الدومينو لبرهان الاستقراء.",
+      "answer": "سقوط أول قطعة هو المرتكز؛ سقوط أي قطعة يستلزم سقوط التالية هو الانتقال.",
+      "steps": [
+        "نربط القطعة رقم n بالعبارة P(n).",
+        "إسقاط القطعة الأولى يمثل إثبات P(1)، وإسقاط أي قطعة للتي تليها يمثل P(k)⇒P(k+1).",
+        "إذا تحقق الشرطان تسقط كل قطعة لاحقة، كما يثبت الاستقراء كل P(n)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "قدم مثالاً آخر لفكرة الانتقال المتتابع.",
+      "answer": "سلم: الوصول لأول درجة وإمكان الانتقال من أي درجة إلى التالية.",
+      "steps": [
+        "نمثل العبارات بدرجات سلم مرقمة.",
+        "إمكان الوصول إلى الدرجة الأولى يمثل المرتكز.",
+        "إمكان الصعود من أي درجة k إلى k+1 يمثل الانتقال؛ بالشرطين يمكن بلوغ كل درجة ذات رقم منتهٍ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "أي قيمة تدحض أن n²+n+7 أولي لكل n≥1؟",
+      "answer": "n=7",
+      "steps": [
+        "نختار n=7 وهو عدد صحيح موجب.",
+        "n²+n+7=49+7+7=63.",
+        "63=7×9 مركب؛ لذلك n=7 يدحض الادعاء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l08.induction_step_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "n=3",
+        "n=2"
+      ]
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "رتب ثلاث بطاقات حروف مختلفة ثم أربع بطاقات أرقام مختلفة. كم ترتيباً؟",
+      "answer": "144",
+      "steps": [
+        "ترتيبات بطاقات الحروف الثلاث 3!=6.",
+        "ترتيبات بطاقات الأرقام الأربع 4!=24.",
+        "بما أن مجموعتي الاختيارات مستقلتان وترتيب المجموعتين ثابت، العدد 6×24=144."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ترسان قطراهما 10 و4 cm؛ الكبير يدور 24 مرة بلا انزلاق. كم دورة للصغير؟",
+      "answer": "60",
+      "steps": [
+        "عند عدم الانزلاق تكون المسافتان المحيطيتان متساويتين.",
+        "المحيطان 10π و4π؛ إذا دار الصغير N دورة فإن 4πN=24×10π.",
+        "N=240/4=60 دورة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "اكتب صيغة النمط 2×1،3×2،4×3… عند n≥1.",
+      "answer": "n(n+1)",
+      "steps": [
+        "في الحد الأول نضرب 2×1 وفي الثاني 3×2 وفي الثالث 4×3.",
+        "العامل الأصغر في الحد n هو n والأكبر n+1.",
+        "القاعدة aₙ=n(n+1)، وتعيد الحدود 2،6،12 عند n=1،2،3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "جد الحد رقم 3 في (1x+(3)y)^5.",
+      "answer": "90x^3y^2",
+      "steps": [
+        "الحد الثالث يقابل k=2 في مفكوك الدرجة 5.",
+        "T₃=C(5,2)x³(3y)².",
+        "C(5,2)=10 و3²=9؛ T₃=90x³y²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "جد الحد رقم 5 في (2x+(1)y)^6.",
+      "answer": "60x^2y^4",
+      "steps": [
+        "الحد الخامس يقابل k=4 في مفكوك الدرجة 6.",
+        "T₅=C(6,4)(2x)²y⁴.",
+        "C(6,4)=15 و2²=4؛ T₅=60x²y⁴."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "جد الحد رقم 4 في (1x+(-1)y)^8.",
+      "answer": "-56x^5y^3",
+      "steps": [
+        "الحد الرابع يقابل k=3 في مفكوك الدرجة 8.",
+        "T₄=C(8,3)x⁵(−y)³.",
+        "C(8,3)=56 و(−y)³=−y³؛ T₄=−56x⁵y³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q48a",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "في نموذج pₙ₊₁=pₙ+1.2pₙ(1−pₙ)، p₀=0.5. جد p₁.",
+      "answer": "0.8",
+      "steps": [
+        "نبدأ من p₀=0.5 ونعوض في العلاقة.",
+        "p₁=0.5+1.2×0.5×(1−0.5).",
+        "p₁=0.5+0.3=0.8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q48b",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ماذا تمثل معاملات النموذج السابق؟",
+      "answer": "p نسبة عدد الأفراد إلى سعة البيئة، 1.2 معامل نمو، و1−p الجزء المتبقي من السعة.",
+      "steps": [
+        "إذا كانت سعة البيئة K وعدد الأفراد N، فالمتغير p=N/K يمثل النسبة إلى السعة.",
+        "المعامل 1.2 يمثل شدة النمو في نموذج التكرار المفترض، والعامل p يرتبط بالحجم الحالي.",
+        "العامل 1−p يمثل الجزء غير المشغول من السعة، فيحد من النمو قرب p=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q48c",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "إذا كانت السعة 200 وp₁=0.8 فما عدد الأفراد؟",
+      "answer": "160",
+      "steps": [
+        "النسبة p₁=N₁/K، حيث K=200.",
+        "نعوض p₁=0.8: N₁=Kp₁.",
+        "N₁=200×0.8=160 فرداً في النموذج."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "حل x²+y²=25 وy=3.",
+      "answer": "(4,3)،(−4,3)",
+      "steps": [
+        "نعوض y=3 في x²+y²=25.",
+        "x²+9=25 ⇒ x²=16 ⇒ x=±4.",
+        "الحلان (4,3) و(−4,3)، وكلاهما يحقق المعادلتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "حل x²+y²=13 و2x²+y²=17.",
+      "answer": "(±2,±3) بجميع الإشارات",
+      "steps": [
+        "نطرح x²+y²=13 من 2x²+y²=17 فنجد x²=4.",
+        "بالتعويض في الأولى: 4+y²=13 ⇒ y²=9.",
+        "x=±2 وy=±3؛ الإشارات مستقلة، فالحلول أربعة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب P(9,2).",
+      "answer": "72",
+      "steps": [
+        "نختار 2 من 9 عناصر متميزة مع اعتبار الترتيب.",
+        "P(9،2) = 9×8.",
+        "= 72/1 = 72."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب P(8,1).",
+      "answer": "8",
+      "steps": [
+        "نختار 1 من 8 عناصر متميزة مع اعتبار الترتيب.",
+        "P(8،1) = 8.",
+        "= 8/1 = 8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب P(10,4).",
+      "answer": "5040",
+      "steps": [
+        "نختار 4 من 10 عناصر متميزة مع اعتبار الترتيب.",
+        "P(10،4) = 10×9×8×7.",
+        "= 5040/1 = 5040."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب C(7,2).",
+      "answer": "21",
+      "steps": [
+        "نختار 2 من 7 عناصر متميزة دون اعتبار الترتيب.",
+        "C(7،2) = (7×6)/(1×2).",
+        "= 42/2 = 21."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب C(9,4).",
+      "answer": "126",
+      "steps": [
+        "نختار 4 من 9 عناصر متميزة دون اعتبار الترتيب.",
+        "C(9،4) = (9×8×7×6)/(1×2×3×4).",
+        "= 3024/24 = 126."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب C(12,9).",
+      "answer": "220",
+      "steps": [
+        "نختار 9 من 12 عناصر متميزة دون اعتبار الترتيب.",
+        "C(12،9) = (12×11×10×9×8×7×6×5×4)/(1×2×3×4×5×6×7×8×9).",
+        "= 79833600/362880 = 220."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب P(11,2).",
+      "answer": "110",
+      "steps": [
+        "نختار 2 من 11 عناصر متميزة مع اعتبار الترتيب.",
+        "P(11،2) = 11×10.",
+        "= 110/1 = 110."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب P(8,3).",
+      "answer": "336",
+      "steps": [
+        "نختار 3 من 8 عناصر متميزة مع اعتبار الترتيب.",
+        "P(8،3) = 8×7×6.",
+        "= 336/1 = 336."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب C(10,6).",
+      "answer": "210",
+      "steps": [
+        "نختار 6 من 10 عناصر متميزة دون اعتبار الترتيب.",
+        "C(10،6) = (10×9×8×7×6×5)/(1×2×3×4×5×6).",
+        "= 151200/720 = 210."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب C(8,3)×C(6,2).",
+      "answer": "840",
+      "steps": [
+        "C(8,3)=8×7×6/(3×2×1)=56.",
+        "C(6,2)=6×5/2=15.",
+        "حاصل الضرب 56×15=840."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب C(7,1)×C(5,1).",
+      "answer": "35",
+      "steps": [
+        "اختيار عنصر واحد من 7 يعطي C(7,1)=7.",
+        "اختيار عنصر واحد من 5 يعطي C(5,1)=5.",
+        "حاصل الضرب 7×5=35."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "احسب C(9,4)×C(7,3).",
+      "answer": "4410",
+      "steps": [
+        "C(9,4)=9×8×7×6/(4×3×2×1)=126.",
+        "C(7,3)=7×6×5/(3×2×1)=35.",
+        "حاصل الضرب 126×35=4410."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "G2C1",
+      "physicalPage": 164,
+      "printedPage": 514,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "هل عدد المناطق داخل دائرة بعد وصل n نقاط يساوي 2^(n−1) دائماً، إذا وافقت القاعدة أول خمس قيم؟",
+      "answer": "لا؛ يلزم برهان أو مثال مضاد.",
+      "steps": [
+        "مطابقة أول خمس قيم لا تثبت صحة قاعدة لجميع n.",
+        "حتى لو وافقت القاعدة 2^(n−1) القيم الأولى، لا تحدد تلك القيم النمط اللاحق تحديداً فريداً.",
+        "لإثبات العموم نحتاج برهاناً؛ ويكفي مثال مضاد صحيح لنقضه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l08.induction_step_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "نعم؛ أول خمس قيم تكفي.",
+        "نعم؛ لأن كل وتر يضاعف المناطق."
+      ],
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2E1",
+      "physicalPage": 165,
+      "printedPage": 515,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 4j+(0) = n(4n+(4))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(4k+(4))/2 + 4(k+1)+(0) = (k+1)(4(k+1)+(4))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 4.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(4k+(4))/2.",
+        "أضف الحد عند j=k+1: k(4k+(4))/2 + 4(k+1)+(0) = (k+1)(4(k+1)+(4))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2G1",
+      "physicalPage": 165,
+      "printedPage": 515,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 2j+(-1) = n(2n+(0))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(2k+(0))/2 + 2(k+1)+(-1) = (k+1)(2(k+1)+(0))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 1.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(2k+(0))/2.",
+        "أضف الحد عند j=k+1: k(2k+(0))/2 + 2(k+1)+(-1) = (k+1)(2(k+1)+(0))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2E2",
+      "physicalPage": 166,
+      "printedPage": 516,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 5^n+(-1) يقبل القسمة على 4 لكل n≥1.",
+      "answer": "صحيحة؛ 5^(k+1)+(-1)=4[5r+1]",
+      "steps": [
+        "المرتكز: 4 من مضاعفات 4.",
+        "افترض 5^k+(-1)=4r حيث r عدد صحيح.",
+        "اضرب في 5 وأضف 4؛ تحصل على 4(5r+1).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2G2",
+      "physicalPage": 166,
+      "printedPage": 516,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 6^n+(-1) يقبل القسمة على 5 لكل n≥1.",
+      "answer": "صحيحة؛ 6^(k+1)+(-1)=5[6r+1]",
+      "steps": [
+        "المرتكز: 5 من مضاعفات 5.",
+        "افترض 6^k+(-1)=5r حيث r عدد صحيح.",
+        "اضرب في 6 وأضف 5؛ تحصل على 5(6r+1).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q1",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 2j+(3) = n(2n+(8))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(2k+(8))/2 + 2(k+1)+(3) = (k+1)(2(k+1)+(8))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 5.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(2k+(8))/2.",
+        "أضف الحد عند j=k+1: k(2k+(8))/2 + 2(k+1)+(3) = (k+1)(2(k+1)+(8))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 2j+(0) = n(2n+(2))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(2k+(2))/2 + 2(k+1)+(0) = (k+1)(2(k+1)+(2))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 2.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(2k+(2))/2.",
+        "أضف الحد عند j=k+1: k(2k+(2))/2 + 2(k+1)+(0) = (k+1)(2(k+1)+(2))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q3",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 3(3)^(j−1) = 3(1−(3)^n)/(1−(3)) لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=3,r=3.",
+      "steps": [
+        "المرتكز n=1: الطرفان 3.",
+        "فرض الاستقراء: المجموع حتى k يساوي 3(1−(3)^k)/(1−(3)).",
+        "أضف الحد عند j=k+1: a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=3,r=3.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q4",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 6j+(-3) = n(6n+(0))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(6k+(0))/2 + 6(k+1)+(-3) = (k+1)(6(k+1)+(0))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 3.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(6k+(0))/2.",
+        "أضف الحد عند j=k+1: k(6k+(0))/2 + 6(k+1)+(-3) = (k+1)(6(k+1)+(0))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q5",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 5j+(-4) = n(5n+(-3))/2 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ k(5k+(-3))/2 + 5(k+1)+(-4) = (k+1)(5(k+1)+(-3))/2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 1.",
+        "فرض الاستقراء: المجموع حتى k يساوي k(5k+(-3))/2.",
+        "أضف الحد عند j=k+1: k(5k+(-3))/2 + 5(k+1)+(-4) = (k+1)(5(k+1)+(-3))/2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q6",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 4j³ = 4n²(n+1)²/4 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ 4k²(k+1)²/4+4(k+1)³=4(k+1)²(k+2)²/4.",
+      "steps": [
+        "المرتكز n=1: الطرفان 4.",
+        "فرض الاستقراء: المجموع حتى k يساوي 4k²(k+1)²/4.",
+        "أضف الحد عند j=k+1: 4k²(k+1)²/4+4(k+1)³=4(k+1)²(k+2)²/4.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q7",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 2(2)^(j−1) = 2(1−(2)^n)/(1−(2)) لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=2,r=2.",
+      "steps": [
+        "المرتكز n=1: الطرفان 2.",
+        "فرض الاستقراء: المجموع حتى k يساوي 2(1−(2)^k)/(1−(2)).",
+        "أضف الحد عند j=k+1: a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=2,r=2.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q8",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 3(2j−1)² = 3n(2n−1)(2n+1)/3 لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ 3k(2k−1)(2k+1)/3+3(2k+1)²=3(k+1)(2k+1)(2k+3)/3.",
+      "steps": [
+        "المرتكز n=1: الطرفان 3.",
+        "فرض الاستقراء: المجموع حتى k يساوي 3k(2k−1)(2k+1)/3.",
+        "أضف الحد عند j=k+1: 3k(2k−1)(2k+1)/3+3(2k+1)²=3(k+1)(2k+1)(2k+3)/3.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q9",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 1/4(1/4)^(j−1) = 1/4(1−(1/4)^n)/(1−(1/4)) لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=1/4,r=1/4.",
+      "steps": [
+        "المرتكز n=1: الطرفان 1/4.",
+        "فرض الاستقراء: المجموع حتى k يساوي 1/4(1−(1/4)^k)/(1−(1/4)).",
+        "أضف الحد عند j=k+1: a(1−r^k)/(1−r)+ar^k=a(1−r^(k+1))/(1−r) عند a=1/4,r=1/4.",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q10",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 3/[j(j+1)] = 3n/(n+1) لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ 3k/(k+1)+3/[(k+1)(k+2)]=3(k+1)/(k+2).",
+      "steps": [
+        "المرتكز n=1: الطرفان 3/2.",
+        "فرض الاستقراء: المجموع حتى k يساوي 3k/(k+1).",
+        "أضف الحد عند j=k+1: 3k/(k+1)+3/[(k+1)(k+2)]=3(k+1)/(k+2).",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q11",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 11^n+(-1) يقبل القسمة على 10 لكل n≥1.",
+      "answer": "صحيحة؛ 11^(k+1)+(-1)=10[11r+1]",
+      "steps": [
+        "المرتكز: 10 من مضاعفات 10.",
+        "افترض 11^k+(-1)=10r حيث r عدد صحيح.",
+        "اضرب في 11 وأضف 10؛ تحصل على 10(11r+1).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q12",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 8^n+(6) يقبل القسمة على 7 لكل n≥1.",
+      "answer": "صحيحة؛ 8^(k+1)+(6)=7[8r+-6]",
+      "steps": [
+        "المرتكز: 14 من مضاعفات 7.",
+        "افترض 8^k+(6)=7r حيث r عدد صحيح.",
+        "اضرب في 8 وأضف -42؛ تحصل على 7(8r+-6).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q13",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 27^n+(-1) يقبل القسمة على 26 لكل n≥1.",
+      "answer": "صحيحة؛ 27^(k+1)+(-1)=26[27r+1]",
+      "steps": [
+        "المرتكز: 26 من مضاعفات 26.",
+        "افترض 27^k+(-1)=26r حيث r عدد صحيح.",
+        "اضرب في 27 وأضف 26؛ تحصل على 26(27r+1).",
+        "العدد داخل القوس صحيح."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q14",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 7^n−3^n يقبل القسمة على 4 لكل n≥1.",
+      "answer": "7^(k+1)−3^(k+1)=7(7^k−3^k)+4·3^k من مضاعفات 4.",
+      "steps": [
+        "عند n=1: 7−3=4 من مضاعفات 4.",
+        "نفترض 7^k−3^k=4r لعدد صحيح r.",
+        "7^(k+1)−3^(k+1)=7(7^k−3^k)+4×3^k=4(7r+3^k)؛ فتثبت القابلية للقسمة بالاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q15",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: 1+4+7+…+(3n−2)=n(2n−1).",
+      "answer": "n=2؛ 5≠6",
+      "steps": [
+        "نعوض n=2، فيكون مجموع أول حدين 1+4=5.",
+        "الطرف الأيمن n(2n−1)=2×3=6.",
+        "5≠6؛ n=2 مثال مضاد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q16",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن بالاستقراء: Σ من j=1 إلى n للحد 1/4/[j(j+1)] = 1/4n/(n+1) لكل n≥1.",
+      "answer": "صحيحة لكل n≥1؛ 1/4k/(k+1)+1/4/[(k+1)(k+2)]=1/4(k+1)/(k+2).",
+      "steps": [
+        "المرتكز n=1: الطرفان 1/8.",
+        "فرض الاستقراء: المجموع حتى k يساوي 1/4k/(k+1).",
+        "أضف الحد عند j=k+1: 1/4k/(k+1)+1/4/[(k+1)(k+2)]=1/4(k+1)/(k+2).",
+        "إذن الانتقال من k إلى k+1 صحيح؛ طبق مبدأ الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q17",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: n²−n+3 أولي لكل n≥1.",
+      "answer": "n=3؛ 9 مركب",
+      "steps": [
+        "عند n=3 يكون التعبير 3²−3+3.",
+        "القيمة 9.",
+        "9=3×3 عدد مركب؛ الادعاء غير صحيح لكل n."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q18",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ادحض الادعاء: 5^n+2n+1 يقبل القسمة على 4 لكل n≥1.",
+      "answer": "n=2؛ 30 ليس من مضاعفات 4",
+      "steps": [
+        "نختار n=2 ضمن المجال.",
+        "5²+2×2+1=25+4+1=30.",
+        "30=4×7+2؛ لا يقبل القسمة على 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q19",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 4^n+3n−1 يقبل القسمة على 3 لكل n≥1.",
+      "answer": "عند n=1 يساوي 6؛ فرق القيم المتتالية 3·4^k+3 من مضاعفات 3.",
+      "steps": [
+        "عرّف A(n)=4^n+3n−1. عند n=1 تكون A(1)=6 من مضاعفات 3.",
+        "نفترض A(k)=3r. الفرق A(k+1)−A(k)=3×4^k+3.",
+        "إذن A(k+1)=3(r+4^k+1)، من مضاعفات 3؛ يكتمل الاستقراء."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q20",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن أن 2^(2n+1)+3^(2n+1) يقبل القسمة على 5 لكل n≥1.",
+      "answer": "عند n=1 يساوي 35؛ A(k+1)=4A(k)+5·3^(2k+1).",
+      "steps": [
+        "عرّف A(n)=2^(2n+1)+3^(2n+1). عند n=1 تكون A(1)=8+27=35.",
+        "نفترض A(k)=5r لعدد صحيح r. عند الانتقال يصبح A(k+1)=4×2^(2k+1)+9×3^(2k+1).",
+        "نعيد كتابته 4A(k)+5×3^(2k+1)=5(4r+3^(2k+1))، وهو من مضاعفات 5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q21",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن (xy)^n=x^ny^n.",
+      "answer": "(xy)^(k+1)=x^ky^k·xy=x^(k+1)y^(k+1).",
+      "steps": [
+        "عند n=1: (xy)¹=xy=x¹y¹.",
+        "نفترض (xy)^k=x^ky^k لعدد صحيح موجب k.",
+        "(xy)^(k+1)=(xy)^kxy=x^ky^kxy=x^(k+1)y^(k+1) بتبادل الضرب؛ فيثبت القانون."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q22",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن (x/y)^n=x^n/y^n حيث y≠0.",
+      "answer": "(x/y)^(k+1)=(x^k/y^k)(x/y).",
+      "steps": [
+        "عند n=1: (x/y)¹=x¹/y¹، مع y≠0.",
+        "نفترض (x/y)^k=x^k/y^k.",
+        "نضرب في x/y فنحصل على (x/y)^(k+1)=x^(k+1)/y^(k+1)، والمقام غير صفري."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q23",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن x^(−n)=1/x^n حيث x≠0.",
+      "answer": "x^(−(k+1))=x^(−k)/x=1/x^(k+1).",
+      "steps": [
+        "عند n=1: x^(−1)=1/x، حيث x≠0.",
+        "نفترض x^(−k)=1/x^k.",
+        "x^(−(k+1))=x^(−k)x^(−1)=(1/x^k)(1/x)=1/x^(k+1)؛ يثبت القانون."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "G2Q24",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "برهن cos(nπ)=(−1)^n.",
+      "answer": "cos((k+1)π)=−cos(kπ)=(−1)^(k+1).",
+      "steps": [
+        "عند n=1: cosπ=−1=(−1)¹.",
+        "نفترض cos(kπ)=(−1)^k.",
+        "من صيغة الجمع cos(kπ+π)=cos(kπ)cosπ−sin(kπ)sinπ=−cos(kπ)=(−1)^(k+1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null,
+      "sourceBook": "G2"
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 272,
+      "printedPage": 599,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "ما المرتكز لبرهان يبدأ عند n=3؟",
+      "answer": "إثبات P(3).",
+      "steps": [
+        "المجال يبدأ بالعدد الصحيح n=3، لا n=1.",
+        "الانتقال من P(k) إلى P(k+1) يُستخدم بعد نقطة البداية.",
+        "إذن المرتكز المطلوب إثبات P(3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l08.induction_step_choice"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "إثبات P(1) فقط.",
+        "افتراض P(k+1)."
+      ]
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 273,
+      "printedPage": 600,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "إذا 6^k−1=5r، فما 6^(k+1)−1؟",
+      "answer": "5(6r+1)",
+      "steps": [
+        "من 6^k−1=5r نجد 6^k=5r+1.",
+        "6^(k+1)−1=6(5r+1)−1=30r+5.",
+        "نخرج 5 عاملاً مشتركاً: 5(6r+1)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l08.induction_step_choice"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "5(6r−1)",
+        "6(5r−1)"
+      ]
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "topic": "الاستقراء الرياضي",
+      "prompt": "أي قيمة تدحض 2n=n² لكل n≥1؟",
+      "answer": "n=3",
+      "steps": [
+        "نختار n=3 من المجال n≥1.",
+        "2n=2×3=6 بينما n²=3²=9.",
+        "6≠9؛ لذلك n=3 مثال مضاد."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u16.l08.induction_step_choice"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "n=2",
+        "n=0 خارج المجال"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 272,
+      "printedPage": 599,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 272,
+      "printedPage": 599,
+      "item": "G1",
+      "group": "G1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 273,
+      "printedPage": 600,
+      "item": "E2",
+      "group": "E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 273,
+      "printedPage": 600,
+      "item": "G2",
+      "group": "G2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 273,
+      "printedPage": 600,
+      "item": "E3",
+      "group": "E3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 273,
+      "printedPage": 600,
+      "item": "G3",
+      "group": "G3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q3a",
+      "group": "Q3a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q3b",
+      "group": "Q3b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q3c",
+      "group": "Q3c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q32a",
+      "group": "Q32a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q32b",
+      "group": "Q32b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q32c",
+      "group": "Q32c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q32d",
+      "group": "Q32d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 275,
+      "printedPage": 602,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q48a",
+      "group": "Q48a",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q48b",
+      "group": "Q48b",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q48c",
+      "group": "Q48c",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 276,
+      "printedPage": 603,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 164,
+      "printedPage": 514,
+      "item": "G2C1",
+      "group": "G2C1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 165,
+      "printedPage": 515,
+      "item": "G2E1",
+      "group": "G2E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 165,
+      "printedPage": 515,
+      "item": "G2G1",
+      "group": "G2G1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 166,
+      "printedPage": 516,
+      "item": "G2E2",
+      "group": "G2E2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 166,
+      "printedPage": 516,
+      "item": "G2G2",
+      "group": "G2G2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q1",
+      "group": "G2Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q2",
+      "group": "G2Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q3",
+      "group": "G2Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q4",
+      "group": "G2Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q5",
+      "group": "G2Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q6",
+      "group": "G2Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q7",
+      "group": "G2Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q8",
+      "group": "G2Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q9",
+      "group": "G2Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q10",
+      "group": "G2Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q11",
+      "group": "G2Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q12",
+      "group": "G2Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q13",
+      "group": "G2Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q14",
+      "group": "G2Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q15",
+      "group": "G2Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q16",
+      "group": "G2Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q17",
+      "group": "G2Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q18",
+      "group": "G2Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q19",
+      "group": "G2Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q20",
+      "group": "G2Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q21",
+      "group": "G2Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q22",
+      "group": "G2Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q23",
+      "group": "G2Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 167,
+      "printedPage": 517,
+      "item": "G2Q24",
+      "group": "G2Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 272,
+      "printedPage": 599,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 273,
+      "printedPage": 600,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 274,
+      "printedPage": 601,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "Q16-3",
+      "expected": "تقسيم مضلع محدب ذي 3 أضلاع إلى 1 مثلثات.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "Q16-4",
+      "expected": "تقسيم مضلع محدب ذي 4 أضلاع إلى 2 مثلثات.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "Q16-5",
+      "expected": "تقسيم مضلع محدب ذي 5 أضلاع إلى 3 مثلثات.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "Q16-6",
+      "expected": "تقسيم مضلع محدب ذي 6 أضلاع إلى 4 مثلثات.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "Q32-1",
+      "expected": "شبكة 1×1؛ تحسب المربعات من كل الأحجام.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "Q32-2",
+      "expected": "شبكة 2×2؛ تحسب المربعات من كل الأحجام.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "Q32-3",
+      "expected": "شبكة 3×3؛ تحسب المربعات من كل الأحجام.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q32-4",
+      "expected": "شبكة 4×4؛ تحسب المربعات من كل الأحجام.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-108-M2-272-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 272,
+        "printedPage": 599
+      },
+      "expectedMathematics": "مبدأ الاستقراء",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-M2-272-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 272,
+        "printedPage": 599
+      },
+      "expectedMathematics": "المرتكز",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-M2-272-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 272,
+        "printedPage": 599
+      },
+      "expectedMathematics": "فرض الاستقراء والخطوة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-M2-273-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 273,
+        "printedPage": 600
+      },
+      "expectedMathematics": "قابلية القسمة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-M2-273-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 273,
+        "printedPage": 600
+      },
+      "expectedMathematics": "المثال المضاد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-M2-274-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 274,
+        "printedPage": 601
+      },
+      "expectedMathematics": "مجاميع وأعداد مثلثية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-M2-275-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 275,
+        "printedPage": 602
+      },
+      "expectedMathematics": "خواص الأسس والمتطابقات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-G2-164-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 164,
+        "printedPage": 514
+      },
+      "expectedMathematics": "مبدأ الاستقراء",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-G2-165-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 165,
+        "printedPage": 515
+      },
+      "expectedMathematics": "المرتكز",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-G2-165-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 165,
+        "printedPage": 515
+      },
+      "expectedMathematics": "فرض الاستقراء والخطوة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-G2-166-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 166,
+        "printedPage": 516
+      },
+      "expectedMathematics": "قابلية القسمة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-G2-164-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 164,
+        "printedPage": 514
+      },
+      "expectedMathematics": "المثال المضاد",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-G2-167-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 167,
+        "printedPage": 517
+      },
+      "expectedMathematics": "مجاميع وأعداد مثلثية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-108-G2-166-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "G2",
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/02-1.pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 166,
+        "printedPage": 516
+      },
+      "expectedMathematics": "خواص الأسس والمتطابقات",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "G2:8-5 (ص PDF 164)",
+      "advanced": "M2:9-8 (ص PDF 272)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index; direct visual review G2 PDF164–167; explicit source-specific equivalent groups."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF272, direct visual review PDF272–276."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2",
+      "G2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l08-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "7908ad382c7d99b6b3a1a7465e4d0939b1a6cf360f5e6a2bef5f3e6e26e34520",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}

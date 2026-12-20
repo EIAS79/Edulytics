@@ -1,0 +1,52 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:04",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalExponentTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "four-family-contracts",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalExponentTests.cs",
+      "detail": "21 modes, correct/wrong values, slot length, malformed responses, invalid parameter and Arabic digits."
+    },
+    {
+      "id": "goldens",
+      "cases": [
+        {
+          "group": "RULE",
+          "expected": "16; −27i"
+        },
+        {
+          "group": "Q8",
+          "expected": "10/9"
+        },
+        {
+          "group": "Q39",
+          "expected": "denominator x−81; x>0 and x≠81"
+        },
+        {
+          "group": "Q53",
+          "expected": "f^(9/20)/(3f)"
+        },
+        {
+          "group": "Q65",
+          "expected": "inverse pair on ℝ"
+        },
+        {
+          "group": "Q91",
+          "expected": "width 6, height 5, area 30"
+        },
+        {
+          "group": "COOLDOWN",
+          "expected": "1/4; x^(7/6)"
+        }
+      ]
+    },
+    {
+      "id": "native-visual-and-practice",
+      "detail": "Check source diagrams, inverse graphs, growth table, real/complex domain restrictions and Arabic RTL; Stage D pending."
+    }
+  ],
+  "remaining": []
+}

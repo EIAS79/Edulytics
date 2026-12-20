@@ -1,0 +1,1442 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-003",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:03",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "title": "حل المعادلات",
+  "academicLanguage": "ar",
+  "direction": "rtl",
+  "status": "ORIGINAL_ARABIC_STAGE_B_AUTHORED_PENDING_D",
+  "objectives": [
+    "ترجمة العبارات اللفظية إلى تعابير ومعادلات والعكس",
+    "حل المعادلات باستخدام خواص المساواة"
+  ],
+  "sections": [
+    {
+      "title": "العبارات اللفظية والجبرية",
+      "text": "يُمثّل المتغير كمية مجهولة أو متغيرة. اكتب الأقواس عندما تتعلق عملية بمجموع أو فرق كامل. العبارة المفتوحة لا تحدد صدقها حتى تُعيّن قيم المتغيرات، والمعادلة مساواة بين تعبيرين؛ الحل قيمة تحقق المساواة.",
+      "examples": [
+        "ثلاثة أمثال مجموع n و5: 3(n+5)؛ وليس 3n+5.",
+        "إذا كانت 4t−7=13، فإن أربعة أمثال عدد مطروحًا منها 7 تساوي 13."
+      ]
+    },
+    {
+      "title": "خواص المساواة",
+      "text": "الانعكاس a=a؛ التماثل إذا a=b فإن b=a؛ التعدي إذا a=b وb=c فإن a=c؛ التعويض باستبدال كمية بمساويتها. إضافة أو طرح كمية واحدة من الطرفين يحافظ على المساواة. الضرب في مقدار غير صفري أو القسمة عليه يحافظ على تكافؤ معادلة الحل.",
+      "examples": [
+        "إذا 4u=20 و20=v فإن 4u=v بالتعدي.",
+        "إذا x−9=6 أضف 9 إلى الطرفين فتحصل على x=15."
+      ]
+    },
+    {
+      "title": "حل المعادلات والتحقق",
+      "text": "وزّع العوامل، واجمع الحدود المتشابهة في كل طرف، ثم انقل الحدود باستعمال العملية المعكوسة نفسها في الطرفين. اقسم على معامل المجهول إذا لم يساو صفرًا. إذا اختفى المتغير، فالمعادلة إما هوية أو تناقض. عوّض الحل في المعادلة الأصلية لا في آخر خطوة وحدها.",
+      "examples": [
+        "−3/5x=9 ⇒ x=−15؛ (−3/5)(−15)=9.",
+        "4(2x−3)−2(x+1)=16 ⇒ 6x−14=16 ⇒ x=5؛ الطرف الأيسر 16."
+      ]
+    },
+    {
+      "title": "إعادة ترتيب الصيغ",
+      "text": "تعامل مع المتغير المطلوب كالمجهول، وبقية الرموز كمعطيات. احفظ قيود المقام والجذور. في شبه منحرف A=h(b₁+b₂)/2، إذا h>0 فإن b₂=2A/h−b₁. في أسطوانة S=2πr²+2πrh فإن h=(S−2πr²)/(2πr) عند r>0.",
+      "examples": [
+        "من V=πr²h ينتج h=V/(πr²)، r>0.",
+        "إذا 3u+6=21 فأوجد 3u−2 مباشرة: اطرح 8 من الطرفين، الناتج 13."
+      ]
+    },
+    {
+      "title": "النمذجة والتبرير",
+      "text": "عرّف المجهول ووحدته، اكتب المعادلة من العلاقة، حلها، ثم اختبر ملاءمة الناتج للسياق. لشرح خدعة حسابية استخدم n عامًا بدل تجربة أعداد قليلة. المسافة من الصفر هي القيمة المطلقة؛ إشارتا العددين المتعاكسين مختلفتان ومسافتاهما متساويتان.",
+      "examples": [
+        "محيط سداسي منتظم 84 cm: 6s=84، إذن s=14 cm.",
+        "(10n−20)/5+4=2n؛ لأن القسمة توزع على الحدين."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "expectedMathematics": "ترجمة لفظية: ضرب عدد في مجموع متغير وعدد سالب",
+      "prompt": "اكتب تعبيرًا يمثل حاصل ضرب 7 في مجموع n و−4.",
+      "answer": "7(n−4)",
+      "sourceElementId": "G11-003-T2-Q1",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "عرّف المجهول n.",
+        "المجموع مع السالب −4 يكتب n−4.",
+        "حاصل الضرب 7(n−4)."
+      ]
+    },
+    {
+      "id": "2",
+      "expectedMathematics": "ترجمة لفظية: فرق مضاعف متغير ومربعه",
+      "prompt": "اكتب الفرق بين ستة أمثال x ومربع x.",
+      "answer": "6x−x²",
+      "sourceElementId": "G11-003-T2-Q2",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "ستة أمثال x تعني 6x.",
+        "مربع x هو x².",
+        "اطرح الثاني من الأول: 6x−x²."
+      ]
+    },
+    {
+      "id": "3",
+      "expectedMathematics": "ترجمة معادلة خطية إلى عبارة لفظية",
+      "prompt": "عبّر لفظيًا عن 7x+9=30.",
+      "answer": "مجموع سبعة أمثال عدد و9 يساوي 30.",
+      "sourceElementId": "G11-003-T2-Q3",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "7x سبعة أمثال عدد.",
+        "أضف 9 إلى حاصل الضرب.",
+        "إشارة المساواة تعني أن الناتج 30."
+      ]
+    },
+    {
+      "id": "4",
+      "expectedMathematics": "ترجمة معادلة تربيعية إلى عبارة لفظية",
+      "prompt": "عبّر لفظيًا عن t²−5=31.",
+      "answer": "مربع عدد مطروحًا منه 5 يساوي 31.",
+      "sourceElementId": "G11-003-T2-Q4",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "t² مربع عدد.",
+        "اطرح منه 5.",
+        "العبارة الناتجة تساوي 31."
+      ]
+    },
+    {
+      "id": "5",
+      "expectedMathematics": "ترجمة معادلة تشمل قوة ثالثة",
+      "prompt": "عبّر لفظيًا عن 8y−y³=14.",
+      "answer": "الفرق بين ثمانية أمثال عدد ومكعبه يساوي 14.",
+      "sourceElementId": "G11-003-T2-Q5",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "8y ثمانية أمثال عدد.",
+        "y³ مكعب العدد.",
+        "الفرق بينهما يساوي 14."
+      ]
+    },
+    {
+      "id": "6",
+      "expectedMathematics": "ترجمة معادلة تتضمن قسمة وجمعًا",
+      "prompt": "عبّر لفظيًا عن z/6+3=−9.",
+      "answer": "مجموع سدس عدد و3 يساوي −9.",
+      "sourceElementId": "G11-003-T2-Q6",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "z/6 سدس عدد.",
+        "أضف 3 إلى السدس.",
+        "المجموع يساوي −9."
+      ]
+    },
+    {
+      "id": "7",
+      "expectedMathematics": "خاصية انعكاس المساواة",
+      "prompt": "ما الخاصية في 5(t+2)=5(t+2)؟",
+      "answer": "الانعكاس",
+      "sourceElementId": "G11-003-T2-Q7",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "التعبير 5(t+2) موجود في الطرفين.",
+        "كل مقدار يساوي نفسه.",
+        "خاصية الانعكاس."
+      ]
+    },
+    {
+      "id": "8",
+      "expectedMathematics": "تعدي المساواة من قيمتين متساويتين",
+      "prompt": "إذا كان a=7 وb=7، فإن a=b. سمّ الخاصية.",
+      "answer": "التعدي (مع تماثل إحدى المساواتين).",
+      "sourceElementId": "G11-003-T2-Q8",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "b=7 تعني 7=b بالتماثل.",
+        "من a=7 و7=b.",
+        "بالتعدي a=b."
+      ]
+    },
+    {
+      "id": "9",
+      "expectedMathematics": "معادلة جمع خطوة واحدة",
+      "prompt": "حل z−16=29 وتحقق.",
+      "answer": "z=45؛ 45−16=29.",
+      "sourceElementId": "G11-003-T2-Q9",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أضف 16 إلى الطرفين.",
+        "z=29+16=45.",
+        "التحقق 45−16=29."
+      ]
+    },
+    {
+      "id": "10",
+      "expectedMathematics": "معادلة طرح خطوة واحدة",
+      "prompt": "حل x+18=11 وتحقق.",
+      "answer": "x=−7؛ −7+18=11.",
+      "sourceElementId": "G11-003-T2-Q10",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اطرح 18 من الطرفين.",
+        "x=11−18=−7.",
+        "التحقق −7+18=11."
+      ]
+    },
+    {
+      "id": "11",
+      "expectedMathematics": "معادلة بمعامل −1",
+      "prompt": "حل −y=12 وتحقق.",
+      "answer": "y=−12؛ −(−12)=12.",
+      "sourceElementId": "G11-003-T2-Q11",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اضرب الطرفين في −1.",
+        "y=−12.",
+        "التحقق −(−12)=12."
+      ]
+    },
+    {
+      "id": "12",
+      "expectedMathematics": "معادلة ضرب بمعامل سالب",
+      "prompt": "حل −7x=35 وتحقق.",
+      "answer": "x=−5؛ −7(−5)=35.",
+      "sourceElementId": "G11-003-T2-Q12",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اقسم الطرفين على −7.",
+        "x=35/(−7)=−5.",
+        "التحقق −7(−5)=35."
+      ]
+    },
+    {
+      "id": "13",
+      "expectedMathematics": "معادلة خطية من خطوتين",
+      "prompt": "حل 4x−9=−29 وتحقق.",
+      "answer": "x=−5؛ −20−9=−29.",
+      "sourceElementId": "G11-003-T2-Q13",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أضف 9 للطرفين: 4x=−20.",
+        "اقسم على 4: x=−5.",
+        "التحقق 4(−5)−9=−29."
+      ]
+    },
+    {
+      "id": "14",
+      "expectedMathematics": "معادلة خطية بمعامل وثابت سالبين",
+      "prompt": "حل −8y−5=19 وتحقق.",
+      "answer": "y=−3؛ 24−5=19.",
+      "sourceElementId": "G11-003-T2-Q14",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أضف 5 للطرفين: −8y=24.",
+        "اقسم على −8: y=−3.",
+        "التحقق −8(−3)−5=19."
+      ]
+    },
+    {
+      "id": "15",
+      "expectedMathematics": "توزيع طرفين ثم جمع الحدود",
+      "prompt": "حل 2(3a+4)−3(4a−2)=26.",
+      "answer": "−6a+14=26؛ a=−2.",
+      "sourceElementId": "G11-003-T2-Q15",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع: 6a+8−12a+6=26.",
+        "−6a=12؛ a=−2.",
+        "2(−6+4)−3(−8−2)=−4+30=26."
+      ]
+    },
+    {
+      "id": "16",
+      "expectedMathematics": "توزيع وطرح قوسين",
+      "prompt": "حل 4(c−7)−3(2c+6)=−36.",
+      "answer": "−2c−46=−36؛ c=−5.",
+      "sourceElementId": "G11-003-T2-Q16",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع: 4c−28−6c−18=−36.",
+        "−2c=10؛ c=−5.",
+        "4(−12)−3(−10+6)=−48+12=−36."
+      ]
+    },
+    {
+      "id": "17",
+      "expectedMathematics": "معامل سالب مع متغير سالب",
+      "prompt": "حل −2(−3x+11)+5(x+6)=52.",
+      "answer": "11x+8=52؛ x=4.",
+      "sourceElementId": "G11-003-T2-Q17",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "6x−22+5x+30=52.",
+        "11x=44؛ x=4.",
+        "−2(−12+11)+5(10)=2+50=52."
+      ]
+    },
+    {
+      "id": "18",
+      "expectedMathematics": "توزيع عاملين سالبين",
+      "prompt": "حل −3(4m−8)−2(−9m−5)=4.",
+      "answer": "6m+34=4؛ m=−5.",
+      "sourceElementId": "G11-003-T2-Q18",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−12m+24+18m+10=4.",
+        "6m=−30؛ m=−5.",
+        "−3(−20−8)−2(45−5)=84−80=4."
+      ]
+    },
+    {
+      "id": "19",
+      "expectedMathematics": "عزل متغير في معادلة حرفية خطية",
+      "prompt": "اكتب 7r−3q=5 بدلالة q.",
+      "answer": "q=(7r−5)/3",
+      "sourceElementId": "G11-003-T2-Q19",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اطرح 7r: −3q=5−7r.",
+        "اقسم على −3.",
+        "q=(7r−5)/3."
+      ]
+    },
+    {
+      "id": "20",
+      "expectedMathematics": "عزل متغير في حاصل ضرب عوامل",
+      "prompt": "اكتب C=knrt بدلالة n.",
+      "answer": "n=C/(krt)، بشرط krt≠0.",
+      "sourceElementId": "G11-003-T2-Q20",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "رتّب C=n(krt).",
+        "اشترط krt≠0.",
+        "اقسم الطرفين على krt: n=C/(krt)."
+      ]
+    },
+    {
+      "id": "21",
+      "expectedMathematics": "إيجاد قيمة تعبير من مساواة دون ضرورة إيجاد المتغير",
+      "prompt": "إذا كان y/7+9=6، فأوجد y/7−4.",
+      "answer": "−7",
+      "sourceElementId": "G11-003-T2-Q21",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "من y/7+9=6 اطرح 9.",
+        "y/7=−3.",
+        "y/7−4=−7."
+      ]
+    },
+    {
+      "id": "22",
+      "expectedMathematics": "فرق حاصل ضرب وثابت",
+      "prompt": "اكتب الفرق بين خمسة أمثال عدد و8.",
+      "answer": "5x−8",
+      "sourceElementId": "G11-003-T2-Q22",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "رمز للعدد x.",
+        "خمسة أمثاله 5x.",
+        "اطرح 8: 5x−8."
+      ]
+    },
+    {
+      "id": "23",
+      "expectedMathematics": "حاصل ضرب مربع متغير في ثابت",
+      "prompt": "اكتب سبعة أمثال مربع n.",
+      "answer": "7n²",
+      "sourceElementId": "G11-003-T2-Q23",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "مربع n هو n².",
+        "سبعة أمثاله حاصل ضرب 7 وn².",
+        "الناتج 7n²."
+      ]
+    },
+    {
+      "id": "24",
+      "expectedMathematics": "مكعب متغير ناقص ثابت",
+      "prompt": "اكتب مكعب t مطروحًا منه 20.",
+      "answer": "t³−20",
+      "sourceElementId": "G11-003-T2-Q24",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "مكعب t هو t³.",
+        "الثابت المطروح هو 20.",
+        "الناتج t³−20."
+      ]
+    },
+    {
+      "id": "25",
+      "expectedMathematics": "ثابت مضاف إلى حاصل قسمة",
+      "prompt": "اكتب 3 مضافة إلى حاصل قسمة x على 9.",
+      "answer": "3+x/9",
+      "sourceElementId": "G11-003-T2-Q25",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "قسمة العدد على 9 تعطي x/9.",
+        "المضاف 3.",
+        "الناتج 3+x/9."
+      ]
+    },
+    {
+      "id": "26",
+      "expectedMathematics": "صياغة لفظية لمعادلة خطية",
+      "prompt": "عبّر لفظيًا عن 9x−7=29.",
+      "answer": "الفرق بين تسعة أمثال عدد و7 يساوي 29.",
+      "sourceElementId": "G11-003-T2-Q26",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "9x تسعة أمثال عدد.",
+        "اطرح 7.",
+        "الفرق يساوي 29."
+      ]
+    },
+    {
+      "id": "27",
+      "expectedMathematics": "صياغة لفظية لكسر مجموع",
+      "prompt": "عبّر لفظيًا عن (x+5)/6=4.",
+      "answer": "حاصل قسمة مجموع عدد و5 على 6 يساوي 4.",
+      "sourceElementId": "G11-003-T2-Q27",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "x+5 مجموع العدد و5.",
+        "المجموع كله في البسط ويقسم على 6.",
+        "حاصل القسمة يساوي 4."
+      ]
+    },
+    {
+      "id": "28",
+      "expectedMathematics": "صياغة لفظية لمعادلة تربيعية",
+      "prompt": "عبّر لفظيًا عن 3y²−4=23.",
+      "answer": "ثلاثة أمثال مربع عدد مطروحًا منها 4 تساوي 23.",
+      "sourceElementId": "G11-003-T2-Q28",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "y² مربع عدد.",
+        "اضربه في 3 ثم اطرح 4.",
+        "الناتج يساوي 23."
+      ]
+    },
+    {
+      "id": "29",
+      "expectedMathematics": "نمذجة مجموع وعدد يزيد على آخر",
+      "prompt": "سدد لاعبان 38 تسديدة، أحدهما أكثر من الآخر بـ8. عرّف المتغير واكتب معادلة وحدد العددين.",
+      "answer": "x+(x+8)=38؛ x=15، والآخر 23.",
+      "sourceElementId": "G11-003-T2-Q29",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "ليكن x عدد تسديدات الأقل؛ الآخر x+8.",
+        "x+x+8=38؛ 2x=30.",
+        "x=15 والآخر 23؛ 15+23=38."
+      ]
+    },
+    {
+      "id": "30",
+      "expectedMathematics": "خاصية الطرح من طرفي المساواة",
+      "prompt": "إذا كان x+6=11، فإن x+6−6=11−6. سم الخاصية.",
+      "answer": "طرح المقدار نفسه من الطرفين.",
+      "sourceElementId": "G11-003-T2-Q30",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المعادلة الأصلية x+6=11.",
+        "طرحنا 6 من كلا الطرفين.",
+        "خاصية الطرح للمساواة."
+      ]
+    },
+    {
+      "id": "31",
+      "expectedMathematics": "خاصية التعويض في تعبير",
+      "prompt": "إذا كان y=−4، فإن 9y=9(−4). ما الخاصية؟",
+      "answer": "التعويض",
+      "sourceElementId": "G11-003-T2-Q31",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "y=−4 قيمة معطاة.",
+        "استبدل y في 9y بـ−4.",
+        "خاصية التعويض."
+      ]
+    },
+    {
+      "id": "32",
+      "expectedMathematics": "تعدي المساواة",
+      "prompt": "إذا كان g=5h و5h=21 فإن g=21. ما الخاصية؟",
+      "answer": "التعدي",
+      "sourceElementId": "G11-003-T2-Q32",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "g=5h و5h=21.",
+        "المقدار المشترك 5h.",
+        "التعدي يعطي g=21."
+      ]
+    },
+    {
+      "id": "33",
+      "expectedMathematics": "ضرب طرفي المساواة في −1",
+      "prompt": "إذا كان −y=17 فإن −(−y)=−17. ما الخاصية؟",
+      "answer": "الضرب في −1 للطرفين.",
+      "sourceElementId": "G11-003-T2-Q33",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−y=17.",
+        "ضرب الطرفين في −1 يعطي −(−y)=−17.",
+        "خاصية الضرب للمساواة."
+      ]
+    },
+    {
+      "id": "34",
+      "expectedMathematics": "مسألة تذاكر برسم دخول لكل شخص وتكلفة ثابتة لكل نشاط",
+      "prompt": "دفع شخصان 44 درهمًا. دخول كل منهما 9 دراهم، وكل جولة 2 درهم. كم جولة بالمجموع؟",
+      "answer": "18+2x=44؛ x=13.",
+      "sourceElementId": "G11-003-T2-Q34",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "رسم الدخول 2×9=18.",
+        "18+2x=44؛ 2x=26.",
+        "x=13 جولة؛ 18+26=44."
+      ]
+    },
+    {
+      "id": "35",
+      "expectedMathematics": "معادلة خطية موجبة",
+      "prompt": "حل 5y+2=27.",
+      "answer": "y=5",
+      "sourceElementId": "G11-003-T2-Q35",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اطرح 2: 5y=25.",
+        "اقسم على 5: y=5.",
+        "5×5+2=27."
+      ]
+    },
+    {
+      "id": "36",
+      "expectedMathematics": "معادلة بمعامل سالب",
+      "prompt": "حل −8x−7=49.",
+      "answer": "x=−7",
+      "sourceElementId": "G11-003-T2-Q36",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أضف 7: −8x=56.",
+        "اقسم على −8: x=−7.",
+        "−8(−7)−7=49."
+      ]
+    },
+    {
+      "id": "37",
+      "expectedMathematics": "جمع معاملات متغير واحد في طرف",
+      "prompt": "حل 9y−3y+5+2y=−19.",
+      "answer": "8y+5=−19؛ y=−3.",
+      "sourceElementId": "G11-003-T2-Q37",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "9y−3y+2y=8y.",
+        "8y=−24؛ y=−3.",
+        "−27+9+5−6=−19."
+      ]
+    },
+    {
+      "id": "38",
+      "expectedMathematics": "جمع حدود متغيرة وثابت",
+      "prompt": "حل 6g+20−9g+7g=8.",
+      "answer": "4g+20=8؛ g=−3.",
+      "sourceElementId": "G11-003-T2-Q38",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "6g−9g+7g=4g.",
+        "4g=−12؛ g=−3.",
+        "−18+20+27−21=8."
+      ]
+    },
+    {
+      "id": "39",
+      "expectedMathematics": "توزيع عوامل بإشارات مختلفة",
+      "prompt": "حل 3(−4x−2)−2(5x+6)=70.",
+      "answer": "−22x−18=70؛ x=−4.",
+      "sourceElementId": "G11-003-T2-Q39",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−12x−6−10x−12=70.",
+        "−22x=88؛ x=−4.",
+        "3(16−2)−2(−20+6)=42+28=70."
+      ]
+    },
+    {
+      "id": "40",
+      "expectedMathematics": "توزيع عاملين مختلفي الإشارة",
+      "prompt": "حل −3(2y−4)+5(3y−6)=36.",
+      "answer": "9y−18=36؛ y=6.",
+      "sourceElementId": "G11-003-T2-Q40",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−6y+12+15y−30=36.",
+        "9y=54؛ y=6.",
+        "−3(12−4)+5(18−6)=−24+60=36."
+      ]
+    },
+    {
+      "id": "41",
+      "expectedMathematics": "معاملان كسريان وتوزيع جمع",
+      "prompt": "حل (3/4)(8c−12)+(2/5)(10c+15)=17.",
+      "answer": "6c−9+4c+6=17؛ c=2.",
+      "sourceElementId": "G11-003-T2-Q41",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع الكسور: 6c−9+4c+6=17.",
+        "10c=20؛ c=2.",
+        "(3/4)(16−12)+(2/5)(20+15)=3+14=17."
+      ]
+    },
+    {
+      "id": "42",
+      "expectedMathematics": "طرح قوسين بمعاملات كسرية",
+      "prompt": "حل (2/5)(15d+10)−(1/4)(8d−12)=27.",
+      "answer": "6d+4−2d+3=27؛ d=5.",
+      "sourceElementId": "G11-003-T2-Q42",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "وزّع: 6d+4−2d+3=27.",
+        "4d=20؛ d=5.",
+        "(2/5)(75+10)−(1/4)(40−12)=34−7=27."
+      ]
+    },
+    {
+      "id": "43",
+      "expectedMathematics": "محيط مضلع منتظم",
+      "prompt": "محيط سباعي منتظم 126 cm. أوجد طول الضلع.",
+      "answer": "7s=126؛ s=18 cm.",
+      "sourceElementId": "G11-003-T2-Q43",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "للمضلع 7 أضلاع متساوية.",
+        "7s=126؛ اقسم على 7.",
+        "s=18 cm؛ 7×18=126."
+      ]
+    },
+    {
+      "id": "44",
+      "expectedMathematics": "نموذج عدد عناصر في دفعة أولى ثم معدل ثابت",
+      "prompt": "يتطلب تركيب 34 قطعة: 6 في اليوم الأول و4 يوميًا بعده. كم يومًا يُركب فيه 4 قطع؟",
+      "answer": "6+4d=34؛ d=7 أيام.",
+      "sourceElementId": "G11-003-T2-Q44",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اليوم الأول 6 قطع والباقي 4 لكل يوم.",
+        "6+4d=34؛ 4d=28.",
+        "d=7 أيام بمعدل 4؛ المجموع 34."
+      ]
+    },
+    {
+      "id": "45",
+      "expectedMathematics": "عزل عامل من معادلة ضرب مع مربع",
+      "prompt": "اكتب K=av² بدلالة a.",
+      "answer": "a=K/v²، v≠0.",
+      "sourceElementId": "G11-003-T2-Q45",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "K=av².",
+        "إذا v≠0، اقسم على v².",
+        "a=K/v²."
+      ]
+    },
+    {
+      "id": "46",
+      "expectedMathematics": "عزل متغير داخل قوس مضروب",
+      "prompt": "اكتب k(a+b)−d=f بدلالة a.",
+      "answer": "a=(f+d)/k−b، k≠0.",
+      "sourceElementId": "G11-003-T2-Q46",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أضف d: k(a+b)=f+d.",
+        "اقسم على k≠0: a+b=(f+d)/k.",
+        "اطرح b: a=(f+d)/k−b."
+      ]
+    },
+    {
+      "id": "47",
+      "expectedMathematics": "عزل ارتفاع من صيغة فيها π وقوة ثالثة",
+      "prompt": "اكتب W=πr³h بدلالة h.",
+      "answer": "h=W/(πr³)، r≠0.",
+      "sourceElementId": "G11-003-T2-Q47",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "W=(πr³)h.",
+        "πr³≠0 إذا r≠0.",
+        "h=W/(πr³)."
+      ]
+    },
+    {
+      "id": "48",
+      "expectedMathematics": "عزل متغير في بسط مجموع",
+      "prompt": "اكتب (x+y)/3−a=b بدلالة y.",
+      "answer": "y=3(a+b)−x",
+      "sourceElementId": "G11-003-T2-Q48",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أضف a: (x+y)/3=a+b.",
+        "اضرب في 3: x+y=3(a+b).",
+        "اطرح x: y=3(a+b)−x."
+      ]
+    },
+    {
+      "id": "49",
+      "expectedMathematics": "عزل معامل الحد التربيعي",
+      "prompt": "اكتب v=at²+bt+c بدلالة a.",
+      "answer": "a=(v−bt−c)/t²، t≠0.",
+      "sourceElementId": "G11-003-T2-Q49",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اطرح bt+c: v−bt−c=at².",
+        "يشترط t≠0.",
+        "a=(v−bt−c)/t²."
+      ]
+    },
+    {
+      "id": "50",
+      "expectedMathematics": "عزل متغير من مجموع حاصلَي ضرب",
+      "prompt": "اكتب px+yz=mk بدلالة z.",
+      "answer": "z=(mk−px)/y، y≠0.",
+      "sourceElementId": "G11-003-T2-Q50",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اطرح px: yz=mk−px.",
+        "اقسم على y غير الصفري.",
+        "z=(mk−px)/y."
+      ]
+    },
+    {
+      "id": "51a",
+      "expectedMathematics": "تحويل صيغة حجم أسطوانة لفظية إلى جبرية",
+      "prompt": "حجم أسطوانة هو π مضروبًا في مربع نصف القطر مضروبًا في الارتفاع. اكتب الصيغة.",
+      "answer": "V=πr²h",
+      "sourceElementId": "G11-003-T2-Q51a",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "مساحة قاعدة الأسطوانة πr².",
+        "الحجم مساحة القاعدة مضروبة في الارتفاع h.",
+        "V=πr²h."
+      ]
+    },
+    {
+      "id": "51b",
+      "expectedMathematics": "عزل الارتفاع من صيغة حجم الأسطوانة",
+      "prompt": "اكتب صيغة V=πr²h بدلالة h.",
+      "answer": "h=V/(πr²)، r>0.",
+      "sourceElementId": "G11-003-T2-Q51b",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "V=(πr²)h.",
+        "بما أن r>0 فإن πr²>0.",
+        "h=V/(πr²)."
+      ]
+    },
+    {
+      "id": "52",
+      "expectedMathematics": "سعة قصوى وضيوف بعد خصم ثابت",
+      "prompt": "قاعة تتسع لـ87 شخصًا. يوجد ثلاثة مشرفين و21 طالبة. إذا تساوت حصص الضيوف، فما أكبر عدد ضيوف لكل طالبة؟",
+      "answer": "(87−3−21)/21=3",
+      "sourceElementId": "G11-003-T2-Q52",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المقاعد للضيوف 87−3−21=63.",
+        "وزّعها على 21 طالبة بالتساوي.",
+        "63/21=3 ضيوف؛ 3+21+63=87."
+      ]
+    },
+    {
+      "id": "53",
+      "expectedMathematics": "معادلة متغير في طرفين",
+      "prompt": "حل 8x−7=12x+9.",
+      "answer": "−4x=16؛ x=−4.",
+      "sourceElementId": "G11-003-T2-Q53",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اطرح 12x: −4x−7=9.",
+        "أضف 7: −4x=16؛ x=−4.",
+        "−32−7=−48+9=−39."
+      ]
+    },
+    {
+      "id": "54",
+      "expectedMathematics": "معادلة ذات متغير في المقام",
+      "prompt": "حل 1/x+1/6=5/12، x≠0.",
+      "answer": "1/x=1/4؛ x=4.",
+      "sourceElementId": "G11-003-T2-Q54",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اطرح 1/6: 1/x=5/12−2/12=1/4.",
+        "خذ المقلوب، x=4؛ لا يسمح بالصفر.",
+        "1/4+1/6=5/12."
+      ]
+    },
+    {
+      "id": "55",
+      "expectedMathematics": "توزيع معاملات عشرية",
+      "prompt": "حل 2.4(3k−5)+1.2(2k+4)=21.6.",
+      "answer": "9.6k−7.2=21.6؛ k=3.",
+      "sourceElementId": "G11-003-T2-Q55",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "7.2k−12+2.4k+4.8=21.6.",
+        "9.6k=28.8؛ k=3.",
+        "2.4(9−5)+1.2(6+4)=9.6+12=21.6."
+      ]
+    },
+    {
+      "id": "56",
+      "expectedMathematics": "متغير على طرفين بمعاملات عشرية",
+      "prompt": "حل 6.4p−12.7=4.5−2.2p.",
+      "answer": "8.6p=17.2؛ p=2.",
+      "sourceElementId": "G11-003-T2-Q56",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أضف 2.2p و12.7: 8.6p=17.2.",
+        "p=2.",
+        "6.4×2−12.7=0.1؛ 4.5−2.2×2=0.1."
+      ]
+    },
+    {
+      "id": "57",
+      "expectedMathematics": "معادلة كسرية بمعاملات على طرفين",
+      "prompt": "حل (2/7)y+6=−(3/7)y−4.",
+      "answer": "(5/7)y=−10؛ y=−14.",
+      "sourceElementId": "G11-003-T2-Q57",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "أضف (3/7)y واطرح 6: (5/7)y=−10.",
+        "اضرب في 7/5: y=−14.",
+        "−4+6=6−4=2."
+      ]
+    },
+    {
+      "id": "58",
+      "expectedMathematics": "معادلة ذات كسور مختلفة المقامات",
+      "prompt": "حل (5/6)z−1/4=(2/3)z+1/12.",
+      "answer": "z/6=1/3؛ z=2.",
+      "sourceElementId": "G11-003-T2-Q58",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اطرح (2/3)z وأضف 1/4: z/6=1/12+3/12.",
+        "z/6=1/3؛ z=2.",
+        "5/3−1/4=17/12؛ 4/3+1/12=17/12."
+      ]
+    },
+    {
+      "id": "59",
+      "expectedMathematics": "ميزانية سنوية بجدول مصاريف وإيجار شهري",
+      "prompt": "مصروف سنوي 18000 درهم. الكهرباء 900، الماء 360، الغاز 240، التأمين 300. الباقي إيجار على 12 شهرًا. أوجد الإيجار الشهري.",
+      "answer": "(18000−1800)/12=1350 درهمًا.",
+      "sourceElementId": "G11-003-T2-Q59",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اجمع المصاريف غير الإيجار: 900+360+240+300=1800.",
+        "الباقي 18000−1800=16200.",
+        "16200/12=1350 درهمًا شهريًا."
+      ]
+    },
+    {
+      "id": "60a",
+      "expectedMathematics": "معدل فريقين يتقدمان حتى نقطة الالتقاء",
+      "prompt": "بنى فريقان جسرًا من طرفيه والتقيا بعد 6 أشهر. طول الجسر 6120 m، ومعدل الأول 420 m شهريًا. أوجد متوسط معدل الثاني.",
+      "answer": "(6120−6×420)/6=600 m/شهر",
+      "sourceElementId": "G11-003-T2-Q60a",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "قطع الفريق الأول 6×420=2520 m.",
+        "قطع الثاني 6120−2520=3600 m.",
+        "متوسطه 3600/6=600 m/شهر."
+      ]
+    },
+    {
+      "id": "60b",
+      "expectedMathematics": "تحويل مسافة الإنجاز إلى كيلومترات",
+      "prompt": "كم كيلومترًا بنى كل فريق في التطبيق 60a؟",
+      "answer": "الأول 2520m=2.52km؛ الثاني 3600m=3.6km.",
+      "sourceElementId": "G11-003-T2-Q60b",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المسافتان 2520 m و3600 m.",
+        "كل 1000 m تساوي 1 km.",
+        "2.52 km و3.6 km."
+      ]
+    },
+    {
+      "id": "60c",
+      "expectedMathematics": "تبرير معقولية نموذج معدلات ثابتة",
+      "prompt": "هل النتيجة في التطبيق 60 معقولة؟ علّل.",
+      "answer": "المعدلان موجبان؛ 2520+3600=6120؛ النموذج يعطي المتوسط الشهري.",
+      "sourceElementId": "G11-003-T2-Q60c",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المعدلان 420 و600 موجبان.",
+        "مجموع المسافتين 2520+3600=6120.",
+        "يلائم ذلك اللقاء بعد 6 أشهر، مع تفسير المعدل على أنه متوسط."
+      ]
+    },
+    {
+      "id": "61a",
+      "expectedMathematics": "خط أعداد يوضح المسافة من الصفر",
+      "prompt": "ارسم محورًا للأعداد الصحيحة من −4 إلى 4.",
+      "answer": "تسع نقاط بفواصل متساوية وصفر في الوسط.",
+      "sourceElementId": "G11-003-T2-Q61a",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "ضع الصفر في منتصف محور أفقي.",
+        "اختر فواصل متساوية.",
+        "علّم الأعداد −4،−3،−2،−1،0،1،2،3،4."
+      ]
+    },
+    {
+      "id": "61b",
+      "expectedMathematics": "جدول العدد والمسافة المطلقة من الصفر",
+      "prompt": "أنشئ جدولًا للأعداد −4 إلى 4 ومسافاتها عن الصفر.",
+      "answer": "4،3،2،1،0،1،2،3،4 بالترتيب.",
+      "sourceElementId": "G11-003-T2-Q61b",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "سجل كل x من −4 إلى 4.",
+        "المسافة غير سالبة وتساوي القيمة المطلقة للعدد x.",
+        "الصف الثاني 4،3،2،1،0،1،2،3،4."
+      ]
+    },
+    {
+      "id": "61c",
+      "expectedMathematics": "رسم علاقة القيمة المطلقة من جدول",
+      "prompt": "ارسم النقاط (x, |x|) للأعداد −4 إلى 4.",
+      "answer": "نقاط على فرعين يلتقيان عند (0,0).",
+      "sourceElementId": "G11-003-T2-Q61c",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اختر x محورًا أفقيًا وy عموديًا.",
+        "لكل عدد x مثل النقطة التي إحداثيها الثاني القيمة المطلقة لـx.",
+        "تظهر النقاط على فرعي شكل V ورأسه (0,0)."
+      ]
+    },
+    {
+      "id": "61d",
+      "expectedMathematics": "تخمين العلاقة بين العدد ومسافته وتأثير الإشارة",
+      "prompt": "صف العلاقة بين العدد الصحيح ومسافته من الصفر، وفسّر أثر إشارته.",
+      "answer": "إذا x≥0 فمسافته x، وإذا x<0 فمسافته −x؛ لذلك |−x|=|x|، والمسافة لا تكون سالبة.",
+      "sourceElementId": "G11-003-T2-Q61d",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "إذا x≥0، فالمسافة عن الصفر x، ومنها 0 للصفر.",
+        "إذا x<0، فالمسافة −x موجبة.",
+        "العددان المتعاكسان لهما المسافة نفسها رغم اختلاف اتجاههما."
+      ]
+    },
+    {
+      "id": "62",
+      "expectedMathematics": "تحليل خطأ عزل قاعدة شبه منحرف",
+      "prompt": "من A=h(b+c)/2، اقترح طالب c=(2A−b)/h وآخر c=2A/h−b. من الصحيح؟ علل.",
+      "answer": "الثاني؛ يجب قسمة 2A على h ثم طرح b، h≠0.",
+      "sourceElementId": "G11-003-T2-Q62",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اضرب A=h(b+c)/2 في 2: 2A=h(b+c).",
+        "اقسم على h≠0: 2A/h=b+c.",
+        "اطرح b بعد القسمة: c=2A/h−b؛ الحل الثاني صحيح."
+      ]
+    },
+    {
+      "id": "63",
+      "expectedMathematics": "عزل إحداثي في صيغة المسافة بالجذر",
+      "prompt": "اكتب d=√((x₂−x₁)²+(y₂−y₁)²) بدلالة y₁.",
+      "answer": "y₁=y₂±√(d²−(x₂−x₁)²)، d≥0 والمقدار تحت الجذر≥0.",
+      "sourceElementId": "G11-003-T2-Q63",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "ربّع الطرفين: d²=(x₂−x₁)²+(y₂−y₁)².",
+        "اعزل المربع: (y₂−y₁)²=d²−(x₂−x₁)².",
+        "أخذ الجذر يعطي فرعين؛ y₁=y₂±√(d²−(x₂−x₁)²)، d≥0 والمقدار تحت الجذر≥0."
+      ]
+    },
+    {
+      "id": "64",
+      "expectedMathematics": "تبرير خدعة حسابية بتعبير جبري",
+      "prompt": "اختر n، اضربه في 12، اطرح 24، اقسم على 6، أضف 4. أثبت أن الناتج ضعف العدد.",
+      "answer": "(12n−24)/6+4=2n−4+4=2n.",
+      "sourceElementId": "G11-003-T2-Q64",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "ابدأ بـ n ثم احصل على 12n−24.",
+        "اقسم على 6: 2n−4.",
+        "أضف 4: 2n، ضعف العدد لكل n حقيقي."
+      ]
+    },
+    {
+      "id": "65",
+      "expectedMathematics": "إنشاء معادلتين تتضمنان التوزيع: تناقض وهوية",
+      "prompt": "أعط معادلة تتضمن التوزيع وليس لها حل، وأخرى لها عدد لا نهائي من الحلول.",
+      "answer": "2(x+3)=2x+7 ⇒ 6=7، لا حل؛ 3(x+4)=3x+12 ⇒ 12=12، جميع الأعداد الحقيقية حلول.",
+      "sourceElementId": "G11-003-T2-Q65",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "في 2(x+3)=2x+7 وزّع: 2x+6=2x+7.",
+        "احذف 2x: 6=7 تناقض؛ لا حل.",
+        "في 3(x+4)=3x+12، بعد التوزيع الطرفان متطابقان؛ كل عدد حقيقي حل."
+      ]
+    },
+    {
+      "id": "66",
+      "expectedMathematics": "مقارنة التعويض والتعدي",
+      "prompt": "قارن خاصيتي التعويض والتعدي مع مثالين.",
+      "answer": "التعويض: إذا a=4 فإن 3a=12؛ التعدي: إذا a=b وb=c فإن a=c.",
+      "sourceElementId": "G11-003-T2-Q66",
+      "scope": "CORE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "التعويض: من a=4 نستبدل a في 3a لنحصل على 12.",
+        "التعدي: من a=b وb=c نستنتج a=c.",
+        "كلاهما يحفظ المساواة، لكن الأول يستبدل مقدارًا والثاني يربط مساواتين."
+      ]
+    },
+    {
+      "id": "67",
+      "expectedMathematics": "تمييز متباينة خطية من تمثيل بياني متقطع ومظلل",
+      "prompt": "خط حدّي متقطع يمر بـ(0,2) و(−3,−3)، والتظليل فوقه. اكتب المتباينة.",
+      "answer": "y>(5/3)x+2",
+      "sourceElementId": "G11-003-T2-Q67",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "الميل (2−(−3))/(0−(−3))=5/3.",
+        "معادلة الحد y=(5/3)x+2.",
+        "التظليل فوقه والحد متقطع؛ y>(5/3)x+2."
+      ]
+    },
+    {
+      "id": "68",
+      "expectedMathematics": "طرح عدد مختلط من مقلوبه",
+      "prompt": "أوجد حاصل طرح 2⅓ من معكوسه الضربي.",
+      "answer": "3/7−7/3=−40/21",
+      "sourceElementId": "G11-003-T2-Q68",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "2⅓=7/3.",
+        "معكوسه الضربي 3/7.",
+        "3/7−7/3=(9−49)/21=−40/21."
+      ]
+    },
+    {
+      "id": "69",
+      "expectedMathematics": "استنتاج انعكاس وإزاحة من إحداثيات مثلثين",
+      "prompt": "A(−4,4),B(0,2),C(−2,0)، وصورها A′(4,2),B′(0,0),C′(2,−2). حدد التحويل المركب.",
+      "answer": "انعكاس حول محور y ثم إزاحة لأسفل وحدتين.",
+      "sourceElementId": "G11-003-T2-Q69",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "الانعكاس حول محور y يحول (x,y) إلى (−x,y).",
+        "الإزاحة لأسفل وحدتين تحول (−x,y) إلى (−x,y−2).",
+        "A′(4,2)، B′(0,0)، C′(2,−2) تطابق جميع الصور."
+      ]
+    },
+    {
+      "id": "70",
+      "expectedMathematics": "نسبة مئوية لانخفاض عدد مبيعات",
+      "prompt": "انخفضت التذاكر من 1500 إلى 1050. أوجد نسبة الانخفاض.",
+      "answer": "450/1500=30%",
+      "sourceElementId": "G11-003-T2-Q70",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "الانخفاض 1500−1050=450.",
+        "اقسم على العدد الأصلي: 450/1500=0.3.",
+        "حوّل إلى نسبة مئوية: 30%."
+      ]
+    },
+    {
+      "id": "71",
+      "expectedMathematics": "تبسيط حدود بثلاثة متغيرات",
+      "prompt": "بسّط 5x+7y+4z−3y−8x+2z.",
+      "answer": "−3x+4y+6z",
+      "sourceElementId": "G11-003-T2-Q71",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "حدود x: 5x−8x=−3x.",
+        "حدود y: 7y−3y=4y.",
+        "حدود z: 4z+2z=6z؛ الناتج −3x+4y+6z."
+      ]
+    },
+    {
+      "id": "72",
+      "expectedMathematics": "إجمالي كمية من وصفات بأعداد كسرية",
+      "prompt": "وصفة تحتاج 1½ كوب، وأخرى 2¼ كوب. أعد الأولى مرتين والثانية ثلاث مرات. كم كوبًا؟",
+      "answer": "2×3/2+3×9/4=39/4=9¾",
+      "sourceElementId": "G11-003-T2-Q72",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "الأولى 2×3/2=3 أكواب.",
+        "الثانية 3×9/4=27/4 كوب.",
+        "3+27/4=39/4=9¾."
+      ]
+    },
+    {
+      "id": "73",
+      "expectedMathematics": "تشابه مثلثين وقياس ارتفاع من الظلال",
+      "prompt": "طول شخص 1.8 m وظله 1.2 m. ظل برج 48 m في اللحظة نفسها. أوجد الارتفاع.",
+      "answer": "h/48=1.8/1.2؛ h=72 m.",
+      "sourceElementId": "G11-003-T2-Q73",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المثلثان قائمان ومتساويا زاوية ميل الشمس.",
+        "h/48=1.8/1.2.",
+        "h=48×1.5=72 m."
+      ]
+    },
+    {
+      "id": "74",
+      "expectedMathematics": "تعويض في تعبير بأقواس متداخلة",
+      "prompt": "أوجد a−[c(b−a)] عند a=4,b=9,c=3.",
+      "answer": "4−3(5)=−11",
+      "sourceElementId": "G11-003-T2-Q74",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "عوّض: 4−[3(9−4)].",
+        "الأقواس الداخلية 5.",
+        "4−15=−11."
+      ]
+    },
+    {
+      "id": "75",
+      "expectedMathematics": "معكوس جمعي لعدد كسري سالب",
+      "prompt": "أوجد المعكوس الجمعي لـ−3¼.",
+      "answer": "3¼",
+      "sourceElementId": "G11-003-T2-Q75",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−3¼ عدد سالب.",
+        "غيّر الإشارة فقط.",
+        "3¼؛ المجموع صفر."
+      ]
+    },
+    {
+      "id": "76",
+      "expectedMathematics": "معكوس جمعي لعشري موجب",
+      "prompt": "أوجد المعكوس الجمعي لـ4.7.",
+      "answer": "−4.7",
+      "sourceElementId": "G11-003-T2-Q76",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "4.7 موجب.",
+        "غيّر الإشارة.",
+        "−4.7؛ 4.7−4.7=0."
+      ]
+    },
+    {
+      "id": "77",
+      "expectedMathematics": "معكوس جمعي لحد سالب",
+      "prompt": "أوجد المعكوس الجمعي لـ−6x.",
+      "answer": "6x",
+      "sourceElementId": "G11-003-T2-Q77",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "المعكوس الجمعي هو سالب التعبير.",
+        "−(−6x)=6x.",
+        "−6x+6x=0."
+      ]
+    },
+    {
+      "id": "78",
+      "expectedMathematics": "معكوس جمعي لتعبير ثنائي",
+      "prompt": "أوجد المعكوس الجمعي لـ8−5y.",
+      "answer": "−8+5y",
+      "sourceElementId": "G11-003-T2-Q78",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "ضع إشارة سالبة خارج القوس.",
+        "−(8−5y)=−8+5y.",
+        "جمعه بالأصل يعطي صفرًا."
+      ]
+    },
+    {
+      "id": "79",
+      "expectedMathematics": "معكوس جمعي لعدد كسري موجب",
+      "prompt": "أوجد المعكوس الجمعي لـ2¾.",
+      "answer": "−2¾",
+      "sourceElementId": "G11-003-T2-Q79",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "2¾ عدد موجب.",
+        "غيّر الإشارة.",
+        "−2¾؛ المجموع صفر."
+      ]
+    },
+    {
+      "id": "80",
+      "expectedMathematics": "معكوس جمعي لعشري سالب",
+      "prompt": "أوجد المعكوس الجمعي لـ−2.6.",
+      "answer": "2.6",
+      "sourceElementId": "G11-003-T2-Q80",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "−2.6 سالب.",
+        "غيّر الإشارة.",
+        "2.6؛ المجموع صفر."
+      ]
+    },
+    {
+      "id": "81",
+      "expectedMathematics": "معكوس جمعي لحد موجب",
+      "prompt": "أوجد المعكوس الجمعي لـ9x.",
+      "answer": "−9x",
+      "sourceElementId": "G11-003-T2-Q81",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "سالب التعبير 9x هو −9x.",
+        "المعامل −9 بدل 9.",
+        "9x−9x=0."
+      ]
+    },
+    {
+      "id": "82",
+      "expectedMathematics": "معكوس جمعي لتعبير ثنائي",
+      "prompt": "أوجد المعكوس الجمعي لـ3−11x.",
+      "answer": "−3+11x",
+      "sourceElementId": "G11-003-T2-Q82",
+      "scope": "TRANSFER_OR_CUMULATIVE",
+      "integrationStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_REVIEW_PENDING_D",
+      "steps": [
+        "اكتب −(3−11x).",
+        "وزّع السالب على الحدين: −3+11x.",
+        "(3−11x)+(−3+11x)=0."
+      ]
+    }
+  ],
+  "sourceReviewNotes": [
+    "Do not use the medical context in Q44; preserve affine repeated-quantity modeling in a neutral context.",
+    "Q63 requires both square-root branches and real-domain restrictions.",
+    "Q65 is an open construction task, not a single-answer calculation."
+  ],
+  "remainingWork": [],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "nativeWorkedExampleCount": 108,
+  "nativeVisualCount": 13,
+  "guidedExamples": [
+    {
+      "sourceId": "G11-003-T2-GUIDE1A",
+      "nativeExampleIndex": 98,
+      "title": "مكعب عدد زائد مضاعفه",
+      "question": "اكتب مكعب x مضافًا إليه ستة أمثال x.",
+      "method": "تمييز القوة من حاصل الضرب.",
+      "steps": [
+        "مكعب العدد هو x³.",
+        "ستة أمثاله 6x.",
+        "اجمع: x³+6x."
+      ],
+      "answer": "x³+6x",
+      "check": "عند x=2 ينتج 8+12=20."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE1B",
+      "nativeExampleIndex": 99,
+      "title": "مضاعف فرق كامل",
+      "question": "اكتب خمسة أمثال الفرق بين x و9.",
+      "method": "الأقواس تحدد نطاق الضرب.",
+      "steps": [
+        "الفرق x−9.",
+        "اضرب الفرق كله في 5.",
+        "5(x−9)=5x−45."
+      ],
+      "answer": "5(x−9)",
+      "check": "عند x=10 يعطي التعبير 5."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE2A",
+      "nativeExampleIndex": 100,
+      "title": "ترجمة طرح إلى كلمات",
+      "question": "عبّر لفظيًا عن y−7=−4.",
+      "method": "اقرأ ترتيب الحدود ثم المساواة.",
+      "steps": [
+        "y يمثل عددًا.",
+        "اطرح 7 من العدد.",
+        "الناتج يساوي سالب 4."
+      ],
+      "answer": "عدد مطروحًا منه 7 يساوي −4.",
+      "check": "تحقق أن الطرح من العدد لا العكس."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE2B",
+      "nativeExampleIndex": 101,
+      "title": "ترجمة معادلة ذات قوة",
+      "question": "عبّر لفظيًا عن 3c=c²−5.",
+      "method": "اقرأ الطرفين بدقة.",
+      "steps": [
+        "3c ثلاثة أمثال عدد.",
+        "c² مربع العدد نفسه.",
+        "ثلاثة أمثال عدد تساوي مربع ذلك العدد مطروحًا منه 5."
+      ],
+      "answer": "العبارة السابقة",
+      "check": "لم نخلط بين 3c وc³."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE3",
+      "nativeExampleIndex": 102,
+      "title": "خاصية ضرب طرفي المساواة",
+      "question": "إذا −4u=7u+3 فإن 4u=−7u−3. سم الخاصية.",
+      "method": "حدّد العملية المشتركة.",
+      "steps": [
+        "ضرب الطرف الأيسر في −1 يعطي 4u.",
+        "ضرب الطرف الأيمن في −1 يعطي −7u−3.",
+        "خاصية الضرب في العدد نفسه للطرفين."
+      ],
+      "answer": "خاصية الضرب للمساواة",
+      "check": "كل حد داخل الطرف الأيمن يغيّر إشارته."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE4A",
+      "nativeExampleIndex": 103,
+      "title": "معادلة بخطوة وعشريين",
+      "question": "حل x−5.27=8.15.",
+      "method": "اعكس الطرح بالجمع.",
+      "steps": [
+        "أضف 5.27 إلى الطرفين.",
+        "x=8.15+5.27=13.42.",
+        "13.42−5.27=8.15."
+      ],
+      "answer": "x=13.42",
+      "check": "المساواة صحيحة عند التعويض."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE4B",
+      "nativeExampleIndex": 104,
+      "title": "معامل كسري",
+      "question": "حل (3/7)y=−9.",
+      "method": "اضرب طرفي المساواة في مقلوب المعامل.",
+      "steps": [
+        "المقلوب 7/3.",
+        "y=−9×7/3=−21.",
+        "(3/7)(−21)=−9."
+      ],
+      "answer": "y=−21",
+      "check": "المقام غير صفري."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE5A",
+      "nativeExampleIndex": 105,
+      "title": "توزيع مع حد خارج الأقواس",
+      "question": "حل −6x+2(5x−3)=10.",
+      "method": "وزع ثم اجمع.",
+      "steps": [
+        "−6x+10x−6=10.",
+        "4x=16؛ x=4.",
+        "−24+2(20−3)=−24+34=10."
+      ],
+      "answer": "x=4",
+      "check": "عُوّض في المعادلة الأصلية."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE5B",
+      "nativeExampleIndex": 106,
+      "title": "طرح قوسين",
+      "question": "حل 3(2x−4)−2(5x+1)=−30.",
+      "method": "وزع الإشارات.",
+      "steps": [
+        "6x−12−10x−2=−30.",
+        "−4x=−16؛ x=4.",
+        "3(8−4)−2(20+1)=12−42=−30."
+      ],
+      "answer": "x=4",
+      "check": "النتيجة تحقق الأصل."
+    },
+    {
+      "sourceId": "G11-003-T2-GUIDE7",
+      "nativeExampleIndex": 107,
+      "title": "قيمة تعبير من مساواة كسرية",
+      "question": "إذا 4y+3=7/5 فأوجد 4y−2 دون حل y.",
+      "method": "اطرح الفرق بين التعبيرين.",
+      "steps": [
+        "4y−2=(4y+3)−5.",
+        "اطرح 5 من طرفي المعادلة.",
+        "4y−2=7/5−25/5=−18/5."
+      ],
+      "answer": "−18/5",
+      "check": "القيمة محددة دون حساب y."
+    }
+  ]
+}

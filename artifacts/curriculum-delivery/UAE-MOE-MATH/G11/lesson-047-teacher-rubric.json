@@ -1,0 +1,791 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:06",
+  "status": "READY_FOR_STAGE_D",
+  "criteria": [
+    "تحقق من اختيار النموذج المناسب، صحة التعويض والتحويل اللوغاريتمي، المجال والوحدات؛ قيّم الرسم والمحاور وخط التقارب وتفسير النتيجة في الأجزاء المفتوحة."
+  ],
+  "items": [
+    {
+      "groupId": "E1",
+      "expected": "k=ln2/1200≈0.00057762؛ N=Ae^(−kt).",
+      "steps": [
+        "A/2=Ae^(−1200k).",
+        "خذ ln واقسم على −1200."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0"
+    },
+    {
+      "groupId": "G1",
+      "expected": "k=ln2/900≈0.00077016.",
+      "steps": [
+        "ضع N/A=1/2 ثم اعزل k."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1"
+    },
+    {
+      "groupId": "E2",
+      "expected": "أ) 6000 سنة؛ ب) 2^(−1.5)≈35.3553%.",
+      "steps": [
+        "12.5%=1/8=2⁻³.",
+        "عوّض t/T=1.5."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2"
+    },
+    {
+      "groupId": "G2",
+      "expected": "أ) 1800؛ ب) 2^(−2.5)≈17.6777%.",
+      "steps": [
+        "6/48=1/8.",
+        "النسبة=2^(−t/600)."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3"
+    },
+    {
+      "groupId": "E3",
+      "expected": "أ) k=ln(600/400)/5≈0.08109؛ ب) 13.54756؛ ج) t≈8.78436؛ النموذج الثاني أكبر بعد التقاطع.",
+      "steps": [
+        "k=ln(B/A)/T.",
+        "t=ln(C/A)/k.",
+        "ساو النموذجين وخذ ln؛ قارن معدلي النمو."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4"
+    },
+    {
+      "groupId": "G3",
+      "expected": "أ) k=ln(1.5)/4≈0.10137؛ ب) t>8.81488.",
+      "steps": [
+        "k=ln(300/200)/4.",
+        "للتقاطع: 200e^(kt)=100e^(0.18t)، ومن ثم ln2=(0.18−k)t.",
+        "بما أن 0.18>k، فإن D أكبر بعد زمن التقاطع، لا عنده."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/5"
+    },
+    {
+      "groupId": "E4",
+      "expected": "أ) منحنى متزايد يبدأ عند 200؛ ب) y=1200؛ ج) لا، يقترب من 1200؛ د) t=ln(5·1000/(1200−1000))/0.06≈53.64793.",
+      "steps": [
+        "احسب قيمة البداية ونقاطًا إضافية.",
+        "e^(−kt) يتجه للصفر عند t→∞.",
+        "اعزل الأس: e^(−kt)=(L/Y−1)/a."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6"
+    },
+    {
+      "groupId": "G4",
+      "expected": "أ) منحنى متزايد يبدأ عند 100؛ ب) y=900؛ ج) لا، يقترب من 900؛ د) t=ln(8·870/(900−870))/0.08≈68.08422.",
+      "steps": [
+        "احسب قيمة البداية ونقاطًا إضافية.",
+        "e^(−kt) يتجه للصفر عند t→∞.",
+        "اعزل الأس: e^(−kt)=(L/Y−1)/a."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7"
+    },
+    {
+      "groupId": "Q1",
+      "expected": "أ) k=ln2/80≈0.00866، N=48·2^(−t/80)؛ ب) 113.203؛ ج) 37.01306؛ د) 240.",
+      "steps": [
+        "نصف العمر يعطي e^(−kT)=1/2.",
+        "اعزل t باستخدام ln عند طلب الزمن.",
+        "عوّض مباشرة عند طلب الكمية."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8"
+    },
+    {
+      "groupId": "Q2",
+      "expected": "أ) k=ln4/8؛ ب) 3√2≈4.24264؛ ج) لا؛ يلزم التحقق من الافتراضات والقياسات الواقعية.",
+      "steps": [
+        "12/3=4؛ 8k=ln4.",
+        "A(2)=3·4^(2/8).",
+        "النموذج لا يحدد وحده السلامة أو صلاحية قرار عملي."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/9"
+    },
+    {
+      "groupId": "Q3",
+      "expected": "أ) منحنى متزايد يبدأ عند 250؛ ب) y=2500؛ ج) لا، يقترب من 2500؛ د) t=ln(9·2400/(2500−2400))/0.04≈134.38196.",
+      "steps": [
+        "احسب قيمة البداية ونقاطًا إضافية.",
+        "e^(−kt) يتجه للصفر عند t→∞.",
+        "اعزل الأس: e^(−kt)=(L/Y−1)/a."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/10"
+    },
+    {
+      "groupId": "Q4",
+      "expected": "أ) k=ln2/120≈0.00578، N=60·2^(−t/120)؛ ب) 240؛ ج) 44.94921؛ د) 310.19550.",
+      "steps": [
+        "نصف العمر يعطي e^(−kT)=1/2.",
+        "اعزل t باستخدام ln عند طلب الزمن.",
+        "عوّض مباشرة عند طلب الكمية."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/11"
+    },
+    {
+      "groupId": "Q5",
+      "expected": "أ) k=ln(360/90)/20≈0.06931؛ ب) 33.21928؛ ج) t≈19.93178؛ النموذج الثاني أكبر بعد التقاطع.",
+      "steps": [
+        "k=ln(B/A)/T.",
+        "t=ln(C/A)/k.",
+        "ساو النموذجين وخذ ln؛ قارن معدلي النمو."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12"
+    },
+    {
+      "groupId": "Q6",
+      "expected": "أ) يبدأ عند 200 ويقترب من 2400؛ ب) ln(253)/0.08≈69.16737.",
+      "steps": [
+        "احسب قيم الجدول وارسم المنحنى.",
+        "2400/2300−1=1/23؛ e^(−0.08t)=1/253."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/13"
+    },
+    {
+      "groupId": "Q7",
+      "expected": "t=−500ln(0.81)/ln2≈152.00309 سنة.",
+      "steps": [
+        "0.81=2^(−t/500)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/14"
+    },
+    {
+      "groupId": "Q8",
+      "expected": "2^(−1.5)≈35.3553%.",
+      "steps": [
+        "عوّض t/T=1.5."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/15"
+    },
+    {
+      "groupId": "Q9",
+      "expected": "t=60ln9/ln2≈190.1955.",
+      "steps": [
+        "10/90=1/9؛ اعزل t."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/16"
+    },
+    {
+      "groupId": "Q10",
+      "expected": "أ) A=500(1.6)^(t/6)؛ ب) 2395.35533؛ ج) 14.02473 سنة.",
+      "steps": [
+        "استخرج k=ln(1.6)/6.",
+        "عوّض t=20؛ ثم اعزل t عند A=1500."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/17"
+    },
+    {
+      "groupId": "Q11",
+      "expected": "T=40ln2/(−ln0.8)≈124.25135 سنة.",
+      "steps": [
+        "النسبة الباقية 0.8، لا 0.2.",
+        "k=−ln(0.8)/40؛ T=ln2/k."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18"
+    },
+    {
+      "groupId": "Q12",
+      "expected": "أ) k=ln4/10؛ ب) t=20.",
+      "steps": [
+        "F(10)=500 ⇒ 4e^(−10k)=1.",
+        "F=800 ⇒ 4e^(−kt)=1/4؛ t=ln16/k."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/19"
+    },
+    {
+      "groupId": "Q13",
+      "expected": "أ) F(0)=10، G(0)=20؛ ب) (34.59432,110)؛ ج) G، G(60)≈175.34247؛ F(60)=640.",
+      "steps": [
+        "ضع u=2^(t/10)≥1، فيكون F=10u وG=200u/(u+9).",
+        "عند التقاطع 10u=200u/(u+9)؛ بالقسمة على u الموجب ينتج u=11.",
+        "إذن t=10ln11/ln2 والقيمة المشتركة 110. قبل التقاطع G>F وبعده F>G.",
+        "عند t=60 فإن F=640 وG=12800/73≈175.34247؛ النمو المحدود G أنسب عند افتراض سعة قصوى."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/20"
+    },
+    {
+      "groupId": "Q14",
+      "expected": "مثال: A=80e^(0.2t)، تبلغ 160 عند t=5ln2.",
+      "steps": [
+        "اختر قيمة ابتدائية موجبة وثابتًا غير صفري.",
+        "اعزل الزمن باستخدام ln."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/21"
+    },
+    {
+      "groupId": "Q15",
+      "expected": "t=4",
+      "steps": [
+        "ضع u=2^t؛ 20u=400u/(u+4).",
+        "u=16؛ t=4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/22"
+    },
+    {
+      "groupId": "Q16",
+      "expected": "0<F(t)<L؛ النهاية L.",
+      "steps": [
+        "A e^(−kt)>0، فالمقام أكبر من 1.",
+        "e^(−kt)→0 عند t→∞."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/23"
+    },
+    {
+      "groupId": "Q17",
+      "expected": "مثل عدد المقاعد المشغولة في قاعة ذات 200 مقعد؛ نموذج محدود بسعة 200 على المدى الطويل.",
+      "steps": [
+        "حدد قيدًا واقعيًا على الحجم.",
+        "لا تعامل نموذجًا تقريبيًا باعتباره ضمانًا."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/24"
+    },
+    {
+      "groupId": "Q18",
+      "expected": "الأسي لمعدل نسبي ثابت دون حد مفروض؛ اللوجستي لنمو يتباطأ قرب سعة؛ ln يعزل المتغير في الأس.",
+      "steps": [
+        "اذكر الافتراضات والمجال.",
+        "اختبر النموذج باستخدام البيانات."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25"
+    },
+    {
+      "groupId": "Q19",
+      "expected": "90°",
+      "steps": [
+        "30/120×360°=90°.",
+        "احسب النسبة من المعطيات الأصلية.",
+        "90°، الخيار (ج)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/26"
+    },
+    {
+      "groupId": "Q20",
+      "expected": "1/28",
+      "steps": [
+        "عدد الأزواج C(8,2)=28.",
+        "احسب النسبة من المعطيات الأصلية.",
+        "زوج واحد مطلوب من 28 زوجًا؛ الخيار (ب)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/27"
+    },
+    {
+      "groupId": "Q21",
+      "expected": "20π≈62.83",
+      "steps": [
+        "πr²/5=20π.",
+        "احسب النسبة من المعطيات الأصلية.",
+        "20π≈62.83 وحدة مربعة، الخيار (ج)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/28"
+    },
+    {
+      "groupId": "Q22",
+      "expected": "لا؛ 8/80=10%، بينما 8/20=40% نسبة شرطية.",
+      "steps": [
+        "حدد المقام المناسب لكل نسبة.",
+        "احسب النسبة من المعطيات الأصلية.",
+        "النسبة الكلية 10%، الخيار (ب)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/29"
+    },
+    {
+      "groupId": "Q23",
+      "expected": "y=e³",
+      "steps": [
+        "تعريف ln."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30"
+    },
+    {
+      "groupId": "Q24",
+      "expected": "3x−2=ln20",
+      "steps": [
+        "خذ ln للطرفين."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31"
+    },
+    {
+      "groupId": "Q25",
+      "expected": "4x²=e⁵، x>0",
+      "steps": [
+        "ادمج اللوغاريتمات داخل المجال المشترك."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32"
+    },
+    {
+      "groupId": "Q26",
+      "expected": "أ) B/A=10، C/A=100 (أو أي زوج مناسب من الجدول)؛ ب) M=5؛ ج) ≈0.25193.",
+      "steps": [
+        "R₂/R₁=10^(M₂−M₁)؛ لذلك الفرق 1 يعطي 10 والفرق 2 يعطي 100.",
+        "الزيادة بمعامل 1000 تضيف 3 إلى M=2، فيصبح 5.",
+        "الطريقة الأولى: log₅3−log₅2≈0.68261−0.43068=0.25193؛ الثانية: log₅(3/2)=ln(1.5)/ln5≈0.25193."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33"
+    },
+    {
+      "groupId": "Q27",
+      "expected": "x=1/4",
+      "steps": [
+        "x=(3/14)/(6/7).",
+        "x=(3/14)*(7/6)=1/4.",
+        "(6/7)*(1/4)=3/14."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34"
+    },
+    {
+      "groupId": "Q28",
+      "expected": "x=2/3",
+      "steps": [
+        "x=(3/5)/(9/10).",
+        "x=(3/5)*(10/9)=2/3.",
+        "(9/10)*(2/3)=3/5."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35"
+    },
+    {
+      "groupId": "Q29",
+      "expected": "x=2",
+      "steps": [
+        "x=(15/18)/(5/12).",
+        "x=(15/18)*(12/5)=2.",
+        "(5/12)*(2)=5/6."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/36"
+    },
+    {
+      "groupId": "Q30",
+      "expected": "x=18",
+      "steps": [
+        "x=(14/1)/(7/9).",
+        "x=(14/1)*(9/7)=18.",
+        "(7/9)*(18)=14."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/37"
+    },
+    {
+      "groupId": "Q31",
+      "expected": "x=24",
+      "steps": [
+        "x=(27/1)/(9/8).",
+        "x=(27/1)*(8/9)=24.",
+        "(9/8)*(24)=27."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/38"
+    },
+    {
+      "groupId": "Q32",
+      "expected": "x=15/7",
+      "steps": [
+        "x=(12/7)/(4/5).",
+        "x=(12/7)*(5/4)=15/7.",
+        "(4/5)*(15/7)=12/7."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/39"
+    },
+    {
+      "groupId": "Q33",
+      "expected": "x=6/5",
+      "steps": [
+        "x=(9/10)/(3/4).",
+        "x=(9/10)*(4/3)=6/5.",
+        "(3/4)*(6/5)=9/10."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/40"
+    },
+    {
+      "groupId": "Q34",
+      "expected": "x=15",
+      "steps": [
+        "x=(6/1)/(2/5).",
+        "x=(6/1)*(5/2)=15.",
+        "(2/5)*(15)=6."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41"
+    },
+    {
+      "groupId": "REV-E8",
+      "expected": "k=ln8/2≈1.03972",
+      "steps": [
+        "800/100=e^(2k).",
+        "خذ ln للطرفين ثم اقسم على 2."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/42"
+    },
+    {
+      "groupId": "REV-Q46",
+      "expected": "1638.40 درهم",
+      "steps": [
+        "عامل البقاء 0.8.",
+        "3200×0.8³=1638.4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43"
+    },
+    {
+      "groupId": "REV-Q47",
+      "expected": "t=ln20/0.6≈4.99289",
+      "steps": [
+        "اعزل e^(0.6t)=20.",
+        "خذ ln واقسم على 0.6."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/44"
+    },
+    {
+      "groupId": "REV-Q48",
+      "expected": "r=1.5^(1/10)−1≈4.13797%",
+      "steps": [
+        "1.5=(1+r)^10.",
+        "خذ الجذر العاشر واطرح 1.",
+        "اضرب في 100 للتحويل إلى نسبة مئوية."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45"
+    },
+    {
+      "groupId": "TEST-Q3",
+      "expected": "أ) N(t)=14000·1.4^(t/8)؛ ب) 32467",
+      "steps": [
+        "عامل النمو خلال 8 سنوات 1.4.",
+        "اضبط نقطة البداية عند العدد الحالي.",
+        "عوّض t=20 وقرّب إلى أقرب عدد صحيح."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46"
+    },
+    {
+      "groupId": "TEST-Q5",
+      "expected": "أ) 0.96 بين 0 و1؛ ب) 4%؛ ج) 17 سنة",
+      "steps": [
+        "عامل البقاء أقل من واحد.",
+        "1−0.96=0.04.",
+        "حل 0.96^t<0.5 باللوغاريتم واقلب المتباينة لأن ln(0.96)<0؛ افحص أول سنة صحيحة."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47"
+    },
+    {
+      "groupId": "TEST-Q7",
+      "expected": "أ) 7299.92؛ ب) 17.67299 سنة؛ ج) 10.33804 سنة",
+      "steps": [
+        "A=6000(1.04)^t.",
+        "عوّض t=5.",
+        "لزمني الوصول اعزل القوة ثم خذ اللوغاريتم."
+      ],
+      "printedParts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48"
+    },
+    {
+      "groupId": "STD-E",
+      "expected": "3 ساعات تقريبًا؛ الزمن الدقيق ln(0.5)/ln(0.8)≈3.10628",
+      "steps": [
+        "0.8^t=0.5.",
+        "خذ ln للطرفين.",
+        "قارن الزمن الناتج بالخيارات."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/49"
+    },
+    {
+      "groupId": "STD-Q1",
+      "expected": "9566 درهم؛ القيمة ≈9565.94",
+      "steps": [
+        "عامل البقاء 0.9.",
+        "18000×0.9^6=9565.938."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/50"
+    },
+    {
+      "groupId": "STD-Q3",
+      "expected": "t=ln(1.1)/(12ln(1+0.03/12))≈3.18098",
+      "steps": [
+        "4400=4000(1+0.03/12)^(12t).",
+        "اقسم على 4000 ثم خذ ln.",
+        "اقسم على 12ln(1+0.03/12)."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/51"
+    },
+    {
+      "groupId": "STD-TEST-Q1",
+      "expected": "4 سنوات تقريبًا؛ t≈3.60634",
+      "steps": [
+        "0.94^t=4000/5000.",
+        "t=ln(0.8)/ln(0.94).",
+        "اختر أقرب قيمة."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/52"
+    },
+    {
+      "groupId": "STD-TEST-Q6",
+      "expected": "≈17472.90 درهم",
+      "steps": [
+        "عامل البقاء 0.91.",
+        "عوّض t=5 في V=28000(0.91)^t."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53"
+    },
+    {
+      "groupId": "STD-TEST-Q10",
+      "expected": "أ) N=8000(1.08)^t؛ ب) 11800",
+      "steps": [
+        "عامل النمو 1.08.",
+        "عوّض t=5.",
+        "قرّب الناتج إلى أقرب مئة."
+      ],
+      "printedParts": [
+        "a",
+        "b"
+      ],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/54"
+    },
+    {
+      "groupId": "COOLDOWN-1",
+      "expected": "40",
+      "steps": [
+        "1/4=2^(−2).",
+        "يلزم نصفا عمر، أي 40 وحدة زمن."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/55"
+    },
+    {
+      "groupId": "COOLDOWN-2",
+      "expected": "ln2/4",
+      "steps": [
+        "100/50=2؛ e^(4k)=2.",
+        "4k=ln2؛ k=ln2/4."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/56"
+    },
+    {
+      "groupId": "COOLDOWN-3",
+      "expected": "لا؛ المقام أكبر من 1 لكل t حقيقي.",
+      "steps": [
+        "e^(−t)>0؛ المقام>1.",
+        "F(t)<600؛ تقترب من 600 دون بلوغها."
+      ],
+      "printedParts": [],
+      "reviewRequired": true,
+      "artifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l06-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/57"
+    }
+  ],
+  "cooldown": {
+    "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+    "sourceLimitation": "Teacher-only original not inspected.",
+    "items": [
+      {
+        "prompt": "إذا كان نصف عمر كمية افتراضية 20 وحدة زمن، فمتى يبقى ربعها؟",
+        "answer": "40",
+        "steps": [
+          "1/4=2^(−2).",
+          "يلزم نصفا عمر، أي 40 وحدة زمن."
+        ]
+      },
+      {
+        "prompt": "N(0)=50 وN(4)=100 في نموذج نمو مستمر. أوجد k.",
+        "answer": "ln2/4",
+        "steps": [
+          "100/50=2؛ e^(4k)=2.",
+          "4k=ln2؛ k=ln2/4."
+        ]
+      },
+      {
+        "prompt": "F(t)=600/(1+5e^(−t)). هل تبلغ 600 في زمن منتهٍ؟",
+        "answer": "لا؛ المقام أكبر من 1 لكل t حقيقي.",
+        "steps": [
+          "e^(−t)>0؛ المقام>1.",
+          "F(t)<600؛ تقترب من 600 دون بلوغها."
+        ]
+      }
+    ]
+  },
+  "testsRun": "TARGETED_BATCH_34_PASSED_PARTIAL_COVERAGE",
+  "targetedBatchTestResult": {
+    "status": "TARGETED_TESTS_PASSED",
+    "testedCommit": "47cdfb01bd40263cfab3a1fed7b2a25145fb2ccf",
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "localSdk": "10.0.301 (temporary local global.json override, restored)",
+    "scope": "Full project build, targeted exact-family generation/verifier tests and embedded canonical/native lesson load and synchronization. Not full source-action coverage, browser UI, full test suite, CI or Stage D."
+  }
+}

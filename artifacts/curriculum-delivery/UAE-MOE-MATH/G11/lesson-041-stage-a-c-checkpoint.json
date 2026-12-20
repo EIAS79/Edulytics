@@ -1,0 +1,967 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-041",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:04",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 42,
+  "nextEligibleLessonOrdinal": 42,
+  "sourceCounts": {
+    "numberedBodyLocations": 218,
+    "labNumberedLocations": 9,
+    "midpointReviewLocations": 0,
+    "unitReviewLocations": 33,
+    "unitTestLocations": 13,
+    "instructionalLocations": 67,
+    "sharedGroups": 223,
+    "nativeVisualEntries": 133,
+    "sourceLearningActions": 397,
+    "printedMultipartChildren": 81,
+    "visualFunctions": 184
+  },
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "5dbf2019d14d3ddf37edb1f47a6fe4570aa92d2d",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l04-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "fcb40f44582034a7ae54b542acef9e325545eff793973bc105d5f5fef8de781a",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-041-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-041-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-041-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.PowerRadical.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedNonlinearInequalityTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-041-teacher-rubric.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-041-targeted-test-fixtures.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-041-source-evidence.md"
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceLimitations": [
+    {
+      "id": "G11-041-COOLDOWN",
+      "reason": "Teacher-only original not inspected.",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "alternative": "Original skill-aligned cooldown authored."
+    },
+    {
+      "id": "G11-041-EDITION-COMPARE",
+      "reason": "M1 and M4 visibly match lesson exercise functions; no pixel-identity claim.",
+      "status": "VISIBLE_EDITION_SCOPE_REVIEWED",
+      "alternative": "Separate source locators, shared original equivalents."
+    },
+    {
+      "id": "G11-041-UNIT-REVIEW",
+      "reason": "Unit-wide review includes other lessons.",
+      "status": "DIRECTLY_RELATED_SCOPE_REVIEWED",
+      "alternative": "M1/M4 Q64–73 and Q81–82, test Q27–28; G2 vocabulary Q3, review Q39–46, test Q19–27, lab Q1–9 and exam preparation example. Unrelated material not claimed here."
+    }
+  ],
+  "stageDOutstanding": [
+    "Independent measured source coverage",
+    "Targeted test execution, Arabic runtime rendering, interaction/answer verification and routing, security and CI"
+  ],
+  "continuationLog": {
+    "startUtc": "2026-12-02T11:50:18.932429+00:00",
+    "endUtc": "2026-12-02T11:50:19.186651+00:00",
+    "timingNote": "Local integration interval only; full elapsed time not established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedNonlinearInequalityTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 41,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:04",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 100,
+    "applied": [
+      {
+        "id": "GINTRO",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GEX1",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG1A",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG1B",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG2A",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GEX3",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG3",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GEX5",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG5A",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GG5B",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G1",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G2",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G3",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G4",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G11",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G22",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G24",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "G41",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "LABACT1",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GREVEX",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GREV46",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GTEST26",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "GTEST27",
+        "source": "f09207e80db5dad353195142bfb46a0615eb65ae"
+      },
+      {
+        "id": "AINTRO",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "AINTRO"
+      },
+      {
+        "id": "AEX3A",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "AEX3A"
+      },
+      {
+        "id": "AEX3B",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "AEX3B"
+      },
+      {
+        "id": "AG3A",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "AG3A"
+      },
+      {
+        "id": "AG3B",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "AG3B"
+      },
+      {
+        "id": "AEX5",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "AEX5"
+      },
+      {
+        "id": "AG5",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "AG5"
+      },
+      {
+        "id": "A10",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A10"
+      },
+      {
+        "id": "A17",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A17"
+      },
+      {
+        "id": "A28",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A28"
+      },
+      {
+        "id": "A29",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A29"
+      },
+      {
+        "id": "A35",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A35"
+      },
+      {
+        "id": "A38",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A38"
+      },
+      {
+        "id": "A39",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A39"
+      },
+      {
+        "id": "A40",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A40"
+      },
+      {
+        "id": "A41",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A41"
+      },
+      {
+        "id": "A42",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A42"
+      },
+      {
+        "id": "A43",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A43"
+      },
+      {
+        "id": "A50",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A50"
+      },
+      {
+        "id": "A55",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A55"
+      },
+      {
+        "id": "A56",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A56"
+      },
+      {
+        "id": "A57",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A57"
+      },
+      {
+        "id": "A58",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A58"
+      },
+      {
+        "id": "A59",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A59"
+      },
+      {
+        "id": "A60",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A60"
+      },
+      {
+        "id": "A61",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A61"
+      },
+      {
+        "id": "A62",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A62"
+      },
+      {
+        "id": "A63",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A63"
+      },
+      {
+        "id": "A64",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A64"
+      },
+      {
+        "id": "A65",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A65"
+      },
+      {
+        "id": "A66",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A66"
+      },
+      {
+        "id": "A67",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A67"
+      },
+      {
+        "id": "A68",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A68"
+      },
+      {
+        "id": "A69",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A69"
+      },
+      {
+        "id": "A70",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A70"
+      },
+      {
+        "id": "A71",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A71"
+      },
+      {
+        "id": "A72",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A72"
+      },
+      {
+        "id": "A73",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A73"
+      },
+      {
+        "id": "A74",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A74"
+      },
+      {
+        "id": "A75",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A75"
+      },
+      {
+        "id": "A76",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A76"
+      },
+      {
+        "id": "A77",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A77"
+      },
+      {
+        "id": "A78",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A78"
+      },
+      {
+        "id": "A79",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A79"
+      },
+      {
+        "id": "A80",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A80"
+      },
+      {
+        "id": "A81",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A81"
+      },
+      {
+        "id": "A82",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "A82"
+      },
+      {
+        "id": "AREV69",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "AREV69"
+      },
+      {
+        "id": "AREV81",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "AREV81"
+      },
+      {
+        "id": "AREV82",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "AREV82"
+      },
+      {
+        "id": "GEX4",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "GEX4"
+      },
+      {
+        "id": "GG4",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "GG4"
+      },
+      {
+        "id": "G9",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G9"
+      },
+      {
+        "id": "G10",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G10"
+      },
+      {
+        "id": "G23",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G23"
+      },
+      {
+        "id": "G31",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G31"
+      },
+      {
+        "id": "G32",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G32"
+      },
+      {
+        "id": "G36",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G36"
+      },
+      {
+        "id": "G37",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G37"
+      },
+      {
+        "id": "G38",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G38"
+      },
+      {
+        "id": "G39",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G39"
+      },
+      {
+        "id": "G40",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G40"
+      },
+      {
+        "id": "G42",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G42"
+      },
+      {
+        "id": "G43",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G43"
+      },
+      {
+        "id": "G44",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G44"
+      },
+      {
+        "id": "G45",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G45"
+      },
+      {
+        "id": "G46",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G46"
+      },
+      {
+        "id": "G47",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G47"
+      },
+      {
+        "id": "G48",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G48"
+      },
+      {
+        "id": "G49",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G49"
+      },
+      {
+        "id": "G50",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G50"
+      },
+      {
+        "id": "G51",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G51"
+      },
+      {
+        "id": "G52",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G52"
+      },
+      {
+        "id": "G53",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G53"
+      },
+      {
+        "id": "G54",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "G54"
+      },
+      {
+        "id": "GVOC3",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "GVOC3"
+      },
+      {
+        "id": "GTEST25",
+        "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+        "draftId": "GTEST25"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "79ecfc73cb278c1f20874d4936eb507d8192aef388598d9ab4c2997458366fa5",
+    "newCanonicalBodySha256": "fcb40f44582034a7ae54b542acef9e325545eff793973bc105d5f5fef8de781a",
+    "hashDefinition": "nativeLesson",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE",
+    "continuations": [
+      {
+        "parent": "d343b27f7c2c84e7d262ec2a7112ca11543a01e9",
+        "applied": [
+          {
+            "id": "AINTRO",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "AINTRO"
+          },
+          {
+            "id": "AEX3A",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "AEX3A"
+          },
+          {
+            "id": "AEX3B",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "AEX3B"
+          },
+          {
+            "id": "AG3A",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "AG3A"
+          },
+          {
+            "id": "AG3B",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "AG3B"
+          },
+          {
+            "id": "AEX5",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "AEX5"
+          },
+          {
+            "id": "AG5",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "AG5"
+          },
+          {
+            "id": "A10",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A10"
+          },
+          {
+            "id": "A17",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A17"
+          },
+          {
+            "id": "A28",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A28"
+          },
+          {
+            "id": "A29",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A29"
+          },
+          {
+            "id": "A35",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A35"
+          },
+          {
+            "id": "A38",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A38"
+          },
+          {
+            "id": "A39",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A39"
+          },
+          {
+            "id": "A40",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A40"
+          },
+          {
+            "id": "A41",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A41"
+          },
+          {
+            "id": "A42",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A42"
+          },
+          {
+            "id": "A43",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A43"
+          },
+          {
+            "id": "A50",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A50"
+          },
+          {
+            "id": "A55",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A55"
+          },
+          {
+            "id": "A56",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A56"
+          },
+          {
+            "id": "A57",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A57"
+          },
+          {
+            "id": "A58",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A58"
+          },
+          {
+            "id": "A59",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A59"
+          },
+          {
+            "id": "A60",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A60"
+          },
+          {
+            "id": "A61",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A61"
+          },
+          {
+            "id": "A62",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A62"
+          },
+          {
+            "id": "A63",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A63"
+          },
+          {
+            "id": "A64",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A64"
+          },
+          {
+            "id": "A65",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A65"
+          },
+          {
+            "id": "A66",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A66"
+          },
+          {
+            "id": "A67",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A67"
+          },
+          {
+            "id": "A68",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A68"
+          },
+          {
+            "id": "A69",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A69"
+          },
+          {
+            "id": "A70",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A70"
+          },
+          {
+            "id": "A71",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A71"
+          },
+          {
+            "id": "A72",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A72"
+          },
+          {
+            "id": "A73",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A73"
+          },
+          {
+            "id": "A74",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A74"
+          },
+          {
+            "id": "A75",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A75"
+          },
+          {
+            "id": "A76",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A76"
+          },
+          {
+            "id": "A77",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A77"
+          },
+          {
+            "id": "A78",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A78"
+          },
+          {
+            "id": "A79",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A79"
+          },
+          {
+            "id": "A80",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A80"
+          },
+          {
+            "id": "A81",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A81"
+          },
+          {
+            "id": "A82",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "A82"
+          },
+          {
+            "id": "AREV69",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "AREV69"
+          },
+          {
+            "id": "AREV81",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "AREV81"
+          },
+          {
+            "id": "AREV82",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "AREV82"
+          },
+          {
+            "id": "GEX4",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "GEX4"
+          },
+          {
+            "id": "GG4",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "GG4"
+          },
+          {
+            "id": "G9",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G9"
+          },
+          {
+            "id": "G10",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G10"
+          },
+          {
+            "id": "G23",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G23"
+          },
+          {
+            "id": "G31",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G31"
+          },
+          {
+            "id": "G32",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G32"
+          },
+          {
+            "id": "G36",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G36"
+          },
+          {
+            "id": "G37",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G37"
+          },
+          {
+            "id": "G38",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G38"
+          },
+          {
+            "id": "G39",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G39"
+          },
+          {
+            "id": "G40",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G40"
+          },
+          {
+            "id": "G42",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G42"
+          },
+          {
+            "id": "G43",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G43"
+          },
+          {
+            "id": "G44",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G44"
+          },
+          {
+            "id": "G45",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G45"
+          },
+          {
+            "id": "G46",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G46"
+          },
+          {
+            "id": "G47",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G47"
+          },
+          {
+            "id": "G48",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G48"
+          },
+          {
+            "id": "G49",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G49"
+          },
+          {
+            "id": "G50",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G50"
+          },
+          {
+            "id": "G51",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G51"
+          },
+          {
+            "id": "G52",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G52"
+          },
+          {
+            "id": "G53",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G53"
+          },
+          {
+            "id": "G54",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "G54"
+          },
+          {
+            "id": "GVOC3",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "GVOC3"
+          },
+          {
+            "id": "GTEST25",
+            "source": "45d61e2ad3ace483b5d4d1bdad5827c3ded1d903",
+            "draftId": "GTEST25"
+          }
+        ],
+        "oldCanonicalBodySha256": "f24c5ceaed1bbb6c6fa6b4ee9ff2c134edc1ebfefa67d2f93a5942d14fd477ef",
+        "newCanonicalBodySha256": "fcb40f44582034a7ae54b542acef9e325545eff793973bc105d5f5fef8de781a"
+      }
+    ]
+  }
+}

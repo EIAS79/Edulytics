@@ -100,32 +100,36 @@ public sealed class LessonPracticeRuntimeClosureTests
 
             try
             {
-                var question = Assert.Single(
-                    engine.Generate(
-                        "catalogue-runtime-closure",
-                        lesson.LessonCode,
-                        contract.AllowedQuestionFamilies,
-                        ExactSkillQuestionDifficulty.Standard,
-                        1,
-                        seed++,
-                        []));
-
-                if (!contract.AllowedQuestionFamilies.Contains(
-                        question.Family,
-                        StringComparer.Ordinal))
+                // The exact generator deliberately caps request fan-out. A lesson
+                // may declare more families than one request may accept. Exercise
+                // every declared family individually rather than raising the cap.
+                var familyBatches = lesson.LessonCode.StartsWith(
+                    "PED:UAE-MOE-MATH:L11:UNIFIED:", StringComparison.Ordinal)
+                    ? contract.AllowedQuestionFamilies.Select(family =>
+                        (IReadOnlyList<string>)new[] { family })
+                    : new[] { contract.AllowedQuestionFamilies };
+                foreach (var familyBatch in familyBatches)
                 {
-                    failures.Add(
-                        $"{lesson.LessonCode}: generated family {question.Family} is not allowed");
-                    continue;
-                }
+                    var question = Assert.Single(
+                        engine.Generate(
+                            "catalogue-runtime-closure",
+                            lesson.LessonCode,
+                            familyBatch,
+                            ExactSkillQuestionDifficulty.Standard,
+                            1,
+                            seed++,
+                            []));
 
-                if (!ExactSkillContractQuestionEngine.Verify(
-                        question.Family,
-                        question.Parameters,
-                        question.CorrectAnswer))
-                {
-                    failures.Add(
-                        $"{lesson.LessonCode}: independent verification failed for {question.Family}");
+                    if (!familyBatch.Contains(question.Family, StringComparer.Ordinal))
+                    {
+                        failures.Add($"{lesson.LessonCode}: generated family {question.Family} is not allowed");
+                        continue;
+                    }
+                    if (!ExactSkillContractQuestionEngine.Verify(
+                            question.Family, question.Parameters, question.CorrectAnswer))
+                    {
+                        failures.Add($"{lesson.LessonCode}: independent verification failed for {question.Family}");
+                    }
                 }
             }
             catch (Exception ex)

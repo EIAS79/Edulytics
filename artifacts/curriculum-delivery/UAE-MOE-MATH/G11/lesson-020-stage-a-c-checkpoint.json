@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-020",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:04",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "FIFTEEN_SOURCE_SPECIFIC_EXTENSIONS_AND_SIX_REUSED_FAMILIES; WRITTEN_NOT_RUN",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 21,
+  "nextEligibleLessonOrdinal": 21,
+  "sourceCounts": {
+    "numberedItems": 242,
+    "uniqueNumberedAlternatives": 121,
+    "numberedActions": 704,
+    "printedMultipartChildren": 46,
+    "instructionalActions": 396,
+    "visualFunctions": 164,
+    "originalCoolDownActions": 3,
+    "nativeWorkedExamples": 158,
+    "nativeVisualEntries": 80
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "9999f37e7d0d11609dbef0315553ca5c2f730a09",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l04-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "93c79b5caf036b60c1afb1ddfc1fd0b95f7121a6e4a69f4b126a4a001440ef2d",
+    "hashDefinition": "SHA-256 of UTF-8 JSON.stringify(native.Lessons[0])",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-source-elements.json",
+    "sourceLedgerBlob": "863b4514a3ebdf9847b8c864a12273d81cf2e7ff",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-stage-c-exact-contract.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-targeted-test-fixtures.json"
+  },
+  "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-teacher-rubric.json",
+  "stageDOutstanding": [
+    "Build, targeted/runtime/visual/Arabic-only routing tests and independent measured coverage confirmation; not run during A–B–C."
+  ],
+  "continuationLog": {
+    "StartedUtc": null,
+    "ClosureRecordedUtc": "2026-11-30T22:59:28.196Z",
+    "DurationSeconds": null,
+    "DesktopCalls": null,
+    "DesktopCallsThisContinuation": 0,
+    "GitHubCalls": null,
+    "TestsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRowOperationsTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-targeted-test-fixtures.json"
+    ],
+    "TestsRun": "NOT_RUN",
+    "note": "Exact cumulative active duration and calls unavailable across interruptions; no fabricated elapsed time.",
+    "ModifiedPaths": [
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-source-elements.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-content-draft.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/full-grade-progress.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-stage-c-exact-contract.json",
+      "src/Edulytics.Core/Mathematics/Curriculum/lesson-skill-mappings.v1.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-source-evidence.md",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-020-stage-a-c-checkpoint.json"
+    ]
+  },
+  "stageDCompanionRepair": {
+    "reason": "Core two-variable row-reduction numerical companions referred to the graphical-solution family of another lesson, which is not an allowed current-mastery family. Reuse the two already registered RREF coordinate families, bound to the existing augmented row-reduction primary skill. Both coordinates are covered; open method and context modelling remain teacher-reviewed. Cumulative references retained outside mastery.",
+    "originalFamily": "uae.g11.unified.u03.l01.system_solution",
+    "reusedAlignedFamilies": [
+      "uae.g10.general.u03.l09.rref_solution_x",
+      "uae.g10.general.u03.l09.rref_solution_y"
+    ],
+    "affectedOriginalGroups": [
+      "M12-Q1",
+      "M12-Q2",
+      "M12-Q22",
+      "M12-Q23",
+      "M12-Q24",
+      "M12-Q25",
+      "M12-Q3",
+      "M12-Q4",
+      "M12-Q49"
+    ],
+    "modifiedRows": {
+      "source-elements": 90,
+      "content-draft": 9,
+      "teacher-rubric": 9
+    },
+    "fullSourceDenominatorChanged": false,
+    "runtimeRoutingChanged": false,
+    "validation": "PENDING_TARGETED_CI"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-012",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:06",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE",
+  "stageB": "ORIGINAL_ARABIC_CANONICAL_AND_RICHV2_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "ELEVEN_BOUNDED_SOURCE_SCOPED_FAMILIES_IN_SHARED_UNIT_ENGINE; WRITTEN_NOT_RUN",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 13,
+  "nextEligibleLessonOrdinal": 13,
+  "sourceCounts": {
+    "numberedItems": 110,
+    "numberedSubItems": 110,
+    "numberedActions": 374,
+    "instructionalActions": 87,
+    "visualFunctions": 112
+  },
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "remainingGaps": [],
+  "authoringEvidence": {
+    "parentCommit": "1456e666e77d125e244900d52cb88d25bae0c58c",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l06-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "e747da3b07349636d7fc9572fb13f4e0e64b762560f1e77db9aed2511b439b34",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-source-elements.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-stage-c-exact-contract.json",
+    "targetedFixtures": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-targeted-test-fixtures.json"
+  },
+  "continuationLog": {
+    "DesktopCalls": 0,
+    "StartedUtc": null,
+    "ClosedUtc": null,
+    "DurationSeconds": null,
+    "GitHubCalls": null,
+    "note": "No fabricated timing for work spanning continuation turns. Git commit provides persistence timestamp.",
+    "ModifiedPaths": [
+      "src/Edulytics.Services/Mathematics/UaeG11Unit2FunctionQuestions.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-content-draft.json",
+      "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l06-ar.rich-lesson-v2.json",
+      "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-source-elements.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-stage-c-exact-contract.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-targeted-test-fixtures.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-teacher-rubric.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-stage-a-c-checkpoint.json",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-source-evidence.md",
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedGraphAnalysisTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/full-grade-progress.json"
+    ],
+    "TestsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedGraphAnalysisTests.cs",
+      "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-targeted-test-fixtures.json"
+    ],
+    "TestsRun": "NOT_RUN"
+  },
+  "authoredCoverage": {
+    "numberedActions": 374,
+    "instructionalActions": 87,
+    "visualFunctions": 112,
+    "originalWorkedExamples": 133,
+    "nativeVisualEntries": 109,
+    "finiteGraphCoordinates": 5097,
+    "scope": "Static authoring only; measured runtime metrics reserved for D"
+  },
+  "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-012-teacher-rubric.json",
+  "stageDOutstanding": [
+    "Build, targeted/runtime/visual/Arabic-only routing tests and independent measured coverage confirmation; not run during A–B–C."
+  ]
+}

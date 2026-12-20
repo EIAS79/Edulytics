@@ -1,0 +1,3613 @@
+{
+  "lessonOrdinal": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:01",
+  "baselineSha": "1b863247fd24f6ce95a3bc4a9fc1a769bc563259",
+  "capturedAtUtc": "2026-12-14T20:51:18.870007+00:00",
+  "sourceReviewMethod": "Direct visual comparison of all 12 rendered physical source pages, T2 18-23 and G1 27-32, SHA-256 confirmed; each registered obligation checked against original native counterpart, relevant exact mode or teacher rubric. Distinct content, no publisher prose or images copied.",
+  "sourceHashes": {
+    "T2": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+    "G1": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac"
+  },
+  "registeredSourceElementCount": 112,
+  "staticEquivalentCount": 112,
+  "staticSemanticParityPercent": 100.0,
+  "runtimeVerified": false,
+  "releaseAccepted": false,
+  "sourceDenominatorChanged": false,
+  "changedExamples": [
+    {
+      "exampleId": "E05",
+      "nativeIndex": 4,
+      "before": {
+        "Title": "مثال E05 — صيغة الحجم",
+        "Question": "مخروط نصف قطره 3 m وارتفاعه 8 m. أوجد حجمه بدلالة π.",
+        "Method": "حدّد المعطيات والعملية أو الصيغة المناسبة، ثم طبّق خطوات الحساب.",
+        "Steps": [
+          "V = πr²h/3",
+          "V = π × 9 × 8 / 3",
+          "V = 24π"
+        ],
+        "Answer": "24π m³",
+        "Check": "3×24π=72π=πr²h."
+      },
+      "after": {
+        "Title": "مثال E05 — صيغة الحجم",
+        "Question": "مخروط نصف قطره 3 m وارتفاعه 8 m. أوجد حجمه بدلالة π، ثم قرّب الحجم إلى أقرب عُشر متر مكعب.",
+        "Method": "حدّد المعطيات والعملية أو الصيغة المناسبة، ثم طبّق خطوات الحساب.",
+        "Steps": [
+          "V = πr²h/3.",
+          "نعوّض: V = π × 3² × 8/3 = π × 9 × 8/3.",
+          "V = 24π m³، وهي القيمة الدقيقة.",
+          "نقرّب في النهاية: 24π ≈ 75.4 m³."
+        ],
+        "Answer": "24π m³ ≈ 75.4 m³",
+        "Check": "3×24π=72π=πr²h؛ وتقريب 24π=75.398… إلى أقرب عُشر يعطي 75.4."
+      }
+    },
+    {
+      "exampleId": "E27",
+      "nativeIndex": 26,
+      "before": {
+        "Title": "مثال E27 — تطبيق الصيغ والتعويض",
+        "Question": "العملاء في الأشهر 1–4: 120، 165، 210، 255. بافتراض ثبات الزيادة، في أي شهر يصل العدد أول مرة إلى 390؟",
+        "Method": "حدّد المعطيات والعملية أو الصيغة المناسبة، ثم طبّق خطوات الحساب.",
+        "Steps": [
+          "الفرق الثابت 45",
+          "120+45(n−1)=390",
+          "n−1=6"
+        ],
+        "Answer": "الشهر 7",
+        "Check": "120+45×6=390؛ الشهر 6 يعطي 345."
+      },
+      "after": {
+        "Title": "مثال E27 — تطبيق الصيغ والتعويض",
+        "Question": "العملاء في الأشهر 1–4: 120، 165، 210، 255. بافتراض ثبات الزيادة، في أي شهر يصل العدد أول مرة إلى 390؟ وفي أي شهر يبلغ 400 على الأقل؟",
+        "Method": "حدّد المعطيات والعملية أو الصيغة المناسبة، ثم طبّق خطوات الحساب.",
+        "Steps": [
+          "الفرق الثابت 45؛ إذن C(n)=120+45(n−1) للأشهر الصحيحة الموجبة.",
+          "للوصول إلى 390: 120+45(n−1)=390، ومنه n−1=6 ثم n=7.",
+          "لبلوغ 400 على الأقل: 45(n−1)≥280، إذن n−1≥280/45≈6.22.",
+          "أصغر عدد صحيح يحقق الشرط هو n−1=7، أي n=8؛ ولا نقرّب إلى الشهر السابق."
+        ],
+        "Answer": "الشهر 7 لبلوغ 390؛ الشهر 8 لبلوغ 400 على الأقل.",
+        "Check": "C(6)=345، C(7)=390<400، C(8)=435≥400."
+      }
+    },
+    {
+      "exampleId": "E43",
+      "nativeIndex": 42,
+      "before": {
+        "Title": "مثال E43",
+        "Question": "طالبان يحسبان (−3d−4c)/(2ab) عند a=−1,b=−2,c=3,d=2. الأول حصل على −18/4 والثاني 6/4. أيهما صحيح؟",
+        "Method": "تحديد المعطيات وتطبيق العلاقة الرياضية بدقة.",
+        "Steps": [
+          "البسط −3d − 4c = −3 × 2 − 4 × 3 = −6 − 12 = −18.",
+          "المقام 2ab = 2(−1)(−2) = 4 ≠ 0.",
+          "−18/4 = −9/2؛ إذن نتيجة الطالب الأول صحيحة."
+        ],
+        "Answer": "الأول؛ −9/2",
+        "Check": "−9/2×4=−18."
+      },
+      "after": {
+        "Title": "مثال E43",
+        "Question": "طالبان يحسبان (−3d−4c)/(2ab) عند a=−1,b=−2,c=3,d=2. الأول حصل على −18/4 والثاني 6/4. أيهما صحيح؟ فسّر خطأ الإشارة الذي أدى إلى الناتج الآخر.",
+        "Method": "تحديد المعطيات وتطبيق العلاقة الرياضية بدقة.",
+        "Steps": [
+          "البسط −3d − 4c = −3 × 2 − 4 × 3 = −6 − 12 = −18.",
+          "المقام 2ab = 2(−1)(−2) = 4 ≠ 0.",
+          "−18/4 = −9/2؛ إذن نتيجة الطالب الأول صحيحة.",
+          "النتيجة 6/4 تنتج إذا حُوّل −6−12 خطأً إلى −6+12؛ طرح 12 من −6 يجعل الناتج أكثر سالبية."
+        ],
+        "Answer": "الأول؛ −9/2. الخطأ هو تبديل طرح 12 بجمعها في البسط.",
+        "Check": "−9/2×4=−18، بينما 6/4×4=6≠−18."
+      }
+    },
+    {
+      "exampleId": "activity",
+      "nativeIndex": 53,
+      "before": {
+        "Title": "نشاط تطبيقي: رسم الأسطوانتين",
+        "Question": "ارسم أسطوانتين إحداهما نصف قطرها 2 وارتفاعها 5، والثانية نصف قطرها 3 وارتفاعها 4. نظّم الأبعاد والحجوم في جدول ثم عبّر عن الفرق لفظيًا وجبريًا.",
+        "Method": "ارسم أولًا ثم املأ الجدول واحسب الفرق.",
+        "Steps": [
+          "الرسم يتضمن نصف القطر والارتفاع لكل أسطوانة",
+          "الجدول يضم V1=20π وV2=36π",
+          "الثانية أكبر بمقدار 16π"
+        ],
+        "Answer": "V1=20π، V2=36π، الفرق 16π وحدة مكعبة.",
+        "Check": "الصيغة العامة π(r2²h2−r1²h1) مع وحدات حجم"
+      },
+      "after": {
+        "Title": "نشاط تطبيقي: رسم الأسطوانتين",
+        "Question": "ارسم أسطوانتين بأحجام مختلفة على مقياس تختاره، مسترشدًا بالنموذج: الأولى نصف قطرها 2 وارتفاعها 5، والثانية نصف قطرها 3 وارتفاعها 4. قِس نصف القطر والارتفاع بالمسطرة، وسجّل القياسات الفعلية والوحدات في جدول، ثم احسب الحجمين وعبّر عن الفرق لفظيًا وجبريًا.",
+        "Method": "ارسم أولًا ثم املأ الجدول واحسب الفرق.",
+        "Steps": [
+          "ارسم النموذجين بمقياس معلن وقِس نصف القطر والارتفاع لكل منهما، وحوّل قياسات الرسم إلى وحدات النموذج.",
+          "املأ جدول r وh وV=πr²h من القياسات الفعلية. للأبعاد النظرية: V1=π×2²×5=20π وV2=π×3²×4=36π.",
+          "في النموذج النظري الثانية أكبر: 36π−20π=16π؛ استخدم فرق الحجمين المحسوبين من قياساتك عند وصف رسمك.",
+          "اكتب التعبير العام V2−V1=π(r2²h2−r1²h1)، وفسّر أي فرق ناتج عن دقة القياس."
+        ],
+        "Answer": "للنموذج النظري V1=20π، V2=36π، الفرق 16π وحدة مكعبة؛ تُراجع القياسات الفعلية لكل رسم وفق سلم المعلم.",
+        "Check": "الصيغة العامة π(r2²h2−r1²h1) مع وحدات حجم؛ القياسات الفعلية تحدد الفرق في نموذج الطالب."
+      }
+    }
+  ],
+  "additionalReadingRule": "يُقرأ x²: مربع x أو x أس اثنين؛ ويُقرأ x³: مكعب x أو x أس ثلاثة.",
+  "oldBodySha256": "7f52993be8eda805dd06390cc55d6679488fea6a3e88931f8c7953be986fda0d",
+  "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579",
+  "otherCanonicalLessonsUnchanged": 129,
+  "rows": [
+    {
+      "sourceElementId": "G11-001-T2-Q1",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 0,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Three-variable linear substitution; mode 0 preserves signed coefficient operations.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q2",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 1,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Linear term plus squared binomial; mode 1 retains signed substitution and exponent.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q3",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 2,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Nested parentheses, square and multiplication; mode 2 retains the nested operation structure; E03 is supporting.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q4",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 3,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Nested difference plus third variable with outside coefficient; mode 3 and E33.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q5",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 4,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Distributed coefficient times two terms followed by subtraction; mode 4.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q6",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 5,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Squared term plus linear term over linear denominator; mode 5 with zero denominator rejection.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q7",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 6,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Cube and products divided by sum of products; mode 6 is the primary original task.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q8",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 7,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Two linear terms over constant minus variable; mode 7.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q9",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 8,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Linear difference over product denominator; mode 8.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q10a",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 23,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Net rate from first data set: E07 gives fraction, decimal and percent; formula 23 plus 0.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q10b",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/6",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 23,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Second independent input set uses same net rate; formula 23 and 0 generate distinct cases.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q11",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 29,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Mixed tenths and thirds added/subtracted exactly; mode 29.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q12",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/31",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 10,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Division precedes subtraction/addition; E32 and mode 10.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q13",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 11,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Coefficient times difference in parentheses; mode 11.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q14",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 12,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Coefficient times sum in parentheses; mode 12.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q15",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 30,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Linear combination including a third-denominator input; mode 30.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q16",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 31,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Signed linear combination including a third-denominator input; mode 31.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q17a",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 1,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Distance equals rate times liters with decimal liters; mode 1 and E09.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q17b",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/8",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 1,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Distance with a different efficiency and fuel quantity; mode 1 and E09.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q18",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 15,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Quotient of sum and difference; mode 15, with E35 as general quotient support.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q19",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 16,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Difference divided by product; mode 16 and E34.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q20",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 17,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Product divided by sum; mode 17.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q21",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 18,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Product of squares divided by product; mode 18.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q22",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 19,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Sum over coefficient times parentheses; mode 19.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q23",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 20,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Coefficient times sum over variable and squared variable; mode 20.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q24a",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/36",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 2,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Convert two endpoints with positive-slope temperature formula; E37 and mode 2.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q24b",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/36",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/5",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Convert before comparing, with reasoned teacher-reviewed interpretation; E37 and rubric 5.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q25",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_symbolic",
+      "variantMode": 0,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Symbolic area from linear base and height; E08, visual 4, symbolic mode 0.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q26",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/13",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 4,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Earnings per share equals profit divided by share count; E14 and formula 4.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q27a",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 5,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Circular circumference from radius; E42 and formula 5.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q27b",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 6,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Period equals circumference divided by speed; E42 and formula 6.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q27c",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/41",
+      "digitalFamily": "uae.g11.unified.u01.l01.rounded_formula",
+      "variantMode": 2,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/5",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Convert hours to days and assess approximate year; E42, rounded mode 2 and rubric 5.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q28a",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/15",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 7,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Area of rectangular pyramid base; E16 and formula 7.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q28b",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/15",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 8,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Pyramid volume one-third base area times height; E16 and formula 8.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q29",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 21,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Odd cube plus even fourth power; E36 and mode 21.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q30",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 22,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Square of difference; E02 supports and mode 22 retains product coefficient inside parentheses.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q31",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/32",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 23,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Outside coefficient applied to inner difference, then subtract third term; mode 23.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q32",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/33",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 24,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Squared sum divided by product; mode 24.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q33",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/3",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 25,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Linear numerator over squared variable; mode 25.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q34",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/34",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 26,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Ratio of sum and difference of products; E35 and mode 26.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q35",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/37",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_symbolic",
+      "variantMode": 1,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Diameter to radius conversion then symbolic cone volume; E38, visual 11, symbolic mode 1.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q36",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/17",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 10,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Affine decimal-weight formula substitution; E18 and formula 10.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q37",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/18",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 11,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Affine temperature/rate model; E19 and formula 11.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q38",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/70",
+      "digitalFamily": "uae.g11.unified.u01.l01.rounded_formula",
+      "variantMode": 1,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Four normalized ratios with final nearest-tenth rounding; E55, visual 8, rounded mode 1.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q39a",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 13,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/7",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Evaluate quadratic model at three inputs; E44 and formula 13, rubric 7.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q39b",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/43",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 14,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/7",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Evaluate cubic model at same three inputs and compare; E44, formula 14 and rubric 7.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q40",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/69",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_symbolic",
+      "variantMode": 3,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "General scalene triangle area using semiperimeter and exact radical; E54, visual 5, symbolic mode 3.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q41",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/38",
+      "digitalFamily": "uae.g11.unified.u01.l01.rounded_formula",
+      "variantMode": 0,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Radical formula with rational inside and final nearest-tenth rounding; E39 and rounded mode 0.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q42a",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/0",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Draw two distinct cylinders with stated scale; native activity index 53 and rubric 0.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q42b",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/0",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Measure radius and height using ruler, record units and compute volumes; corrected explicit activity and rubric 0.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q42c",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/0",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Explain the computed difference in words based on measurements; corrected activity and rubric 0.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q42d",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/53",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/0",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Write general difference of cylinder volumes and evaluate; corrected activity and rubric 0.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q43",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/42",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/1",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Compare correct and incorrect rational substitution, explicitly explain sign error; E43 and rubric 1.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q44",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/44",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_expression",
+      "variantMode": 27,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Custom defined operation with three inputs and nonzero denominator; E45 and mode 27.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q45",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/40",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/2",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Compare equivalent quadratic forms and identify maximum; E41 plus E24 choice of form and rubric 2.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q46",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/39",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_symbolic",
+      "variantMode": 4,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Symbolic midpoint of rational expressions; E40, symbolic mode 4 and rubric 8.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q47",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/29",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/3",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Original expression using all four operations and given inputs; E30 and rubric 3.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q48",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/45",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/4",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Create everyday formula, name variables and explain consequences of misuse; E46 and rubric 4.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q49",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/46",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json#items/4",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Explain why general formula handles more inputs than limited table; E47 and rubric 4.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q50",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/25",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 19,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Area changes by square of scale factor; E26 and formula 19.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q51",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/26",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 20,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Continue constant-increase table, distinguish exact target from first month meeting threshold; corrected E27, visual 9, formula 20.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q52",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/27",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_formula",
+      "variantMode": 21,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Angle bisectors and interior angle from apex; E28, visual 7 and formula 21.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q53",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/28",
+      "digitalFamily": "uae.g11.unified.u01.l01.source_symbolic",
+      "variantMode": 2,
+      "teacherRubricPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-teacher-rubric.json",
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Linear falling-height model with correct sign and time domain; E29, symbolic mode 2 and rubric 9.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q54",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/55",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: classify triangle by converse of Pythagoras; R54.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q55",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/56",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: compute positive hypotenuse from two legs; R55.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q56",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/57",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: proportional map scale; R56.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q57",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/58",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: extract greatest common monomial factor; R57.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q58",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/59",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: multiply binomials and combine terms; R58.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q59",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/60",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: translate number relationship into linear equation and solve; R59.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q60",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/61",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: principal square root of perfect square; R60.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q61",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/62",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: principal square root of perfect square; R61.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q62",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/63",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: principal square root of perfect square; R62.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q63",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/64",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: principal square root of perfect square; R63.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q64",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/65",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: negative sign outside principal root; R64.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q65",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/66",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: negative sign outside principal root; R65.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q66",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/67",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: principal root of rational perfect squares; R66.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-Q67",
+      "category": "numbered",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/68",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Prerequisite: principal root of rational perfect squares; R67.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-OBJ1",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E01 and order-of-operations rule; original substitution practice.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-OBJ2",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/7",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E08 and formula rule; write algebraic quantity relationship.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-PRE",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/35",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E36 applies prior exponent evaluation, without counting it as a new independent lesson.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VOC1",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "KeyConcepts 0 defines variable.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VOC2",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "KeyConcepts 0 defines algebraic expression.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VOC3",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "KeyConcepts 1 defines order and gives sequence.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VOC4",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "KeyConcepts 3 defines formula as quantitative relationship.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-WHY",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/47",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E48 computes multi-group ratio, visual 10 represents its data.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-RULE1",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/0",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E01 calculates parentheses first.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-RULE2",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E02 squares the parenthesized expression before adding.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-RULE3",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/52",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E53 compares left-to-right division/multiplication with grouped alternative.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-RULE4",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/30",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E31 and order-of-operations concept apply addition/subtraction in sequence.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-EX1",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E02 substitutes a negative value in squared difference.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-GUIDE1A",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E02 original signed substitution squared binomial.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-GUIDE1B",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/71",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E56 division by nonzero monomial followed by addition.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-EX2A",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 19,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 28,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/2",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E03 decimal substitution, signed square and multiplication.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-EX2B",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 19,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 28,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E49 high powers and products in numerator and denominator.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-TIP",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 19,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 28,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/48",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E49 computes numerator and denominator separately.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-GUIDE2A",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 19,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 28,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/51",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E52 evaluates squared term and product using decimal substitution.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-GUIDE2B",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 19,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 28,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/1",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E02 squared binomial and signed substitution.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-GUIDE2C",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 19,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 28,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/49",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E50 numerator and denominator powers with decimal factor.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-FORMULA",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 19,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 28,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "KeyConcepts 3 defines formula and dimensional substitution.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-EX3",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 19,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 28,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/4",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E05 exact cone volume and final numerical approximation; visual 3.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VIS3",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 19,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 28,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/3",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Visual 3 identifies cone radius and perpendicular height.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-READ",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 19,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 28,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Corrected KeyConcepts 1 explicitly names square and cube; E36 supports exponent evaluation.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-GUIDE3",
+      "category": "instructional",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 19,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 28,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/WorkedExamples/12",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "E13 rectangular prism volume from three dimensions.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VIS-TRIANGLE",
+      "category": "visual",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 20,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 29,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/4",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Original dimensioned triangle: x+5 base, 3x perpendicular height; matches E08.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VIS-CONE",
+      "category": "visual",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/11",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Original diameter/radius and height labels for E38; distinguishes diameter from radius.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VIS-PERFORMANCE_CARD",
+      "category": "visual",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 21,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 30,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/8",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Original table supplies all four-ratio model data for E55; replaces contextual data card.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VIS-HERON_TRIANGLE",
+      "category": "visual",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/5",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Original scalene triangle labels 5,6,7 match E54.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VIS-CYLINDER_ACTIVITY",
+      "category": "visual",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/6",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Original two unequal cylinders with 2,5 and 3,4 dimensions; matches measured activity and rubric.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VIS-ANGLE_BISECTORS",
+      "category": "visual",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/7",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Original triangle and two angle bisectors, apex angle 50 degrees, matches E28.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VIS-EXTRAPOLATION_TABLE",
+      "category": "visual",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 23,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 32,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/9",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Original table 120,165,210,255 with increment 45; matches E27.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VIS-OPENING_DATA",
+      "category": "visual",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 18,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 27,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/10",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Original category/count table totals 16 successes of 40; matches E48.",
+      "runtime": "NOT_INFERRED"
+    },
+    {
+      "sourceElementId": "G11-001-T2-VIS-ERROR_COMPARISON",
+      "category": "visual",
+      "sourceLocations": [
+        {
+          "book": "T2",
+          "physicalPage": 22,
+          "sha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
+          "edition": "2023–2024 cover; 2022–2023 interior",
+          "term": "T2",
+          "sourceLanguage": "ar",
+          "pathway": "Applied"
+        },
+        {
+          "book": "G1",
+          "physicalPage": 31,
+          "sha256": "57001aa9d05a4cf71d3c1dfbba0e2cd83905d5932abc38344d0d209a104faeac",
+          "edition": "2018 copyright",
+          "term": "T1",
+          "sourceLanguage": "ar",
+          "pathway": "General"
+        }
+      ],
+      "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u01-l01-ar.rich-lesson-v2.json#Lessons/0/Visuals/12",
+      "digitalFamily": null,
+      "variantMode": null,
+      "teacherRubricPath": null,
+      "staticReview": "EQUIVALENT_PEDAGOGICAL_FUNCTION",
+      "reviewRationale": "Original correct/incorrect fraction solutions, −18/4 versus 6/4; matches E43.",
+      "runtime": "NOT_INFERRED"
+    }
+  ]
+}

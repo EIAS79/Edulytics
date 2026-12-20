@@ -1,0 +1,122 @@
+{
+  "recordedAtUtc": "2026-12-15T00:10:06.894396+00:00",
+  "approvedPlanSha256": "b1fabe3b2e1404a62511fef1c78f6d49f6f5bda215022f84bbece704d36a71d6",
+  "testedTargetedSha": "ee080053742015afa783cc78aa0df3222d823062",
+  "runs": [
+    {
+      "runId": 49424514537,
+      "jobId": 152133253794,
+      "mode": "AFFECTED_CONTENT_REGRESSION",
+      "status": "PASS",
+      "executed": 73,
+      "passed": 73
+    },
+    {
+      "runId": 49424514454,
+      "jobId": 152133253483,
+      "mode": "EXACT_TARGETED_SHA_AFFECTED_REGRESSION",
+      "status": "PASS",
+      "executed": 40,
+      "passed": 40,
+      "probeTests": 19
+    },
+    {
+      "runId": 49424514454,
+      "jobId": 152133253109,
+      "artifactId": 16825612014,
+      "mode": "DERIVED_TEST_FIXTURE_ONLY",
+      "status": "FAIL",
+      "httpsPagesPassed": 130,
+      "browserPassed": 260,
+      "browserTotal": 260,
+      "practiceCorrectPassed": 130,
+      "practiceWrongPassed": 128,
+      "practiceInvalidPassed": 130,
+      "practiceDeclaredCandidateLessons": 130,
+      "fullEligibilityCertified": false,
+      "assessment": "PASS_SYNTHETIC_REHEARSAL",
+      "rolesLoginPassed": 4,
+      "foreignStudentDenied": true,
+      "crossSchoolTeacherDenied": true,
+      "crossSchoolStudentDenied": true,
+      "failures": [
+        {
+          "lessonOrdinal": 37,
+          "family": "uae.g11.unified.u05.l05.affine_nth_root_equation",
+          "classification": "TEST_BUG",
+          "status": "PROBE_ASSERTION_OR_PARSE_ERROR",
+          "errorType": "ValueError"
+        },
+        {
+          "lessonOrdinal": 60,
+          "family": "uae.g11.unified.u01.l06.compound_interval",
+          "classification": "TEST_BUG",
+          "status": "PROBE_ASSERTION_OR_PARSE_ERROR",
+          "errorType": "ValueError"
+        }
+      ]
+    }
+  ],
+  "repair": {
+    "sourceCompanionLesson": 20,
+    "sourceRowsModified": 90,
+    "originalGroups": 9,
+    "teacherRubricRows": 9,
+    "currentScopeMissingFamilyReferences": 0,
+    "auditedSourceActionOrElementRows": 35555,
+    "cumulativeReferencesOutsideMastery": 60,
+    "mathCheck": "9 independently calculated existing groups PASS",
+    "probeUnitTests": "19/19 PASS",
+    "runtimeRoutingChanged": false,
+    "sourceDenominatorChanged": false,
+    "affectedRetest": "PASS_TARGETED_RETEST_ONLY",
+    "positiveFixtureScope": "G11-037 and G11-060 exact failed families only; no full D.3 release claim",
+    "verifiedOnSha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
+    "verifiedByRunId": 49426511133
+  },
+  "sourceParity": "UNKNOWN",
+  "releaseAcceptance": false,
+  "retestRuns": [
+    {
+      "runId": 49426511133,
+      "jobId": 152140167472,
+      "sha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
+      "mode": "EXACT_TARGETED_SHA_AFFECTED_REGRESSION",
+      "status": "PASS",
+      "executed": 108,
+      "passed": 108,
+      "probeTests": 19,
+      "artifactId": 16826887666
+    },
+    {
+      "runId": 49426511133,
+      "jobId": 152140167531,
+      "sha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
+      "mode": "DERIVED_TARGETED_PRACTICE_ONLY",
+      "status": "PASS",
+      "artifactId": 16827212430,
+      "fullEligibilityCertified": false,
+      "targetedLessons": [
+        37,
+        60
+      ],
+      "correctPassed": 2,
+      "wrongPassed": 2,
+      "invalidPassed": 2,
+      "rolesLoginPassed": 4,
+      "fullRuntime": "NOT_RUN",
+      "assessment": "NOT_RUN",
+      "releaseAcceptance": false
+    },
+    {
+      "runId": 49426511040,
+      "jobId": 152140166667,
+      "sha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
+      "mode": "AFFECTED_CONTENT_REGRESSION",
+      "status": "PASS",
+      "executed": 73,
+      "passed": 73
+    }
+  ],
+  "retestRecordedAtUtc": "2026-12-15T00:15:09.254690+00:00"
+}

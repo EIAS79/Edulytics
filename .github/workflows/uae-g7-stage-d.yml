@@ -272,8 +272,10 @@ jobs:
       - name: Verify scoped production baseline and reimport twice without altering unrelated grades
         run: |
           set -euo pipefail
-          test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumPedagogicalLessons"')" = 4934
-          test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumLessonContents"')" = 4934
+          # Candidate adds 130 unified G11 identities to the historical baseline.
+          test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc "SELECT COUNT(*) FROM \"CurriculumPedagogicalLessons\" WHERE \"Code\" LIKE 'PED:UAE-MOE-MATH:L11:UNIFIED:%'")" = 130
+          test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumPedagogicalLessons"')" = 5064
+          test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumLessonContents"')" = 5064
           psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -v ON_ERROR_STOP=1 <<'SQL'
           BEGIN;
           CREATE TEMP TABLE g7_cutover_fixture_ids ON COMMIT DROP AS
@@ -293,8 +295,8 @@ jobs:
             WHERE "Id" IN (SELECT "Id" FROM g7_cutover_fixture_ids);
           COMMIT;
           SQL
-          test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumPedagogicalLessons"')" = 4783
-          test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumLessonContents"')" = 4783
+          test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumPedagogicalLessons"')" = 4913
+          test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumLessonContents"')" = 4913
           psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT md5(string_agg(to_jsonb(x)::text,chr(10) ORDER BY x."Id")) FROM "CurriculumPedagogicalLessons" x' >/tmp/g7-other-lesson-hash
           psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT md5(string_agg(to_jsonb(x)::text,chr(10) ORDER BY x."Id")) FROM "CurriculumLessonContents" x' >/tmp/g7-other-content-hash
           export EDULYTICS_G7_SCOPED_RELEASE=CONFIRM_SEED_ONLY_UAE_GRADE7_ARABIC_78
@@ -313,8 +315,9 @@ jobs:
               tail -n 65 "/tmp/g7-scoped-$n.log" | grep -Eiv 'password|credential|secret|connection' || true
               exit 1
             fi
-            test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumPedagogicalLessons"')" = 4861
-            test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumLessonContents"')" = 4861
+            test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumPedagogicalLessons"')" = 4991
+            test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc "SELECT COUNT(*) FROM \"CurriculumPedagogicalLessons\" WHERE \"Code\" LIKE 'PED:UAE-MOE-MATH:L11:UNIFIED:%'")" = 130
+            test "$(psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc 'SELECT COUNT(*) FROM "CurriculumLessonContents"')" = 4991
           done
           unset EDULYTICS_G7_SCOPED_RELEASE
           psql -h 127.0.0.1 -U postgres -d edulytics_clean_ci -Atqc "SELECT md5(string_agg(to_jsonb(x)::text,chr(10) ORDER BY x.\"Id\")) FROM \"CurriculumPedagogicalLessons\" x WHERE x.\"Code\" NOT LIKE 'PED:UAE-MOE-MATH:L7:GENERAL:%'" >/tmp/g7-other-lesson-after
@@ -330,7 +333,7 @@ jobs:
           pathlib.Path('artifacts/uae-g7-stage-d/grade7-scoped-production.json').write_text(json.dumps({
             'phase':'scoped-production','status':'PASS','candidateSha':os.environ['GITHUB_SHA'],
             'approvedArabicLessonCount':78,'canonicalMetadataCount':78,
-            'unrelatedRecordsPreserved':4783,'independentRunCount':2,
+            'unrelatedRecordsPreserved':4913,'independentRunCount':2,
             'otherGradeDataChanged':False,'productionDatabaseWritten':False,
             'database':'disposable PostgreSQL 18'},indent=2)+'\n')
           PY

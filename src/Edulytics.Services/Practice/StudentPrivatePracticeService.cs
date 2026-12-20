@@ -8,6 +8,7 @@ using Edulytics.Core.MathematicsGeneration;
 using Edulytics.Core.Mathematics.Practice;
 using Edulytics.Core.Practice;
 using Edulytics.Services.Assessments;
+using Edulytics.Services.LessonContent;
 using Edulytics.Services.AssessmentIntelligence;
 using Edulytics.Services.Mathematics;
 using Edulytics.Services.MathematicsGeneration;
@@ -165,6 +166,21 @@ public sealed class StudentPrivatePracticeService(
                 x.Code.StartsWith(g10Prefix + "GENERAL:", StringComparison.Ordinal) &&
                 LessonPracticeContractRegistry.TryResolve(x.Code, out var g10Contract) &&
                 g10Contract is not null && g10Contract.Readiness == "READY_VERIFIED")))
+            return StudentPrivatePracticeResult.Failure(StudentPrivatePracticeError.NoSupportedOutcomes);
+
+        // G11 has only the unified Arabic source-specific catalogue. Unapproved
+        // lesson contracts must never fall through to contextual generation.
+        const string g11Prefix = "PED:UAE-MOE-MATH:L11:";
+        var g11Selection = request.Scope == StudentPrivatePracticeScope.Lesson
+            ? scoped.LessonId.HasValue && context.Lessons.Any(x =>
+                x.Id == scoped.LessonId.Value && x.Code.StartsWith(g11Prefix, StringComparison.Ordinal))
+            : context.Lessons.Any(x => x.Code.StartsWith(g11Prefix, StringComparison.Ordinal));
+        if (g11Selection && !(request.Scope == StudentPrivatePracticeScope.Lesson &&
+            scoped.LessonId.HasValue && context.Lessons.Any(x =>
+                x.Id == scoped.LessonId.Value &&
+                LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH", x.Code) &&
+                LessonPracticeContractRegistry.TryResolve(x.Code, out var g11Contract) &&
+                g11Contract is not null && g11Contract.Readiness == "READY_VERIFIED")))
             return StudentPrivatePracticeResult.Failure(StudentPrivatePracticeError.NoSupportedOutcomes);
 
         // General lesson Practice contracts are authoritative for READY_VERIFIED
@@ -514,6 +530,15 @@ public sealed class StudentPrivatePracticeService(
     private static IReadOnlyList<StudentPrivatePracticeDifficulty> SupportedDifficultiesForLesson(
         string lessonCode)
     {
+        if (lessonCode.StartsWith("PED:UAE-MOE-MATH:L11:", StringComparison.Ordinal))
+        {
+            if (!LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH", lessonCode) ||
+                !LessonPracticeContractRegistry.TryResolve(lessonCode, out var g11Contract) ||
+                g11Contract is null || g11Contract.Readiness != "READY_VERIFIED")
+                return [];
+            return SupportedDifficulties(g11Contract);
+        }
+
         if (LessonPracticeContractRegistry.TryResolve(lessonCode, out var contract) &&
             contract is not null)
         {

@@ -1,0 +1,24 @@
+name: UAE Grade 11 Stage D - source term metadata
+
+on:
+  push:
+    branches: [feat/uae-g11-stage-d-targeted]
+    paths:
+      - 'tools/curriculum/uae_g11_stage_d_source_term_reconciliation.py'
+      - '.github/workflows/uae-g11-stage-d-source-terms.yml'
+      - 'artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-source-term-reconciliation.json'
+
+permissions:
+  contents: read
+
+jobs:
+  source-term-metadata:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Verify the exact metadata-only changes against pinned source
+        run: python3 tools/curriculum/uae_g11_stage_d_source_term_reconciliation.py

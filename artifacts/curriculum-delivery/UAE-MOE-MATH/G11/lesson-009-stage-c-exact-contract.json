@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-009",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:03",
+  "status": "STAGE_C_AUTHORED_PENDING_STAGE_D",
+  "allowedQuestionFamilies": [
+    "uae.g11.unified.u02.l03.slope_points",
+    "uae.g11.unified.u02.l03.rate_table",
+    "uae.g11.unified.u02.l03.rate_compare",
+    "uae.g11.unified.u02.l03.slope_equation",
+    "uae.g11.unified.u02.l03.missing_coordinate",
+    "uae.g11.unified.u02.l03.quadratic_rate",
+    "uae.g11.unified.u02.l03.rate_geometry"
+  ],
+  "forbiddenQuestionFamilies": [
+    "English-emitting generic families",
+    "unrelated prerequisite review used as current mastery",
+    "families for skills absent from source"
+  ],
+  "reuseEngine": [
+    "UaeG11Unit2FunctionQuestions",
+    "ExactSkillContractQuestionEngine",
+    "UaeG11U01L02RealNumberQuestions.Normalize/Rational/Frac",
+    "unit2-function-graph-v1",
+    "StructuredEntry"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u02.l03.slope_points",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–5: integer/rational/negative/horizontal/vertical pairs",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check exact Δy/Δx by cross multiplication; vertical distinct points require undefined.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l03.rate_table",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–2: constant, decimal decrease, piecewise plateau, specified interval",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Recompute difference of original table endpoints.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l03.rate_compare",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–2: opposite trends, positive rates, largest magnitude over equal intervals",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Calculate exact rates from paired data.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l03.slope_equation",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–3: integer/rational/decimal and vertical cases",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Check −A/B from original equation.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l03.missing_coordinate",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–2: missing y, missing x, third collinear point",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Verify submitted coordinate by original slope equation.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l03.quadratic_rate",
+      "skillId": "functions.evaluate.exact",
+      "answerType": "contract_defined",
+      "ranges": "0–1: secant and sequence of three consecutive secants",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Evaluate original quadratic differences.",
+      "registryStatus": "StageCAuthoredPendingD"
+    },
+    {
+      "family": "uae.g11.unified.u02.l03.rate_geometry",
+      "skillId": "supporting.functions.core",
+      "answerType": "contract_defined",
+      "ranges": "0–1: pyramid rise/run and linear forecast",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Verify original ratio or growth difference.",
+      "registryStatus": "StageCAuthoredPendingD"
+    }
+  ],
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-009-teacher-rubric.json",
+  "visualRequirements": {
+    "nativeArtifact": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u02-l03-ar.rich-lesson-v2.json",
+    "required": [
+      "rate tables",
+      "paired graph series",
+      "rise/run diagram",
+      "height-time graph and plateau",
+      "pyramid cross-section and scale diagram",
+      "quadratic secants and table",
+      "standardized transfer figures"
+    ],
+    "freeDrawing": "TEACHER_REVIEW_REQUIRED"
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedSlopeRateTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-009-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false
+}

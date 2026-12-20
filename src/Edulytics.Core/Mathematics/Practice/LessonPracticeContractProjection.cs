@@ -30,7 +30,28 @@ internal static class LessonPracticeContractProjection
             if (mappings is null || skills is null || families is null)
                 return [];
 
-            var skillIds = skills.RootElement
+            return Project(mappings.RootElement, skills.RootElement, families.RootElement);
+        }
+        catch (JsonException ex)
+        {
+            throw new InvalidOperationException(
+                "Approved lesson-skill Practice projection failed while reading embedded JSON.",
+                ex);
+        }
+        catch (InvalidOperationException ex)
+        {
+            throw new InvalidOperationException(
+                "Approved lesson-skill Practice projection failed while building exact contracts.",
+                ex);
+        }
+    }
+
+    // Kept pure so synthetic ready mappings can exercise projection without
+    // modifying embedded readiness or authorizing production content.
+    internal static IReadOnlyList<LessonPracticeContract> Project(
+        JsonElement mappings, JsonElement skills, JsonElement families)
+    {
+            var skillIds = skills
                 .GetProperty("skills")
                 .EnumerateArray()
                 .Where(row => row.TryGetProperty("id", out _))
@@ -38,7 +59,7 @@ internal static class LessonPracticeContractProjection
                 .Where(value => !string.IsNullOrWhiteSpace(value))
                 .ToHashSet(StringComparer.Ordinal);
 
-            var familyById = families.RootElement
+            var familyById = families
                 .GetProperty("families")
                 .EnumerateArray()
                 .Where(row => row.TryGetProperty("id", out _))
@@ -53,7 +74,7 @@ internal static class LessonPracticeContractProjection
                     StringComparer.Ordinal);
 
             var projected = new List<LessonPracticeContract>();
-            foreach (var row in mappings.RootElement.GetProperty("mappings").EnumerateArray())
+            foreach (var row in mappings.GetProperty("mappings").EnumerateArray())
             {
                 if (!row.TryGetProperty("lessonCode", out var lessonCodeNode) ||
                     !row.TryGetProperty("practiceReadiness", out var readinessNode) ||
@@ -73,7 +94,32 @@ internal static class LessonPracticeContractProjection
                     .Where(value => !string.IsNullOrWhiteSpace(value))
                     .Cast<string>()
                     .ToArray();
-                if (primarySkills.Length != 1 || !skillIds.Contains(primarySkills[0]))
+                var lessonCode = lessonCodeNode.GetString();
+                if (string.IsNullOrWhiteSpace(lessonCode))
+                    continue;
+
+                var isGrade11 = lessonCode.StartsWith("PED:UAE-MOE-MATH:L11:", StringComparison.Ordinal);
+                if (isGrade11 &&
+                    (!lessonCode.StartsWith("PED:UAE-MOE-MATH:L11:UNIFIED:", StringComparison.Ordinal) ||
+                     !row.TryGetProperty("sourceType", out var g11Source) ||
+                     g11Source.GetString() != "UAEGrade11UnifiedLocalArabicFirstParty"))
+                    continue;
+
+                // G11 source-linked mappings can explicitly contain several
+                // skills. Reuse the existing multi-skill contract; never infer
+                // additional skills from unrelated families or a lesson title.
+                var declaredSkills = primarySkills.AsEnumerable();
+                if (isGrade11 && row.TryGetProperty("secondarySkills", out var secondary) &&
+                    secondary.ValueKind == JsonValueKind.Array)
+                {
+                    declaredSkills = declaredSkills.Concat(secondary.EnumerateArray()
+                        .Select(value => value.GetString())
+                        .Where(value => !string.IsNullOrWhiteSpace(value))
+                        .Cast<string>());
+                }
+                var declared = declaredSkills.ToHashSet(StringComparer.Ordinal);
+                if (primarySkills.Length == 0 || (!isGrade11 && primarySkills.Length != 1) ||
+                    declared.Any(skill => !skillIds.Contains(skill)))
                     continue;
 
                 if (!row.TryGetProperty("allowedQuestionFamilies", out var allowedNode) ||
@@ -95,14 +141,10 @@ internal static class LessonPracticeContractProjection
                         !familyById.TryGetValue(familyId, out var family) ||
                         !family.LessonPracticeRouting ||
                         !family.HasVerificationPolicy ||
-                        !string.Equals(family.SkillId, primarySkills[0], StringComparison.Ordinal)))
+                        !declared.Contains(family.SkillId)))
                 {
                     continue;
                 }
-
-                var lessonCode = lessonCodeNode.GetString();
-                if (string.IsNullOrWhiteSpace(lessonCode))
-                    continue;
 
                 var mechanic = row.TryGetProperty("practiceMechanic", out var mechanicNode)
                     ? mechanicNode.GetString()
@@ -111,30 +153,28 @@ internal static class LessonPracticeContractProjection
                     ? sourceNode.GetString()
                     : null;
 
-                projected.Add(new LessonPracticeContract(
+                var contract = new LessonPracticeContract(
                     lessonCode,
                     primarySkills[0],
                     string.IsNullOrWhiteSpace(mechanic) ? "SUPPORTING_EXACT" : mechanic!,
                     allowed,
                     string.IsNullOrWhiteSpace(sourceType) ? "ApprovedLessonSkillMapping" : sourceType!,
                     "READY_VERIFIED",
-                    ContractVersion));
+                    ContractVersion);
+                if (isGrade11)
+                {
+                    var perFamily = allowed.ToDictionary(id => id,
+                        id => familyById[id].SkillId, StringComparer.Ordinal);
+                    contract = contract with
+                    {
+                        SkillIds = perFamily.Values.Distinct(StringComparer.Ordinal).ToArray(),
+                        FamilySkillIds = perFamily
+                    };
+                }
+                projected.Add(contract);
             }
 
             return projected;
-        }
-        catch (JsonException ex)
-        {
-            throw new InvalidOperationException(
-                "Approved lesson-skill Practice projection failed while reading embedded JSON.",
-                ex);
-        }
-        catch (InvalidOperationException ex)
-        {
-            throw new InvalidOperationException(
-                "Approved lesson-skill Practice projection failed while building exact contracts.",
-                ex);
-        }
     }
 
     private static JsonDocument? LoadDocument(string logicalName)

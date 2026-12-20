@@ -81,7 +81,7 @@ def main():
         for key, val in (
             ("approvedArabicLessonCount", 78),
             ("canonicalMetadataCount", 78),
-            ("unrelatedRecordsPreserved", 4783),
+            ("unrelatedRecordsPreserved", 4783 + 130),
             ("independentRunCount", 2),
             ("otherGradeDataChanged", False),
             ("productionDatabaseWritten", False),

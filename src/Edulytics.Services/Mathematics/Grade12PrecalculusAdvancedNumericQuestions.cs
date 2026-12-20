@@ -272,8 +272,14 @@ public static class Grade12PrecalculusAdvancedNumericQuestions
         return checked((int)value);
     }
 
-    public static bool Verify(string family,IReadOnlyDictionary<string,int> p,string? candidate) =>
-        Supports(family) &&
-        int.TryParse(candidate,NumberStyles.Integer,CultureInfo.InvariantCulture,out var value) &&
-        string.Equals(value.ToString(CultureInfo.InvariantCulture),Solve(family,p),StringComparison.Ordinal);
+    public static bool Verify(string family,IReadOnlyDictionary<string,int> p,string? candidate)
+    {
+        try
+        {
+            return Supports(family) &&
+                int.TryParse(candidate,NumberStyles.Integer,CultureInfo.InvariantCulture,out var value) &&
+                string.Equals(value.ToString(CultureInfo.InvariantCulture),Solve(family,p),StringComparison.Ordinal);
+        }
+        catch (KeyNotFoundException) { return false; }
+    }
 }

@@ -1,0 +1,79 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:04",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialEquationsTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "all-new-families",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialEquationsTests.cs",
+      "detail": "All eleven extensions, fixed-seed mode sweep, valid/invalid submissions, incomplete entries and route resolution."
+    },
+    {
+      "id": "arabic-western-digits",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialEquationsTests.cs",
+      "detail": "Exact equivalent Arabic and Western digits including rational roots."
+    },
+    {
+      "id": "independent-factor-root-identity",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialEquationsTests.cs",
+      "detail": "Reject altered/missing coefficient or root slots, independently verify expanded products and root identities."
+    },
+    {
+      "id": "fraction-golden",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialEquationsTests.cs",
+      "detail": "Independent golden positive 5/8 and negative/extraneous alternatives."
+    },
+    {
+      "id": "source-goldens",
+      "cases": [
+        {
+          "group": "15",
+          "expected": "x=4 m; reject -29"
+        },
+        {
+          "group": "57",
+          "expected": "4,6,8; volume 192"
+        },
+        {
+          "group": "70",
+          "expected": "x=8; dimensions 6,5,4"
+        },
+        {
+          "group": "71",
+          "expected": "x=2; A(4)=252; A(1)=528"
+        },
+        {
+          "group": "73",
+          "expected": "A(x)=8x²+30x+12; x=10"
+        },
+        {
+          "group": "80",
+          "expected": "4/3,25/3"
+        },
+        {
+          "group": "84",
+          "expected": "1/21"
+        },
+        {
+          "group": "95",
+          "expected": "15,10"
+        }
+      ]
+    },
+    {
+      "id": "visual-alignment",
+      "detail": "Check Q15 border, Q57 prism, Q71 L-shape, Q73 staircase, four scatter choices, graph of Q72; verify native coordinates, axes/units, no leaked solution in question-only view; Stage D pending."
+    },
+    {
+      "id": "ExactSourceLessonIdentity-WrongPathway-EnglishFallbackRejected",
+      "detail": "Verify UAE-MOE-MATH/Grade 11/Unified/ar selects PED:UAE-MOE-MATH:L11:UNIFIED:04:04 and its Arabic native content and allowed exact families; wrong grade, retired path, English fallback and foreign families rejected. No runtime test run."
+    },
+    {
+      "id": "NoAnswerLeak-boundary",
+      "detail": "Verify generated question-only payload does not expose solution coefficients/roots; exercise zero/negative substitution, mixed complex roots, physical domain, nonidentity and extraneous radical roots. Stage D pending."
+    }
+  ],
+  "remaining": []
+}

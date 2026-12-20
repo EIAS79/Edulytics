@@ -1,0 +1,3722 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:06",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "T1",
+      "file": "التطبيقي 01.pdf",
+      "location": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+      "sha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+      "edition": "2025–2026",
+      "start": 125,
+      "count": 9,
+      "printedStart": 112,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable in prior source inventory; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-079",
+  "title": "مساحة سطح الأشكال الكروية وحجمها",
+  "sections": [
+    {
+      "title": "مفردات الكرة",
+      "explanation": "سطح الكرة مجموعة نقاط الفراغ التي تبعد مسافة ثابتة r عن المركز O. الوتر يصل نقطتين من السطح، والقطر وتر يمر بالمركز؛ المستقيم المماس يلتقي السطح في نقطة واحدة.",
+      "example": "إذا كان d=14 فإن r=7."
+    },
+    {
+      "title": "الدائرة الكبرى والقطبان",
+      "explanation": "مستوى يمر بالمركز يقطع سطح الكرة في دائرة كبرى؛ النقطتان المتقابلتان على قطر عمودي على مستواها قطبان بالنسبة إليها. مستوى قاطع غير مركزي يرسم دائرة أصغر؛ المماس يلتقيها في نقطة.",
+      "example": "إذا كان C=18π فإن r=9."
+    },
+    {
+      "title": "مساحة سطح الكرة",
+      "explanation": "يمكن مقارنة سطح الكرة بأربع دوائر كبرى متطابقة؛ التقريب الهندسي يساعد على تصور العلاقة، والصيغة الدقيقة تعطى أدناه.",
+      "example": "r=5 ⇒ S=100π."
+    },
+    {
+      "title": "نصف الكرة",
+      "explanation": "يفصل المستوى المركزي الكرة إلى نصفين متطابقين. السطح المنحني نصف سطح الكرة؛ عند إغلاقه بقرص مستوٍ نضيف مساحة القرص.",
+      "example": "r=4 ⇒ Sكلي=48π."
+    },
+    {
+      "title": "حجم الكرة ونصفها",
+      "explanation": "للتصور نقسم الجسم إلى أجزاء هرمية صغيرة تتجه رؤوسها إلى المركز؛ مجموع مساحات قواعدها يقترب من مساحة السطح. كما يعطي مبدأ كافالييري برهان المقاطع. الحجم يقاس بوحدات مكعبة.",
+      "example": "r=3 ⇒ Vكرة=36π."
+    },
+    {
+      "title": "المجهول والمجسمات المركبة",
+      "explanation": "استخرج r من القطر أو محيط الدائرة الكبرى أو مساحتها، أو من الحجم بالجذر التكعيبي. اجمع الأحجام للأجزاء غير المتداخلة واطرح الفراغ؛ لا تحسب سطح الالتحام الداخلي.",
+      "example": "إذا كان V=288π فـ r=6."
+    },
+    {
+      "title": "تغير الأبعاد والمقاطع",
+      "explanation": "عند تغيير كل الأبعاد بمعامل موجب k تتغير المساحة بمعامل k² والحجم بمعامل k³. المقطع المستوي على بعد x من المركز له نصف قطر يحسب بفيثاغورس.",
+      "example": "r=5 وx=3 ⇒ ρ=4."
+    },
+    {
+      "title": "المحل الهندسي في الفراغ",
+      "explanation": "غلاف النقاط على بعد ثابت من قطعة يتكون من أسطوانة ونصفي كرة. تقاطع سطحي كرتين متطابقتين متداخلتين دائرة في المستوى المنصف العمودي بين المركزين.",
+      "example": "r=5 وd=6 ⇒ ρ=4."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، نصف قطره 5 سم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "314.2 سم²",
+      "steps": [
+        "r=5",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 314.2 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l04.surface_pi_coefficient",
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، نصف قطره 8.2 مم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "845.0 مم²",
+      "steps": [
+        "r=8.2",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 845.0 مم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، قطره 18 م. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "1017.9 م²",
+      "steps": [
+        "r=d/2=9",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 1017.9 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2a",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة مغلق، نصف قطره 3.4 سم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "109.0 سم²",
+      "steps": [
+        "r=3.4",
+        "S=3πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 109.0 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2b",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، محيط دائرته الكبرى 14π م. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "615.8 م²",
+      "steps": [
+        "r=C/(2π)=7",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 615.8 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2c",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، مساحة دائرته الكبرى 90 سم². احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "360.0 سم²",
+      "steps": [
+        "r=√(90/π)",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 360.0 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، محيط دائرته الكبرى 18.4π م. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "1063.6 م²",
+      "steps": [
+        "r=C/(2π)=9.2",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 1063.6 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة مغلق، مساحة دائرته الكبرى 84 مم². احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "252.0 مم²",
+      "steps": [
+        "r=√(84/π)",
+        "S=3πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 252.0 مم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2C",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة مغلق، محيط دائرته الكبرى 28π سم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "1847.3 سم²",
+      "steps": [
+        "r=C/(2π)=14",
+        "S=3πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 1847.3 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3a",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة، نصف قطره 9 م. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "1526.8 م³",
+      "steps": [
+        "r=9",
+        "V=2πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 1526.8 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l04.hemisphere_volume_pi_coefficient",
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3b",
+      "physicalPage": 128,
+      "printedPage": 115,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، محيط دائرته الكبرى 12π سم. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "904.8 سم³",
+      "steps": [
+        "r=C/(2π)=6",
+        "V=4πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 904.8 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3A",
+      "physicalPage": 128,
+      "printedPage": 115,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، قطره 8.6 سم. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "333.0 سم³",
+      "steps": [
+        "r=d/2=4.3",
+        "V=4πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 333.0 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3B",
+      "physicalPage": 128,
+      "printedPage": 115,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة، مساحة دائرته الكبرى 196 مم². احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "1032.1 مم³",
+      "steps": [
+        "r=√(196/π)",
+        "V=2πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 1032.1 مم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4",
+      "physicalPage": 128,
+      "printedPage": 115,
+      "topic": "حساب وتحليل",
+      "prompt": "بالون كروي حجمه 288π م³. أوجد محيط دائرته الكبرى بدلالة π.",
+      "answer": "12π م",
+      "steps": [
+        "r³=3V/(4π)=216",
+        "r=6",
+        "C=2πr=12π"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice",
+        "uae.g10.general.u15.l04.radius_from_volume"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "6π م",
+        "24π م"
+      ]
+    },
+    {
+      "id": "G4",
+      "physicalPage": 128,
+      "printedPage": 115,
+      "topic": "حساب وتحليل",
+      "prompt": "زاد محيط بالون كروي من 12π سم إلى 16π سم. احسب الحجم المضاف بدلالة π.",
+      "answer": "1184π/3 سم³",
+      "steps": [
+        "من C=2πr يكون r₁=12π/(2π)=6 سم وr₂=8 سم.",
+        "ΔV=(4π/3)(8³−6³).",
+        "ΔV=(4π/3)(512−216)=1184π/3 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "296π سم³",
+        "2048π/3 سم³"
+      ]
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، نصف قطره 7 م. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "615.8 م²",
+      "steps": [
+        "r=7",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 615.8 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l04.surface_pi_coefficient",
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة مغلق، قطره 12 سم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "339.3 سم²",
+      "steps": [
+        "r=d/2=6",
+        "S=3πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 339.3 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.hemisphere_total_surface_pi_coefficient"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، مساحة دائرته الكبرى 25π م². احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "314.2 م²",
+      "steps": [
+        "r=√(A/π)=5",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 314.2 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة مغلق، محيط دائرته الكبرى 30 سم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "214.9 سم²",
+      "steps": [
+        "r=30/(2π)",
+        "S=3πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 214.9 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، نصف قطره 8 م. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "2144.7 م³",
+      "steps": [
+        "r=8",
+        "V=4πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 2144.7 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l04.volume_pi_coefficient",
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة، قطره 18 سم. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "1526.8 سم³",
+      "steps": [
+        "r=d/2=9",
+        "V=2πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 1526.8 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة، محيط دائرته الكبرى 20π م. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "2094.4 م³",
+      "steps": [
+        "r=C/(2π)=10",
+        "V=2πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 2094.4 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، مساحة دائرته الكبرى 64π سم². احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "2144.7 سم³",
+      "steps": [
+        "r=√(A/π)=8",
+        "V=4πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 2144.7 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة تدريب محيط دائرتها الكبرى 24 سم. احسب مساحة سطحها لأقرب عُشر. ",
+      "answer": "183.3 سم²",
+      "steps": [
+        "C=2πr=24 سم؛ r=12/π.",
+        "S=4πr²=4π(12/π)²=576/π.",
+        "S≈183.3465 سم²؛ لأقرب عُشر 183.3 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "24.0 سم²",
+        "576.0 سم²"
+      ]
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، نصف قطره 3 م. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "113.1 م²",
+      "steps": [
+        "r=3",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 113.1 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l04.surface_pi_coefficient",
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، قطره 10 سم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "314.2 سم²",
+      "steps": [
+        "r=d/2=5",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 314.2 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة مغلق، نصف قطره 4.2 مم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "166.3 مم²",
+      "steps": [
+        "r=4.2",
+        "S=3πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 166.3 مم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة مغلق، نصف قطره 13 سم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "1592.8 سم²",
+      "steps": [
+        "r=13",
+        "S=3πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 1592.8 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، محيط دائرته الكبرى 6π سم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "113.1 سم²",
+      "steps": [
+        "r=C/(2π)=3",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 113.1 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، مساحة دائرته الكبرى 28 م². احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "112.0 م²",
+      "steps": [
+        "r=√(28/π)",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 112.0 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة مغلق، مساحة دائرته الكبرى 48 سم². احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "144.0 سم²",
+      "steps": [
+        "r=√(48/π)",
+        "S=3πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 144.0 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة مغلق، محيط دائرته الكبرى 11π مم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "285.1 مم²",
+      "steps": [
+        "r=C/(2π)=5.5",
+        "S=3πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 285.1 مم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة، نصف قطره 4 م. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "134.0 م³",
+      "steps": [
+        "r=4",
+        "V=2πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 134.0 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l04.hemisphere_volume_pi_coefficient",
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، قطره 4 سم. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "33.5 سم³",
+      "steps": [
+        "r=d/2=2",
+        "V=4πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 33.5 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، نصف قطره 2.4 م. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "57.9 م³",
+      "steps": [
+        "r=2.4",
+        "V=4πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 57.9 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة، قطره 16.4 سم. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "1154.8 سم³",
+      "steps": [
+        "r=d/2=8.2",
+        "V=2πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 1154.8 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، مساحة دائرته الكبرى 81π م². احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "3053.6 م³",
+      "steps": [
+        "r=√(A/π)=9",
+        "V=4πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 3053.6 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، محيط دائرته الكبرى 28 سم. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "370.7 سم³",
+      "steps": [
+        "r=28/(2π)",
+        "V=4πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 370.7 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة، محيط دائرته الكبرى 22 م. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "89.9 م³",
+      "steps": [
+        "r=22/(2π)",
+        "V=2πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 89.9 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، مساحة دائرته الكبرى 45 م². احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "227.1 م³",
+      "steps": [
+        "r=√(45/π)",
+        "V=4πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 227.1 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "حساب وتحليل",
+      "prompt": "نموذج بالون قطره بعد النفخ 8 سم، ومساحة سطحه بعد النفخ ضعف مساحته قبله. احسب المساحة قبل النفخ بدلالة π.",
+      "answer": "32π سم²",
+      "steps": [
+        "r=4",
+        "Sبعد=64π",
+        "Sقبل=64π/2=32π"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "64π سم²",
+        "16π سم²"
+      ]
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "حساب وتحليل",
+      "prompt": "قبة نصف كروية مساحتها المنحنية 72π م². احسب حجمها.",
+      "answer": "144π م³",
+      "steps": [
+        "2πr²=72π",
+        "r=6",
+        "V=2π×216/3=144π"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice",
+        "uae.g10.general.u15.l04.radius_from_surface"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "288π م³",
+        "216π م³"
+      ]
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة عرض قطرها 4.5 م وحجمها ثلاثة أمثال حجم نموذج أصغر. احسب قطر النموذج الأصغر لأقرب عُشر.",
+      "answer": "3.1 م",
+      "steps": [
+        "(d₁/d₂)³=V₁/V₂=3 لأن الكرتين متشابهتان.",
+        "d₂=4.5/∛3.",
+        "d₂≈3.1201 م؛ إلى أقرب عُشر 3.1 م."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "1.5 م",
+        "2.6 م"
+      ]
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "حساب وتحليل",
+      "prompt": "أسطوانة مغلقة من الأسفل نصف قطرها 3 سم وارتفاعها 7 سم، تعلوها قبة نصف كروية بالقاعدة نفسها. احسب المساحة الخارجية والحجم بدلالة π.",
+      "answer": "69π سم²؛ 81π سم³",
+      "steps": [
+        "S الجانبية للأسطوانة=2π×3×7=42π؛ القاعدة السفلى 9π والقبة 2π×3²=18π.",
+        "دائرة الاتصال داخلية؛ S=42π+9π+18π=69π سم².",
+        "V=π×3²×7+(2π/3)×3³=63π+18π=81π سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "78π سم²؛ 81π سم³",
+        "69π سم²؛ 99π سم³"
+      ]
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "حساب وتحليل",
+      "prompt": "صندوق مصمت قاعدته مربعة 12×12 سم وارتفاعه 15 سم، حُفر فيه تجويف نصف كروي نصف قطره 5 سم من الوجه العلوي. أوجد المساحة الكلية الظاهرة والحجم المتبقي.",
+      "answer": "1008+25π سم²؛ 2160−250π/3 سم³",
+      "steps": [
+        "Sصندوق=2(144+180+180)=1008",
+        "نطرح قرص الفتحة 25π ونضيف السطح المنحني 50π",
+        "V=2160−2π(125)/3"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "1008−25π سم²؛ 2160−250π/3 سم³",
+        "1008+50π سم²؛ 2160−500π/3 سم³"
+      ]
+    },
+    {
+      "id": "Q31a",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "حساب وتحليل",
+      "prompt": "مجسم من مخروط قائم نصف قطره 5 سم وارتفاعه 12 سم، ونصف كرة بالقاعدة المشتركة. ما المساحة الخارجية والحجم؟",
+      "answer": "115π سم²؛ 550π/3 سم³",
+      "steps": [
+        "l=√(25+144)=13",
+        "S=πrl+2πr²=65π+50π",
+        "V=πr²h/3+2πr³/3=100π+250π/3"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "140π سم²؛ 550π/3 سم³",
+        "115π سم²؛ 800π/3 سم³"
+      ]
+    },
+    {
+      "id": "Q31b",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "حساب وتحليل",
+      "prompt": "مجسم مساحته الخارجية 115π سم² وحجمه 550π/3 سم³. إذا صنعنا نسخة بأبعاد خطية تساوي نصف الأصل، فما المساحة والحجم؟",
+      "answer": "115π/4 سم²؛ 275π/12 سم³",
+      "steps": [
+        "عامل الأطوال k=1/2؛ عامل المساحة k²=1/4.",
+        "S′=115π/4 سم².",
+        "عامل الحجم k³=1/8؛ V′=(550π/3)/8=275π/12 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "115π/2 سم²؛ 275π/3 سم³",
+        "115π/8 سم²؛ 275π/6 سم³"
+      ]
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "حساب وتحليل",
+      "prompt": "بالون كروي حجمه 900 سم³ يرفع كتلة 6 غ. بافتراض ثبات كتلة الرفع لكل وحدة حجم، ما حجم بالون يرفع 30 كغ؟",
+      "answer": "4500000 سم³ = 4.5 م³",
+      "steps": [
+        "30 كغ=30000 غ",
+        "V=900×30000/6=4500000 سم³",
+        "1 م³=1000000 سم³"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "4500 سم³",
+        "450000 سم³"
+      ]
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "تمييز التمثيل الهندسي",
+      "prompt": "في كرة مركزها O، A وB طرفا قطر، وC وD نقطتان أخريان على السطح، والمستقيم ℓ يمسها عند A، والمستوى المار بـ O يرسم دائرة Γ. سمّ وتراً لا يمر بالمركز.",
+      "answer": "CD",
+      "steps": [
+        "الوتر قطعة مستقيمة تصل نقطتين على سطح الكرة.",
+        "AB يمر بالمركز O فهو قطر وليس المطلوب.",
+        "القطعة CD تصل نقطتين من السطح؛ وهي الوتر المطلوب عندما لا تمر بالمركز O."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "OA",
+        "ℓ"
+      ]
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "تمييز التمثيل الهندسي",
+      "prompt": "في كرة مركزها O، A وB طرفا قطر، وC وD نقطتان أخريان على السطح، والمستقيم ℓ يمسها عند A، والمستوى المار بـ O يرسم دائرة Γ. سمّ نصف قطر.",
+      "answer": "OA",
+      "steps": [
+        "نصف القطر قطعة من المركز إلى نقطة على السطح.",
+        "O هو المركز وA طرف القطر AB، إذن A على السطح.",
+        "القطعة OA نصف قطر."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "CD",
+        "AB"
+      ]
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "تمييز التمثيل الهندسي",
+      "prompt": "في كرة مركزها O، A وB طرفا قطر، وC وD نقطتان أخريان على السطح، والمستقيم ℓ يمسها عند A، والمستوى المار بـ O يرسم دائرة Γ. سمّ قطراً.",
+      "answer": "AB",
+      "steps": [
+        "القطر وتر يمر بالمركز.",
+        "A وB طرفا القطر وO منتصف القطعة AB.",
+        "إذن AB قطر؛ طوله ضعف OA."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "CD",
+        "OA"
+      ]
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "تمييز التمثيل الهندسي",
+      "prompt": "في كرة مركزها O، A وB طرفا قطر، وC وD نقطتان أخريان على السطح، والمستقيم ℓ يمسها عند A، والمستوى المار بـ O يرسم دائرة Γ. سمّ خطاً مماساً للكرة.",
+      "answer": "ℓ",
+      "steps": [
+        "المماس يلتقي سطح الكرة عند نقطة واحدة.",
+        "نقطة التماس المعطاة A ونصف القطر OA عمودي على المماس عندها.",
+        "المستقيم ℓ هو المماس المطلوب."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "OA",
+        "CD"
+      ]
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "تمييز التمثيل الهندسي",
+      "prompt": "في كرة مركزها O، A وB طرفا قطر، وC وD نقطتان أخريان على السطح، والمستقيم ℓ يمسها عند A، والمستوى المار بـ O يرسم دائرة Γ. سمّ الدائرة الكبرى.",
+      "answer": "Γ",
+      "steps": [
+        "الدائرة الكبرى تقاطع الكرة مع مستوى يمر بمركزها.",
+        "المستوى المذكور يمر بـ O، لذا نصف قطر مقطعه يساوي نصف قطر الكرة.",
+        "دائرة التقاطع Γ هي الدائرة الكبرى."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "CD",
+        "ℓ"
+      ]
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "topic": "حساب وتحليل",
+      "prompt": "قارن حجم كرة نصف قطرها 3 م بأسطوانة نصف قطرها 2 م وارتفاعها 8 م.",
+      "answer": "الكرة؛ 36π > 32π",
+      "steps": [
+        "V الكرة=(4π/3)×3³=36π م³.",
+        "V الأسطوانة=π×2²×8=32π م³.",
+        "36π−32π=4π>0؛ الكرة أكبر حجماً."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "الأسطوانة؛ 32π > 36π",
+        "الحجمان متساويان"
+      ]
+    },
+    {
+      "id": "Q39a",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "برهان وتبرير",
+      "prompt": "كرة نصف قطرها R. ما نصف قطر القرص القاطع عند ارتفاع x عن المركز، حيث |x|≤R؟",
+      "answer": "√(R²−x²)",
+      "steps": [
+        "لتكن ρ مسافة نقطة على دائرة المقطع عن مركز القرص.",
+        "الارتفاع العمودي قدره x بالمطلق، ونصف القطر R وتر المثلث القائم؛ ρ²+x²=R².",
+        "نأخذ الجذر غير السالب: ρ=√(R²−x²)."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "R−x",
+        "√(R²+x²)"
+      ]
+    },
+    {
+      "id": "Q39b",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "برهان وتبرير",
+      "prompt": "مقطع كرة نصف قطرها R عند ارتفاع x عن المركز، حيث |x|≤R، له نصف قطر √(R²−x²). ما الحجم التقريبي لشريحة رقيقة سمكها Δx؟",
+      "answer": "π(R²−x²)Δx",
+      "steps": [
+        "مساحة المقطع الدائري A(x)=πρ².",
+        "بالتعويض A(x)=π(R²−x²).",
+        "حجم الشريحة الرقيقة ≈A(x)Δx=π(R²−x²)Δx."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "πR²Δx",
+        "πx²Δx"
+      ]
+    },
+    {
+      "id": "Q39c",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "برهان وتبرير",
+      "prompt": "أسطوانة نصف قطرها R وارتفاعها 2R أزيل منها مخروطان قاعدتاهما قاعدتا الأسطوانة ورأساهما عند مركزها. ما مساحة مقطع المادة المتبقية عند ارتفاع x عن المركز حيث |x|≤R؟",
+      "answer": "π(R²−x²)",
+      "steps": [
+        "مقطع الأسطوانة πR²",
+        "نصف قطر الفراغ |x| ومساحته πx²",
+        "اطرح المساحتين"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "π(R²+x²)",
+        "π(R−x)²"
+      ]
+    },
+    {
+      "id": "Q39d",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "برهان وتبرير",
+      "prompt": "اشرح لماذا يساوي حجم الكرة حجم الأسطوانة المفرغة في المقارنة السابقة.",
+      "answer": "مبدأ كافالييري: تساوي مساحتي المقاطع عند كل ارتفاع مع تساوي الارتفاع الكلي.",
+      "steps": [
+        "لكل x من −R إلى R المساحتان π(R²−x²)",
+        "الارتفاعان 2R",
+        "إذن يتساوى الحجمان"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39e",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "برهان وتبرير",
+      "prompt": "اشتق حجم الكرة من أسطوانة ارتفاعها 2R ناقص مخروطين ارتفاع كل منهما R.",
+      "answer": "4πR³/3",
+      "steps": [
+        "Vأسطوانة=2πR³",
+        "Vالمخروطين=2πR³/3",
+        "الفرق=4πR³/3"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "2πR³/3",
+        "2πR³"
+      ]
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "تماثل واستدلال",
+      "prompt": "صف مستويات تماثل الكرة المصمتة ومحاور دورانها.",
+      "answer": "كل مستوى يمر بالمركز؛ كل محور يمر بالمركز وأي زاوية دوران.",
+      "steps": [
+        "الكرة المصمتة نقاط تبعد عن O مسافة لا تتجاوز R.",
+        "الانعكاس في أي مستوى يمر بـ O يحفظ المسافة عن O.",
+        "الدوران بأي زاوية حول مستقيم يمر بـ O يحفظ المسافة أيضاً؛ كل هذه المستويات والمحاور تماثلات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "تماثل واستدلال",
+      "prompt": "صف تماثل نصف كرة مغلق قاعدته أفقية.",
+      "answer": "كل مستوى رأسي يضم محور نصف الكرة؛ أي دوران حول المحور العمودي.",
+      "steps": [
+        "نصف الكرة العلوي المغلق حول المحور الرأسي يحقق x²+y²+z²≤R² مع z≥0.",
+        "الانعكاس في أي مستوى رأسي يضم المحور يحفظ z والمسافة عن المركز.",
+        "الدوران بأي زاوية حول المحور الرأسي يحفظ الجسم والقاعدة؛ الانعكاس في القاعدة يبدل النصفين فلا يحفظه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "حساب وتحليل",
+      "prompt": "إذا ضرب نصف قطر كرة في 3، فما عامل تغير مساحة السطح والحجم؟",
+      "answer": "9؛ 27",
+      "steps": [
+        "S=4πr²؛ عند r′=3r تصبح S′=4π(3r)²=9S.",
+        "V=(4π/3)r³؛ عند r′=3r يصبح V′=(4π/3)(3r)³=27V.",
+        "عامل المساحة 9 وعامل الحجم 27."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "3؛ 9",
+        "27؛ 9"
+      ]
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "حساب وتحليل",
+      "prompt": "إذا قسم نصف قطر كرة على 4، فما عامل تغير مساحة السطح والحجم؟",
+      "answer": "1/16؛ 1/64",
+      "steps": [
+        "عامل الأطوال k=1/4.",
+        "S′=4π(r/4)²=S/16.",
+        "V′=(4π/3)(r/4)³=V/64؛ العاملان 1/16 و1/64."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "1/4؛ 1/16",
+        "1/64؛ 1/16"
+      ]
+    },
+    {
+      "id": "Q44a",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "تصميم ونمذجة",
+      "prompt": "اقترح ثلاثة أوعية مغلقة سعتها 216 سم³، أحدها أسطوانة، واكتب أبعادها.",
+      "answer": "مكعب 6 سم، صندوق 3×6×12 سم، أسطوانة r=3 سم وh=24/π سم.",
+      "steps": [
+        "6³=216",
+        "3×6×12=216",
+        "π×9×24/π=216"
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44b",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "تصميم ونمذجة",
+      "prompt": "قارن S/V للأوعية الثلاثة السابقة وحدد الأقل بين هذه التصاميم.",
+      "answer": "المكعب 1؛ الصندوق 7/6؛ الأسطوانة (18π+144)/216، وهي الأقل.",
+      "steps": [
+        "Sمكعب=216",
+        "Sصندوق=2(18+36+72)=252",
+        "Sأسطوانة=18π+144≈200.55",
+        "قسمة كل مساحة على 216؛ الأقل من هذه الثلاثة لا يعني أنه الأقل بين كل الأشكال."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "حساب وتحليل",
+      "prompt": "مكعب طول ضلعه 8 سم داخل كرة تمس رؤوسه الثمانية. أوجد حجم الكرة بدلالة π.",
+      "answer": "256√3π سم³",
+      "steps": [
+        "قطر الكرة قطر المكعب الفراغي=8√3",
+        "r=4√3",
+        "V=4π(4√3)³/3=256√3π"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "64√3π سم³",
+        "256π سم³"
+      ]
+    },
+    {
+      "id": "Q46",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "حساب وتحليل",
+      "prompt": "هل يمكن إنشاء مخروط نصف قطره R وحجمه يساوي حجم كرة نصف قطرها R؟ برر.",
+      "answer": "نعم، بارتفاع 4R.",
+      "steps": [
+        "V الكرة=(4π/3)R³ وV المخروط=πR²h/3.",
+        "للتساوي πR²h/3=4πR³/3.",
+        "بقسمة الطرفين على πR²/3 حيث R>0 نحصل على h=4R؛ نعم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "لا يمكن",
+        "نعم، بارتفاع 2R"
+      ]
+    },
+    {
+      "id": "Q47",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "إنشاء هندسي",
+      "prompt": "ارسم دائرتين كبريين على كرة ودائرتين غير كبريين، ووضح الفرق.",
+      "answer": "الكبريان تقعان في مستويين يمران بالمركز؛ الأخريان في مستويين قاطعين لا يمران به.",
+      "steps": [
+        "ارسم كرة مركزها O ونصف قطرها R؛ اختر مستويين مختلفين يمران بـ O.",
+        "ارسم دائرتي تقاطعهما مع سطح الكرة؛ مركز كل منهما O ونصف قطرها R.",
+        "اختر مستويين قاطعين على بعدين a,b من O مع 0<a,b<R؛ نصفي قطريهما √(R²−a²) و√(R²−b²)، أصغر من R."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "حساب وتحليل",
+      "prompt": "قارن حجم كرة نصف قطرها R بحجم أسطوانة نصف قطرها R وارتفاعها 2R.",
+      "answer": "2:3",
+      "steps": [
+        "Vكرة=4πR³/3",
+        "Vأسطوانة=2πR³",
+        "النسبة=2/3"
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "1:3",
+        "3:2"
+      ]
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة، نصف قطره 4.5 م. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "190.9 م³",
+      "steps": [
+        "r=4.5",
+        "V=2πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 190.9 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "مراجعة جبرية: حل المتباينة 5z+3<15+9z.",
+      "answer": "z>−3",
+      "steps": [
+        "5z+3<15+9z.",
+        "نطرح 9z و3: −4z<12.",
+        "نقسم على −4 ونقلب إشارة المتباينة فنجد z>−3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "حساب وتحليل",
+      "prompt": "مساحة دائرة كبرى لكرة 48 م². أوجد مساحة سطح الكرة.",
+      "answer": "192 م²",
+      "steps": [
+        "مساحة الدائرة الكبرى A=πr²=48 م².",
+        "مساحة سطح الكرة S=4πr²=4A.",
+        "S=4×48=192 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "96 م²",
+        "2304 م²"
+      ]
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "مراجعة: كم نقطة من المنصف العمودي للقطعة AB تبعد عن A وB المسافة نفسها؟",
+      "answer": "جميع نقاطه",
+      "steps": [
+        "المنصف العمودي مستقيم عمودي على AB يمر بمنتصفها M.",
+        "لأي نقطة X عليه، المثلثان XMA وXMB قائمان ولهما XM مشترك وMA=MB.",
+        "إذن XA=XB؛ جميع نقاط المنصف العمودي تحقق الشرط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "هرم مربع ضلع قاعدته 6 م وارتفاعه 9 م. أوجد حجمه.",
+      "answer": "108 م³",
+      "steps": [
+        "مساحة القاعدة المربعة 6²=36 م².",
+        "V=Bh/3 عند h=9 م.",
+        "V=36×9/3=108 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "هرم قاعدته مثلث قائم ضلعاه 6 و10 سم وارتفاعه 9 سم. أوجد حجمه.",
+      "answer": "90 سم³",
+      "steps": [
+        "مساحة المثلث القائم 6×10/2=30 سم².",
+        "V=Bh/3؛ الارتفاع 9 سم.",
+        "V=30×9/3=90 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "هرم قاعدته مستطيل 12×7 م وارتفاعه 8 م. أوجد حجمه.",
+      "answer": "224 م³",
+      "steps": [
+        "مساحة القاعدة المستطيلة 12×7=84 م².",
+        "V=Bh/3؛ الارتفاع العمودي 8 م.",
+        "V=84×8/3=224 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q56",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "خزان يضم 12 حجرة أسطوانية قطر كل منها 6 م وارتفاعها 10 م. احسب الحجم الكلي.",
+      "answer": "1080π م³",
+      "steps": [
+        "نصف قطر كل حجرة 6/2=3 م.",
+        "حجم حجرة واحدة π×3²×10=90π م³.",
+        "حجم الحجرات الاثنتي عشرة 12×90π=1080π م³."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "وتران يتقاطعان داخل دائرة، القوسان المقابلان لزاويتين متقابلتين 50° و90°. أوجد الزاوية.",
+      "answer": "70°",
+      "steps": [
+        "قياس زاوية وترين متقاطعين داخل دائرة نصف مجموع القوسين المقابلين لها ولزاويتها الرأسية.",
+        "المجموع 50°+90°=140°.",
+        "قياس الزاوية 140°/2=70°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "زاويتان متجاورتان ناتجتان عن وترين، إحداهما تقابل قوسين 40° و60°. أوجد الزاوية الأخرى.",
+      "answer": "130°",
+      "steps": [
+        "الزاوية الأولى نصف مجموع القوسين: (40°+60°)/2=50°.",
+        "الزاويتان المتجاورتان الناتجتان عن مستقيمين متقاطعين متكاملتان.",
+        "الزاوية الأخرى 180°−50°=130°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "زاوية بين مماس ووتر تقابل قوساً قياسه 110°. ما قياسها؟",
+      "answer": "55°",
+      "steps": [
+        "زاوية المماس مع الوتر تساوي نصف قياس القوس المقابل.",
+        "القوس المقابل قياسه 110°.",
+        "قياس الزاوية 110°/2=55°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "هرم ثلاثي قاعدته في المستوى P. كم مستوى مختلفاً يحد الهرم؟",
+      "answer": "4",
+      "steps": [
+        "قاعدة الهرم الثلاثي مثلث يقع في المستوى P.",
+        "لكل ضلع من القاعدة وجه مثلث جانبي يمر بالرأس؛ هذه ثلاثة مستويات مختلفة.",
+        "مع مستوى القاعدة يكون المجموع 3+1=4 مستويات."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "النقط A=(0,0,0)، B=(1,1,1)، C=(2,2,2)، D=(0,1,0). سمّ ثلاث نقاط على استقامة واحدة.",
+      "answer": "A,B,C",
+      "steps": [
+        "متجه AB=(1,1,1).",
+        "متجه AC=(2,2,2)=2AB.",
+        "إذن A,B,C على مستقيم واحد؛ B منتصف AC."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "النقاط A=(0,0,0)، B=(2,0,0)، C=(0,2,0)، D=(1,1,1). هل تقع في مستوى واحد؟",
+      "answer": "لا",
+      "steps": [
+        "A,B,C غير مستقيمة، وإحداثي z لكل منها صفر.",
+        "لذلك تحدد المستوى z=0 تحديداً وحيداً.",
+        "إحداثي z للنقطة D يساوي 1؛ D ليست في المستوى، فالرباعية غير مستوية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "topic": "مراجعة تراكمية",
+      "prompt": "المستقيم AB يمر بـ (0,0,0) و(2,0,0)، والمستقيم EF يمر بـ (1,−1,0) و(1,1,0). أين يتقاطعان؟",
+      "answer": "(1,0,0)",
+      "steps": [
+        "المستقيم AB يوصف بـ (t,0,0).",
+        "المستقيم EF يوصف بـ (1,s,0).",
+        "بمساواة الإحداثيات نجد t=1 وs=0؛ نقطة التقاطع (1,0,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "LAB1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "topic": "مختبر المحل الهندسي",
+      "prompt": "أنشئ نموذج محل النقاط في الفراغ على بعد 4 وحدات من قطعة مستقيمة طولها 18 وحدة.",
+      "answer": "أسطوانة نصف قطرها 4 وطولها 18، ونصفا كرة عند الطرفين.",
+      "steps": [
+        "مثّل القطعة على محور طوله 18؛ عند الإسقاط العمودي داخل القطعة تكون المسافة إلى القطعة هي البعد عن المحور.",
+        "ثبات هذه المسافة عند 4 يعطي الغلاف الجانبي لأسطوانة نصف قطرها 4 وطولها 18.",
+        "خارج نطاق الإسقاط الداخلي تكون أقرب نقطة أحد الطرفين؛ ارسم نصف كرة نصف قطرها 4 عند كل طرف."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "topic": "مختبر المحل الهندسي",
+      "prompt": "صف وارسم محل النقاط على بعد 6 وحدات من قطعة طولها 20.",
+      "answer": "غلاف كبسولي: أسطوانة r=6,h=20 ونصفا كرة r=6.",
+      "steps": [
+        "المسافة المطلوبة 6 من كل موضع إلى أقرب نقطة على القطعة طولها 20.",
+        "عند وقوع الإسقاط العمودي على القطعة نحصل على سطح أسطواني r=6,h=20.",
+        "عند كل طرف يمتد نصف سطح كرة نصف قطرها 6؛ ارسم الغلاف الكبسولي الناتج."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L2",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "topic": "مختبر المحل الهندسي",
+      "prompt": "ما الأجسام المكونة لغلاف نقاط الفراغ على بعد ثابت موجب من قطعة مستقيمة طولها موجب؟",
+      "answer": "أسطوانة ونصفا كرة",
+      "steps": [
+        "ليكن طول القطعة L>0 والمسافة الثابتة r>0.",
+        "داخل نطاق الإسقاط على القطعة تعطي المسافة r غلاف أسطوانة طولها L ونصف قطرها r.",
+        "عند الطرفين تعطي المسافة إلى أقرب طرف نصفي كرة نصف قطرهما r؛ الأجزاء أسطوانة ونصفا كرة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "أسطوانة ومخروطان",
+        "كرة واحدة"
+      ]
+    },
+    {
+      "id": "L3",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "topic": "مختبر المحل الهندسي",
+      "prompt": "في غلاف نقاط الفراغ على بعد 6 وحدات من قطعة مستقيمة طولها 20، ما نصف قطر وقطر كل نصف كرة عند الطرفين؟",
+      "answer": "6؛ 12",
+      "steps": [
+        "المسافة من كل نقطة في الجزء الكروي إلى طرف القطعة 6 وحدات.",
+        "لذلك نصف قطر كل نصف كرة r=6.",
+        "القطر d=2r=12 وحدة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "12؛ 24",
+        "3؛ 6"
+      ]
+    },
+    {
+      "id": "L4",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "topic": "مختبر المحل الهندسي",
+      "prompt": "في غلاف نقاط الفراغ على بعد 6 وحدات من قطعة مستقيمة طولها 20، ما قطر الجزء الأسطواني وطوله؟",
+      "answer": "12؛ 20",
+      "steps": [
+        "غلاف الجزء الأسطواني يبعد عن محور القطعة 6 وحدات؛ r=6.",
+        "القطر d=2r=12 وحدة.",
+        "طول الجزء الأسطواني يساوي طول القطعة نفسها، أي 20 وحدة."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "6؛ 20",
+        "12؛ 32"
+      ]
+    },
+    {
+      "id": "LAB2",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "topic": "مختبر المحل الهندسي",
+      "prompt": "ارسم كرتين متطابقتين نصف قطرهما 5 ومسافة مركزيهما 6، ومثّل نقاط تقاطع السطحين.",
+      "answer": "دائرة في المستوى المنصف العمودي بين المركزين، نصف قطرها 4.",
+      "steps": [
+        "حدد المركزين على مستقيم تفصل بينهما 6 وحدات وارسم كرتين نصف قطر كل منهما 5.",
+        "نقاط التقاطع متساوية البعد عن المركزين فتقع في المستوى المنصف العمودي، على بعد 3 من كل مركز.",
+        "نصف قطر دائرة التقاطع √(5²−3²)=4؛ ارسم الدائرة في هذا المستوى."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L5",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "topic": "مختبر المحل الهندسي",
+      "prompt": "ما شكل تقاطع السطحين الكرويين المتطابقين المتداخلين؟",
+      "answer": "دائرة",
+      "steps": [
+        "أي نقطة من التقاطع تبعد المسافة نفسها عن مركزي الكرتين المتطابقتين.",
+        "لذلك تقع في المستوى المنصف العمودي للقطعة الواصلة بين المركزين.",
+        "تقاطع ذلك المستوى القاطع مع سطح كرة هو دائرة؛ وهذا في حالة التداخل غير المماس ومع مركزين مختلفين."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "كرة",
+        "خط مستقيم"
+      ]
+    },
+    {
+      "id": "L6",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "topic": "مختبر المحل الهندسي",
+      "prompt": "هل دائرة التقاطع مستوية أم أنها سطح كروي كامل؟ برر.",
+      "answer": "دائرة مستوية تقع في المستوى المنصف العمودي.",
+      "steps": [
+        "شرط تساوي البعد عن المركزين المختلفين يحدد المستوى المنصف العمودي بينهما.",
+        "شرط البعد الثابت عن أحد المركزين يقيد النقاط بسطح كرة.",
+        "اجتماع الشرطين في حالة التداخل يعطي دائرة داخل المستوى وليست سطحاً كروياً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "L7",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "topic": "مختبر المحل الهندسي",
+      "prompt": "صف محل نقاط سطحين كرويين متطابقين r=10 والمسافة بين مركزيهما 12.",
+      "answer": "دائرة نصف قطرها 8 في المستوى المنصف العمودي",
+      "steps": [
+        "المستوى المنصف العمودي يبعد 12/2=6 عن كل مركز.",
+        "في المقطع القائم: ρ²+6²=10².",
+        "ρ=√(100−36)=8؛ المحل دائرة نصف قطرها 8 في المستوى المنصف."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "دائرة نصف قطرها 10",
+        "كرة نصف قطرها 8"
+      ]
+    },
+    {
+      "id": "L8",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "topic": "مختبر المحل الهندسي",
+      "prompt": "انطلقت جسيمات ضوئية من نقطة على ارتفاع 300 م وسلك كل جسيم مسافة 80 م في اتجاه مختلف. صف محل نهاياتها في النموذج الهندسي.",
+      "answer": "سطح كرة نصف قطرها 80 م ومركزها نقطة الانطلاق.",
+      "steps": [
+        "نقطة الانطلاق مركز ثابت ارتفاعه 300 م.",
+        "كل جسيم ينتهي عند مسافة 80 م من المركز، بغض النظر عن اتجاه مساره المستقيم في النموذج.",
+        "مجموعة نقاط تبعد مسافة 80 م من مركز ثابت هي سطح كرة نصف قطرها 80 م."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "قرص نصف قطره 80 م",
+        "أسطوانة ارتفاعها 80 م"
+      ]
+    },
+    {
+      "id": "R6",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة نصف قطرها 9 سم. أوجد المساحة والحجم بدلالة π.",
+      "answer": "324π سم²؛ 972π سم³",
+      "steps": [
+        "S=4πr²=4π×9²=324π سم².",
+        "V=(4π/3)r³=(4π/3)×729.",
+        "V=972π سم³، مع بقاء S=324π سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l04.surface_pi_coefficient",
+        "uae.g10.general.u15.l04.volume_pi_coefficient",
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "81π سم²؛ 972π سم³",
+        "324π سم²؛ 243π سم³"
+      ]
+    },
+    {
+      "id": "R26",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة مغلق، قطره 16 سم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "603.2 سم²",
+      "steps": [
+        "r=d/2=8",
+        "S=3πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 603.2 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.hemisphere_total_surface_pi_coefficient"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R27",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، نصف قطره 8 م. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "804.2 م²",
+      "steps": [
+        "r=8",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 804.2 م²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g10.general.u15.l04.surface_pi_coefficient",
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R28",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة، محيط دائرته الكبرى 18π م. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "1526.8 م³",
+      "steps": [
+        "r=C/(2π)=9",
+        "V=2πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 1526.8 م³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R29",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، مساحة دائرته الكبرى 36π سم². احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "904.8 سم³",
+      "steps": [
+        "r=√(A/π)=6",
+        "V=4πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 904.8 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "R30",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة، قطره 8 سم. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "134.0 سم³",
+      "steps": [
+        "r=d/2=4",
+        "V=2πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 134.0 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T9",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "topic": "حساب وتحليل",
+      "prompt": "نموذج كروي نصف قطره 6000 كم. أوجد المساحة والحجم بدلالة π.",
+      "answer": "144000000π كم²؛ 288000000000π كم³",
+      "steps": [
+        "S=4π×6000²=144000000π كم².",
+        "6000³=216000000000 كم³.",
+        "V=(4π/3)×216000000000=288000000000π كم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice",
+        "uae.g10.general.u15.l04.surface_pi_coefficient",
+        "uae.g10.general.u15.l04.volume_pi_coefficient"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "36000000π كم²؛ 288000000000π كم³",
+        "144000000π كم²؛ 864000000000π كم³"
+      ]
+    },
+    {
+      "id": "T10",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، محيط دائرته الكبرى 28 سم. احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "370.7 سم³",
+      "steps": [
+        "r=28/(2π)",
+        "V=4πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 370.7 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement",
+        "uae.g10.general.u15.l04.radius_from_great_circle"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "T18",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "topic": "حساب وتحليل",
+      "prompt": "صهرت كرتان مصمتتان نصفا قطريهما 2 و6 سم في كرة واحدة دون فقد مادة. أوجد نصف قطرها لأقرب عُشر.",
+      "answer": "6.1 سم",
+      "steps": [
+        "حفظ المادة يعني مجموع حجمي الكرتين يساوي حجم الكرة الجديدة.",
+        "(4π/3)r³=(4π/3)(2³+6³)، إذن r³=8+216=224.",
+        "r=∛224≈6.0732 سم؛ لأقرب عُشر 6.1 سم."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "LESSON",
+      "options": [
+        "8.0 سم",
+        "4.0 سم"
+      ]
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "topic": "حساب وتحليل",
+      "prompt": "كرة، قطره 12 سم. احسب مساحة السطح الكلية لأقرب جزء من عشرة.",
+      "answer": "452.4 سم²",
+      "steps": [
+        "r=d/2=6",
+        "S=4πr²",
+        "عوّض دون تقريب وسيط؛ الناتج 452.4 سم²."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "topic": "حساب وتحليل",
+      "prompt": "نصف كرة، مساحة دائرته الكبرى 16π سم². احسب الحجم لأقرب جزء من عشرة.",
+      "answer": "134.0 سم³",
+      "steps": [
+        "r=√(A/π)=4",
+        "V=2πr³/3",
+        "عوّض دون تقريب وسيط؛ الناتج 134.0 سم³."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.source_measurement"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": null
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "topic": "حساب وتحليل",
+      "prompt": "تضاعف نصف قطر نموذج كروي. كم مرة تصبح مساحته وحجمه؟",
+      "answer": "4؛ 8",
+      "steps": [
+        "عامل تغيير نصف القطر k=2.",
+        "S′/S=k²=2²=4.",
+        "V′/V=k³=2³=8."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u12.l06.sphere_context_choice"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "2؛ 4",
+        "8؛ 4"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "T1",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "item": "E1",
+      "group": "E1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "item": "E2c",
+      "group": "E2c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "item": "G2C",
+      "group": "G2C",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "item": "E3a",
+      "group": "E3a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 128,
+      "printedPage": 115,
+      "item": "E3b",
+      "group": "E3b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 128,
+      "printedPage": 115,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 128,
+      "printedPage": 115,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 128,
+      "printedPage": 115,
+      "item": "E4",
+      "group": "E4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 128,
+      "printedPage": 115,
+      "item": "G4",
+      "group": "G4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 129,
+      "printedPage": 116,
+      "item": "Q25",
+      "group": "Q25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q31a",
+      "group": "Q31a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q31b",
+      "group": "Q31b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 130,
+      "printedPage": 117,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q39a",
+      "group": "Q39a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q39b",
+      "group": "Q39b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q39c",
+      "group": "Q39c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q39d",
+      "group": "Q39d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q39e",
+      "group": "Q39e",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q44a",
+      "group": "Q44a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q44b",
+      "group": "Q44b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q46",
+      "group": "Q46",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q47",
+      "group": "Q47",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q56",
+      "group": "Q56",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 132,
+      "printedPage": 119,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "item": "LAB1",
+      "group": "LAB1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "item": "L1",
+      "group": "L1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "item": "L2",
+      "group": "L2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "item": "L3",
+      "group": "L3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "item": "L4",
+      "group": "L4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "item": "LAB2",
+      "group": "LAB2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "item": "L5",
+      "group": "L5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "item": "L6",
+      "group": "L6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "item": "L7",
+      "group": "L7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 133,
+      "printedPage": 120,
+      "item": "L8",
+      "group": "L8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "item": "R6",
+      "group": "R6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "item": "R26",
+      "group": "R26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "item": "R27",
+      "group": "R27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "item": "R28",
+      "group": "R28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "item": "R29",
+      "group": "R29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 150,
+      "printedPage": 137,
+      "item": "R30",
+      "group": "R30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "item": "T9",
+      "group": "T9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "item": "T10",
+      "group": "T10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 152,
+      "printedPage": 139,
+      "item": "T18",
+      "group": "T18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 126,
+      "printedPage": 113,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 127,
+      "printedPage": 114,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": "T1",
+      "physicalPage": 131,
+      "printedPage": 118,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E1 — مقطع محوري",
+      "expected": "كرة؛ نصف قطره 5 سم. الخط من المركز إلى الحافة نصف قطر. الرسم تخطيطي بوحدات نسبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "G1B — مقطع محوري",
+      "expected": "كرة؛ قطره 18 م. الخط من المركز إلى الحافة نصف قطر. الرسم تخطيطي بوحدات نسبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "E2a — مقطع محوري",
+      "expected": "نصف كرة مغلق؛ نصف قطره 3.4 سم. الخط من المركز إلى الحافة نصف قطر. الرسم تخطيطي بوحدات نسبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "E3a — مقطع محوري",
+      "expected": "نصف كرة؛ نصف قطره 9 م. الخط من المركز إلى الحافة نصف قطر. الرسم تخطيطي بوحدات نسبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "Q1 — مقطع محوري",
+      "expected": "كرة؛ نصف قطره 7 م. الخط من المركز إلى الحافة نصف قطر. الرسم تخطيطي بوحدات نسبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "Q2 — مقطع محوري",
+      "expected": "نصف كرة مغلق؛ قطره 12 سم. الخط من المركز إلى الحافة نصف قطر. الرسم تخطيطي بوحدات نسبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "Q11 — مقطع محوري",
+      "expected": "كرة؛ قطره 10 سم. الخط من المركز إلى الحافة نصف قطر. الرسم تخطيطي بوحدات نسبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "Q12 — مقطع محوري",
+      "expected": "نصف كرة مغلق؛ نصف قطره 4.2 مم. الخط من المركز إلى الحافة نصف قطر. الرسم تخطيطي بوحدات نسبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "Q18 — مقطع محوري",
+      "expected": "نصف كرة؛ نصف قطره 4 م. الخط من المركز إلى الحافة نصف قطر. الرسم تخطيطي بوحدات نسبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "Q19 — مقطع محوري",
+      "expected": "كرة؛ قطره 4 سم. الخط من المركز إلى الحافة نصف قطر. الرسم تخطيطي بوحدات نسبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "Q29 — أسطوانة وقبة",
+      "expected": "مقطع محوري للجزء الأسطواني 3 سم نصف القطر و7 سم الارتفاع، والقبة نصف كرة. القاعدة المشتركة ليست سطحاً خارجياً.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "Q30 — تجويف نصف كروي",
+      "expected": "مقطع محوري لصندوق عرضه 12 وارتفاعه 15 وتجويف نصف كروي نصف قطره 5؛ سطح التجويف الداخلي محسوب في المساحة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "Q31 — مخروط ونصف كرة",
+      "expected": "المقطع المحوري لمخروط ارتفاعه 12 ونصف كرة نصف قطرها 5، الالتحام عند القاعدة المشتركة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "Q33–37 — قطر ووتر ومماس ودائرة كبرى",
+      "expected": "مقطع مرجعي؛ O المركز، A=(-5,0)، B=(5,0)، C=(-3,4)، D=(3,4)، ℓ مستقيم x=-5؛ الدائرة Γ دائرة المقطع المركزي.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "Q39 — مقطع عند ارتفاع x",
+      "expected": "مقطع في كرة نصف قطرها 5؛ عند ارتفاع 3 يبلغ نصف قطر القرص 4. المثلث يوضح علاقة ρ²+x²=R².",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q49 — مقطع محوري",
+      "expected": "نصف كرة؛ نصف قطره 4.5 م. الخط من المركز إلى الحافة نصف قطر. الرسم تخطيطي بوحدات نسبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "LAB1 — مقطع الغلاف الكبسولي",
+      "expected": "قطعة طولها 20 ونصف قطر الغلاف 6؛ نصفا دائرة عند طرفي المقطع وتمثلان نصفي الكرة.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "LAB2 — مقطع كرتين متقاطعتين",
+      "expected": "مقطع في الكرتين r=5، مركزاهما عند x=−3 و3؛ وتر التقاطع في هذا المقطع قطر دائرة التقاطع ونصف قطرها 4.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-079-T1-125-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 125,
+        "printedPage": 112
+      },
+      "expectedMathematics": "مفردات الكرة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-079-T1-126-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 126,
+        "printedPage": 113
+      },
+      "expectedMathematics": "الدائرة الكبرى والقطبان",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-079-T1-125-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 125,
+        "printedPage": 112
+      },
+      "expectedMathematics": "مساحة سطح الكرة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-079-T1-126-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 126,
+        "printedPage": 113
+      },
+      "expectedMathematics": "نصف الكرة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-079-T1-127-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 127,
+        "printedPage": 114
+      },
+      "expectedMathematics": "حجم الكرة ونصفها",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-079-T1-128-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 128,
+        "printedPage": 115
+      },
+      "expectedMathematics": "المجهول والمجسمات المركبة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-079-T1-131-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 131,
+        "printedPage": 118
+      },
+      "expectedMathematics": "تغير الأبعاد والمقاطع",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-079-T1-133-CONCEPT-C8",
+      "sourceLocation": {
+        "book": "T1",
+        "sourcePdfSha256": "105c15506141efea05be15b18f0303a13c7870acf37f36e99eeed95636af9dcb",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/التطبيقي 01.pdf",
+        "selectedSourceEdition": "2025–2026",
+        "physicalPage": 133,
+        "printedPage": 120
+      },
+      "expectedMathematics": "المحل الهندسي في الفراغ",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/7"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "—",
+      "applied": "T1:2-6 (ص PDF 125)"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index T1 PDF125, direct visual review PDF125–133."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate body start in verified index for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "T1"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "Teacher guide unavailable in prior source inventory; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u12-l06-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "37d8e80bcb66aa91fe53a3c054551189c52192480778f6ff7ee65b993dd91e19",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  },
+  "stageDSubstantiveDerivationRepair": {
+    "lessonOrdinal": 79,
+    "parent": "d5bd55ea35d85c4a93f9c23a70b78e3ab83b3442",
+    "patchSha": "43cea125cf84dcebe8f2ffcece9a4294b38ca27c",
+    "applied": [
+      "G4",
+      "Q9",
+      "Q28",
+      "Q29",
+      "Q31b",
+      "Q33",
+      "Q34",
+      "Q35",
+      "Q36",
+      "Q37",
+      "Q38",
+      "Q39a",
+      "Q39b",
+      "Q40",
+      "Q41",
+      "Q42",
+      "Q43",
+      "Q46",
+      "Q47",
+      "Q50",
+      "Q51",
+      "Q52",
+      "Q53",
+      "Q54",
+      "Q55",
+      "Q56",
+      "Q57",
+      "Q58",
+      "Q59",
+      "Q60",
+      "Q61",
+      "Q62",
+      "Q63",
+      "LAB1",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "LAB2",
+      "L5",
+      "L6",
+      "L7",
+      "L8",
+      "R6",
+      "T9",
+      "T18",
+      "COOLDOWN-3"
+    ],
+    "beforeResultMarkers": 0,
+    "beforeShortExamples": 47,
+    "remainingResultMarkers": 0,
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "12c7c10aab5f1813ffca5914e370fd99523868706d0fbbef6721f8c90b546e54",
+    "newCanonicalBodySha256": "37d8e80bcb66aa91fe53a3c054551189c52192480778f6ff7ee65b993dd91e19",
+    "hashDefinition": "nativeBytes",
+    "runtime": "NOT_RUN"
+  }
+}

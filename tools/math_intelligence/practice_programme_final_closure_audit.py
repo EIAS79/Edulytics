@@ -83,6 +83,44 @@ def status_counter(rows: list[dict[str, Any]]) -> dict[str, int]:
     return dict(sorted(counter.items()))
 
 
+def g11_renderer_cases(switch_body: str, renderer: str, sources: dict[str, str]) -> set[str]:
+    """Resolve exact family labels in both partial switches used by the SVG renderer."""
+    dispatch = ('_ when family.StartsWith("uae.g11.unified.", StringComparison.Ordinal)'
+                ' => UaeG11Visual(family, parameters),')
+    graph = sources.get("UaeG11Unit3SystemsQuestions.PracticeVisuals.cs", "")
+    geometry = sources.get("UaeG11Unit3SystemsQuestions.GeometryPracticeVisuals.cs", "")
+    if (dispatch not in switch_body
+            or "UaeG11PracticeVisualData.Describe(family,values)" not in renderer
+            or "UaeG11Unit3SystemsQuestions.DescribePracticeVisual(family, parameters)" not in graph
+            or "DescribeGeometryPracticeVisual(family,parameters)" not in graph
+            or not all(f"return UaeG11{kind}Visual(spec);" in renderer
+                       for kind in ("Diagram", "Circle", "Graph"))):
+        return set()
+
+    constants: dict[str, str] = {}
+    binding = r'\b(\w+)\s*=\s*(?:(\w+)\s*\+\s*)?"([a-z0-9_.]+)"'
+    for source in sources.values():
+        for declaration in re.findall(r'\bconst\s+string\s+([^;]+);', source):
+            for name, prefix, suffix in re.findall(binding, declaration):
+                if not prefix or prefix in constants:
+                    constants[name] = constants.get(prefix, "") + suffix
+
+    result: set[str] = set()
+    for source, param in ((graph, "family"), (geometry, "f")):
+        switch = re.search(r"switch\s*\(" + param + r"\)\s*\{", source)
+        if not switch:
+            return set()
+        for case in re.findall(r'^\s*case\s+([^:\n]+):', source[switch.end():], re.M):
+            match = re.fullmatch(r'(\w+)\s*\+\s*"([a-z0-9_]+)"', case)
+            if match and match[1] in constants:
+                result.add(constants[match[1]] + match[2])
+            elif case in constants:
+                result.add(constants[case])
+            elif re.fullmatch(r'"uae\.g11\.unified\.[a-z0-9_.]+"', case):
+                result.add(case[1:-1])
+    return result
+
+
 def audit() -> dict[str, Any]:
     matrix = full_practice_completion_matrix.audit()
     rows = list(matrix.get("lessons") or [])
@@ -301,6 +339,18 @@ def audit() -> dict[str, Any]:
                 visual_blockers.append("G10 visual case dispatch could not be verified")
         else:
             visual_blockers.append("G10 specialized renderer is missing its exact main dispatch")
+
+    # The compiled PracticeVisualFamilyCoverageTests additionally exercise real SVG output.
+    if any(f.startswith("uae.g11.unified.") for f in visual_family_ids):
+        partial = VISUAL_RENDERER.with_name("PracticeMathVisualRenderer.UaeG11.cs")
+        services = ROOT / "src/Edulytics.Services/Mathematics"
+        sources = {p.name: p.read_text(encoding="utf-8-sig")
+                   for p in services.glob("UaeG11Unit3SystemsQuestions.*cs")}
+        rendered_families.update(g11_renderer_cases(
+            switch_match.group("body") if switch_match else "",
+            partial.read_text(encoding="utf-8-sig") if partial.is_file() else "",
+            sources,
+        ))
 
     missing_renderers = sorted(visual_family_ids - rendered_families)
     visual_blockers.extend(

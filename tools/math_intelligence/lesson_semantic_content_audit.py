@@ -275,16 +275,31 @@ def load_effective_snapshot() -> tuple[dict[str, dict[str, Any]], list[str]]:
     actual_g10 = {code for code in by_code if code.startswith(G10_PREFIX)}
     if actual_g10 != candidate_g10 or retired_g10 & set(by_code):
         errors.append("Effective learner snapshot G10 identities differ from the approved 148 General blueprint or contain retired identities.")
+    grade11_prefix = "PED:UAE-MOE-MATH:L11:"
+    grade11_unit_counts = (6, 10, 9, 7, 5, 4, 7, 7, 7, 5, 6, 8, 8, 6, 5, 9, 7, 6, 8)
+    expected_g11 = {f"{grade11_prefix}UNIFIED:{u:02}:{n:02}"
+                    for u, count in enumerate(grade11_unit_counts, 1)
+                    for n in range(1, count + 1)}
+    actual_g11 = {code for code in by_code if code.startswith(grade11_prefix)}
+    if actual_g11 != expected_g11:
+        errors.append("Effective snapshot G11 does not match the exact 130-lesson Unified Arabic index or contains retired IDs.")
+    for code in actual_g11:
+        row = by_code[code]
+        if (row.get("packCode") != "UAE-MOE-MATH" or row.get("academicLanguage") != "ar"
+                or [t.get("cultureCode") for t in (row.get("translations") or [])] != ["ar"]
+                or row.get("outcomeCodes") or row.get("officialReferenceCode")):
+            errors.append(f"Unexpected G11 language or formal source mapping: {code}")
     untouched_base = (set(by_code) - supplemental -
                       grade4_replacement - grade6_replacement -
                       grade7_replacement - grade8_replacement -
-                      grade9_first_party - actual_g10)
+                      grade9_first_party - actual_g10 - actual_g11)
     # Preserve the 5,009 pre-G9 embedded identities and make the new G9
     # owner-authored 82 an explicit independent scope. Do not treat these as
     # 82 additional old-programme lessons or certify third-party item parity.
     # The Grade9 source/structural, 80-digital/2-teacher and authenticated
     # release gates remain separate and mandatory.
-    if (len(by_code) != 5016 or any(code.startswith("PED:UAE-MOE-MATH:L11:") for code in by_code) or len(supplemental) != 73 or
+    if (len(by_code) != 5146 or len(by_code) - len(actual_g11) != 5016
+            or len(actual_g11) != 130 or len(supplemental) != 73 or
         len(grade4_replacement) != 132 or
         len(grade6_replacement) != 128 or
         len(grade7_replacement) != 78 or
@@ -295,14 +310,14 @@ def load_effective_snapshot() -> tuple[dict[str, dict[str, Any]], list[str]]:
             "132 approved UAE G4, 128 Arabic G6, 78 Arabic G7 General, "
             "76 Arabic G8 General, 73 independently certified G12, "
             "82 owner-authored Grade9 General Arabic lessons and 148 G10 General Arabic candidates, "
-            "totaling exactly 5,016; "
+            "plus 130 UAE G11 Unified Arabic candidates, totaling exactly 5,146 (5,016 pre-G11); "
             f"got {len(untouched_base)} unaffected, "
             f"{len(grade4_replacement)} G4, "
             f"{len(grade6_replacement)} G6, "
             f"{len(grade7_replacement)} G7, "
             f"{len(grade8_replacement)} G8, "
             f"{len(grade9_first_party)} G9, {len(actual_g10)} G10, "
-            f"{len(supplemental)} G12, {len(by_code)} total."
+            f"{len(actual_g11)} G11, {len(supplemental)} G12, {len(by_code)} total."
         )
 
     return by_code, errors
@@ -331,10 +346,14 @@ def audit() -> dict[str, Any]:
         owner_approved_g6_declared_practice,
         owner_approved_g7_declared_practice,
         owner_approved_g8_declared_practice,
+        owner_approved_g11_declared_practice,
     )
     approved_g6 = owner_approved_g6_declared_practice()
     approved_g7 = owner_approved_g7_declared_practice()
     approved_g8 = owner_approved_g8_declared_practice()
+    approved_g11 = owner_approved_g11_declared_practice()
+    if len(approved_g11) != 130:
+        blockers.append("G11 owner-approved exact Unified Arabic source and Practice scope not fully bound")
     if len(approved_g6) != 128:
         blockers.append("G6 owner approved semantic source/skill evidence does not cover 128 verified Arabic lessons")
     if len(approved_g7) != 78:
@@ -599,6 +618,29 @@ def audit() -> dict[str, Any]:
                     "contracts verified; the generic English signature does not "
                     "classify the Arabic text. This is NOT independent textbook "
                     "edition or third-party publisher item-parity certification."
+                )
+
+            # Apply the same source-scoped first-party disposition as G7 to
+            # the exact G11 Unified Arabic catalogue. Preserve the underlying
+            # semantic-signature finding and all independent content defects.
+            g11_owner_reviewed = bool(
+                lesson_code in approved_g11
+                and academic_language == "ar"
+                and effective_row is not None
+                and not has_english_translation
+                and worked and explanation and key_concepts and solutions
+                and normalize_space(effective_row.get("documentStatus")) == "Published"
+                and normalize_space(effective_row.get("reviewedBy"))
+                and normalize_space(effective_row.get("reviewEvidence"))
+                and normalize_space(effective_row.get("reviewMethod"))
+            )
+            if g11_owner_reviewed and status == "UNCLASSIFIED":
+                status = "PASS_OWNER_APPROVED_G11_ARABIC_WITH_SIGNATURE_WARNING"
+                findings.append(
+                    "Exact owner-approved first-party Arabic Grade11 scope and "
+                    "130 registered multi-skill Practice mappings checked; "
+                    "generic semantic signature does not classify Arabic text. "
+                    "Not independent textbook element-parity, runtime or release certification."
                 )
 
             reviewed_correction_target = bool(

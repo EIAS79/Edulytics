@@ -1,0 +1,48 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:03",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalGraphTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "four-family-contracts",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalGraphTests.cs",
+      "detail": "21 modes; correct/wrong values, slot length, malformed responses, invalid parameter and Arabic digits."
+    },
+    {
+      "id": "goldens",
+      "cases": [
+        {
+          "group": "AEX6",
+          "expected": "2,4"
+        },
+        {
+          "group": "AEX7",
+          "expected": "−3/2; reject 3"
+        },
+        {
+          "group": "A58",
+          "expected": "k=6, solution −2, reject 3"
+        },
+        {
+          "group": "A52",
+          "expected": "0≤a≤88; horizontal 0.7"
+        },
+        {
+          "group": "H44",
+          "expected": "hole (−5,−9)"
+        },
+        {
+          "group": "COOLDOWN",
+          "expected": "x=2,y=4 asymptotes; hole (2,1) for second expression"
+        }
+      ]
+    },
+    {
+      "id": "native-visual-and-practice",
+      "detail": "Check actual source graph functions, branch separation, asymptote and hole rendering, intercepts, limits, exact solutions and Arabic RTL; Stage D pending."
+    }
+  ],
+  "remaining": []
+}

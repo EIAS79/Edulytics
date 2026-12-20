@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:05",
+  "status": "STAGE_C_AUTHORED_FOR_VISIBLE_SOURCE; RUNTIME_UNVERIFIED",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u03.l05.matrix_dimensions",
+    "uae.g11.unified.u03.l05.matrix_entry",
+    "uae.g11.unified.u03.l05.matrix_type",
+    "uae.g11.unified.u03.l05.matrix_equality",
+    "uae.g11.unified.u03.l05.matrix_equality_variables",
+    "uae.g11.unified.u03.l05.matrix_data_order",
+    "uae.g11.unified.u03.l05.matrix_totals",
+    "uae.g11.unified.u03.l05.matrix_weighted_revenue",
+    "uae.g11.unified.u03.l05.matrix_table_comparison"
+  ],
+  "verification": {
+    "matrix_dimensions": "Actual rectangular row/column counts",
+    "matrix_entry": "Exact indexed entry in source matrix",
+    "matrix_type": "Independent shape and zero-entry flags; simultaneous categories allowed",
+    "matrix_equality": "Compare dimensions and every corresponding element",
+    "matrix_equality_variables": "Exact substitution into every corresponding-entry equation; unique diagonal or invertible coupled system",
+    "matrix_data_order": "Each submitted row must equal an unused source record; verify original order or descending key",
+    "matrix_totals": "Independent nested summation of rows, columns and grand total",
+    "matrix_weighted_revenue": "Exact sum of quantity times corresponding price for each row and grand total",
+    "matrix_table_comparison": "Evaluate every original statement and accept unique false index"
+  },
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedMatrixFundamentalsTests.cs",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-targeted-test-fixtures.json"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "remaining": [
+    "SOURCE_UNAVAILABLE: exact Q7/Q8 bodies; known example 1 skills covered; Stage D source review retained."
+  ],
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u03-l05-ar.rich-lesson-v2.json",
+  "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-source-elements.json",
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-021-teacher-rubric.json",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_dimensions",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Actual rectangular row/column counts",
+      "sourceItems": [
+        "INTRO",
+        "EX1",
+        "G1A",
+        "G1B",
+        "Q1",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6",
+        "Q16",
+        "COOLDOWN"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_entry",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact indexed entry in source matrix",
+      "sourceItems": [
+        "INTRO",
+        "EX1",
+        "Q2",
+        "Q16",
+        "COOLDOWN"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_type",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent shape and zero-entry flags; simultaneous categories allowed",
+      "sourceItems": [
+        "TYPES",
+        "Q9"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_equality",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Compare dimensions and every corresponding element",
+      "sourceItems": [
+        "EX2A",
+        "EX2B"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_equality_variables",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact substitution into every corresponding-entry equation; unique diagonal or invertible coupled system",
+      "sourceItems": [
+        "G2",
+        "Q12",
+        "Q17",
+        "Q18",
+        "Q19",
+        "Q20",
+        "Q21",
+        "Q22",
+        "COOLDOWN"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_data_order",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Each submitted row must equal an unused source record; verify original order or descending key",
+      "sourceItems": [
+        "EX1",
+        "EX3",
+        "Q10",
+        "Q13",
+        "Q14",
+        "Q15",
+        "Q16",
+        "Q24-ACTIVITY"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_totals",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Independent nested summation of rows, columns and grand total",
+      "sourceItems": [
+        "EX3",
+        "Q10",
+        "Q24-ACTIVITY",
+        "COOLDOWN"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_weighted_revenue",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Exact sum of quantity times corresponding price for each row and grand total",
+      "sourceItems": [
+        "Q11"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_table_comparison",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "independentVerifier": "Evaluate every original statement and accept unique false index",
+      "sourceItems": [
+        "Q23"
+      ]
+    }
+  ],
+  "remainingGaps": [
+    {
+      "sourceElementId": "G11-021-T2-Q7-UNAVAILABLE",
+      "status": "SOURCE_UNAVAILABLE",
+      "reason": "PDF178 visibly jumps from Q6 to Q9; PDF179 homework schedule references Q7–8. Exact task bodies not printed in selected source; no inferred replacement.",
+      "nextAction": "Retain in source ledger; Stage D review exact source reconciliation if complete bodies become available; no measured full parity.",
+      "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
+      "nonBlockingForVisibleContentAuthoring": true
+    },
+    {
+      "sourceElementId": "G11-021-T2-Q8-UNAVAILABLE",
+      "status": "SOURCE_UNAVAILABLE",
+      "reason": "PDF178 visibly jumps from Q6 to Q9; PDF179 homework schedule references Q7–8. Exact task bodies not printed in selected source; no inferred replacement.",
+      "nextAction": "Retain in source ledger; Stage D review exact source reconciliation if complete bodies become available; no measured full parity.",
+      "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
+      "nonBlockingForVisibleContentAuthoring": true
+    }
+  ],
+  "sourceOmissionDisposition": {
+    "classification": "CORROBORATED_PRINTED_SOURCE_OMISSION",
+    "status": "SOURCE_UNAVAILABLE",
+    "supplementarySource": {
+      "file": "UAE_G11_General_StudentBook_Vol1_2025-2026.pdf",
+      "pathway": "General",
+      "edition": "2025–2026",
+      "pages": 529,
+      "sha256": "c9388e41b3bfbc054b21b2f7a6369b6d319ce3d0efbffdc87574945553f109",
+      "lesson": "7-5",
+      "physicalPages": [
+        483,
+        486,
+        487
+      ],
+      "printedPages": [
+        472,
+        475,
+        476
+      ]
+    },
+    "observations": [
+      "Both Arabic editions visibly omit exercise bodies 7 and 8 between identical Q3–6 and Q9; both homework tables still refer to example 1.",
+      "Example 1 is matrix data organization; existing source-scoped matrix_data_order, matrix_dimensions and matrix_entry contracts already cover the demonstrated skills. No additional distinct skill was established."
+    ],
+    "disposition": "Authoring can continue for visible source and evidenced skills; retain both unavailable references in denominator and defer exact source reconciliation. Do not claim recovered question bodies or 100% parity.",
+    "ownerInstruction": "كمل",
+    "interpretation": "Continuation requested in direct response to the stated source-omission decision; interpreted as permission to proceed with documented omission, not as explicit confirmation of exact source parity or official deletion.",
+    "officialDeletionVerified": false,
+    "sourceDenominatorVerified": false,
+    "sourceParityPercent": null,
+    "nonBlockingForVisibleContentAuthoring": true,
+    "stageDReviewRequired": true,
+    "approvedSourceSnapshotUnchanged": true
+  }
+}

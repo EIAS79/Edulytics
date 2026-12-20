@@ -1,0 +1,19 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:02",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialDivisionTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "new-family-routing",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialDivisionTests.cs",
+      "detail": "All six extensions; valid, malformed and invalid parameters."
+    },
+    {
+      "id": "division-identity",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPolynomialDivisionTests.cs",
+      "detail": "Reject omitted or changed coefficients; rational polynomial identity with original divisor and remainder."
+    }
+  ]
+}

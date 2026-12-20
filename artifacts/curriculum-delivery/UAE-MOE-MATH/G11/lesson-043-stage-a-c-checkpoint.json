@@ -1,0 +1,949 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-043",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:02",
+  "status": "READY_FOR_STAGE_D",
+  "stageA": "VISIBLE_SOURCE_IDENTITY_AND_STATIC_SOURCE_ACTION_LEDGER_COMPLETE; G2 UNNUMBERED ORPHAN DIAGRAM DISCLOSED",
+  "stageB": "ORIGINAL_ARABIC_NATIVE_AND_CANONICAL_CONTENT_AUTHORED; B_RUNTIME_UNVERIFIED",
+  "stageC": "SHARED_ENGINE_EXTENSIONS_AND_REUSED_FAMILIES_BOUND_WITH_SOURCE_ACTIONS_AND_WRITTEN_TESTS",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceElementDenominatorVerified": true,
+  "sourceParityPercent": null,
+  "firstIncompleteLessonOrdinal": 44,
+  "nextEligibleLessonOrdinal": 44,
+  "remainingGaps": [],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "sourceCounts": {
+    "sourceParentAndInstructionalLocations": 458,
+    "sourceLearningActions": 513,
+    "printedMultipartChildren": 85,
+    "sourceVisualMappings": 139,
+    "sharedGroups": 289,
+    "nativeVisualEntries": 88
+  },
+  "sourceLimitations": [
+    {
+      "id": "G11-043-COOLDOWN",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "reason": "Original teacher-only item not inspected; three original exit tasks authored."
+    },
+    {
+      "id": "G11-043-G2-Q69",
+      "status": "SOURCE_PRINT_DEFECT_NOT_VISIBLE_NUMBERED_ITEM",
+      "reason": "General book G2 PDF21 (printed 371) visibly jumps from Q68 to Q70 and shows only a triangle diagram without a printed Q69 statement or number. Re-read same page. Excluded from visible numbered denominator; no invented statement or source alignment. Record for Stage D/source replacement if a complete edition becomes available."
+    }
+  ],
+  "stageDOutstanding": [
+    "Independent source parity/denominator and visual/RTL/runtime audit, including any newly available complete G2 Q69 source.",
+    "Execute written tests and check existing/reused family runtime behavior."
+  ],
+  "authoringEvidence": {
+    "parentCommit": "1728f618a519806d82ead07c21c12776a1ee8c57",
+    "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u07-l02-ar.rich-lesson-v2.json",
+    "canonicalPack": "src/Edulytics.Core/Curriculum/LessonContent/Packs/uae-g11-unified-ar-v2.lesson-content-pack.json",
+    "canonicalBodySha256": "91b2cedc579959c45a497463403d2f9e3995f859a151689723e7ca921edcd09f",
+    "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-043-source-elements.json",
+    "draft": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-043-content-draft.json",
+    "exactContract": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-043-stage-c-exact-contract.json",
+    "sharedKernelExtension": "src/Edulytics.Services/Mathematics/UaeG11Unit3SystemsQuestions.Logarithmic.cs",
+    "tests": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogarithmicTests.cs",
+    "teacherRubric": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-043-teacher-rubric.json",
+    "sourceEvidence": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-043-source-evidence.md"
+  },
+  "continuationLog": {
+    "endUtc": "2026-12-02T13:17:48.262Z",
+    "timingNote": "Integration time recorded; exact wall-clock duration not separately established.",
+    "testsWritten": [
+      "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedLogarithmicTests.cs"
+    ],
+    "testsRun": "WRITTEN_NOT_RUN"
+  },
+  "stageDWorkedExampleRepair": {
+    "lessonOrdinal": 43,
+    "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:02",
+    "stage": "D.4",
+    "baseline": "383b6ccf562f23ab758960d7f70e67ed674d89dd",
+    "runId": 48173572949,
+    "repairedExamples": 217,
+    "applied": [
+      {
+        "id": "M-EX1a",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-EX1b",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-EX1c",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-EX1d",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-G1a",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-G1b",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-G1c",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-G1d",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-G2a",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-EX3a",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-EX3c",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-EX3d",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-G3a",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-G3b",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-G3c",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-EX4b",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-EX4d",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-G4a",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q1",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q2",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q3",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q5",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q15",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q8",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q9",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q11",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q17",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q19",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q21",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-Q24",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-EX3",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-G3a",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-G3b",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q5",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q6",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q7",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q25",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q26",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q27",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q28",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q29",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q30",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q31",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q32",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q33",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q34",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q35",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-Q36",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-REV-EX1",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-REV-Q10",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-REV-Q11",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "G2-TEST-Q6",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-REV-Q27",
+        "source": "1399613288201d7897a689e7f9059b6cb3546844"
+      },
+      {
+        "id": "M-OBJECTIVES",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-EX2a",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-EX2b",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-G2b",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-EX3b",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-G3d",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-EX4a",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-EX4c",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-G4b",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-G4c",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-G4d",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-EX7",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-G7",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q7",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q22",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q4",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q6",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q10",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q12",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q13",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q14",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q16",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q18",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q20",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q23",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q25",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q26",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q27",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q42",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q47",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q49",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q51",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q52",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q53",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q54",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q55",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q64",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q65",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q66",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q67",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q68",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q69",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q70",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q71",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q72",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q73",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q74",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q75",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q76",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q77",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q78",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q79",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q80",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q81",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q82",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q83",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q84",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q85",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q86",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q87",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q88",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q89",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q90",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q91",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q92",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q93",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q94",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-Q95",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-EX1a",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-EX1b",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-G1a",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-G1b",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-EX2a",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-EX2b",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-G2a",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-G2b",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-EX6",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-G6",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q1",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q2",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q3",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q4",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q12",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q13",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q14",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q15",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q16",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q17",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q18",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q19",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q20",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q21",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q22",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q23",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q24",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q49",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q50",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q57",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q58",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q59",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q60",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q61",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q62",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q63",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q64",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q65",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q66",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q67",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q68",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q70",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q71",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q72",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q73",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q74",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q75",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q76",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q77",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q78",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q79",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q80",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q81",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q82",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-Q83",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-LAB-B",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-LAB-Q1",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-LAB-Q2",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-LAB-Q3",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-LAB-Q4",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-LAB-Q5",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-LAB-Q6",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-VOC-Q1",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-VOC-Q2",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-VOC-Q4",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-REV-Q8",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-REV-Q9",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-TEST-Q4",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-VOC-Q1",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-VOC-Q4",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-VOC-Q10",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-EX3",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q21",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q22",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q23",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q24",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q25",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q26",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q28",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q29",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q30",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q31",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q49",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-REV-Q50",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-TEST-Q6",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-TEST-Q7",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-TEST-Q8",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-TEST-Q9",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-TEST-Q10",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-TEST-Q11",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-INTRO-INVERSE",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-DEFINITION",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-PROPERTIES",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-COMMON-NATURAL",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "M-GRAPH-FEATURES",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      },
+      {
+        "id": "G2-LAB-A",
+        "source": "2e558cd85c0f277e7617450fd4b283e6bd8ed7b8"
+      }
+    ],
+    "excluded": [],
+    "remainingShortExamples": 0,
+    "oldCanonicalBodySha256": "dfe881218676f45abff9184af8248f506abe7453c8ed042a368cb70862819623",
+    "newCanonicalBodySha256": "91b2cedc579959c45a497463403d2f9e3995f859a151689723e7ca921edcd09f",
+    "hashDefinition": "translation",
+    "sourceDenominatorChanged": false,
+    "runtime": "NOT_RUN",
+    "status": "SYNCED_IN_UNTESTED_CANDIDATE"
+  }
+}

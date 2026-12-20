@@ -348,10 +348,19 @@ def audit() -> dict[str, Any]:
     else:
         blockers.append("Grade10 catalogue must match either the exact legacy identities or all 148 owner-scoped General contracts")
 
-    if any(str(row.get("lessonCode") or "").startswith("PED:UAE-MOE-MATH:L11:") for row in rows):
-        blockers.append("Owner-retired UAE Grade11 must have zero active lessons")
+    g11_blueprint = read_json(
+        ROOT / "src/Edulytics.Core/Curriculum/LessonBlueprints/Packs"
+        / "uae-g11-unified-ar-v2.lesson-blueprint.json"
+    )
+    g11_expected = {lesson["LessonCode"] for lesson in g11_blueprint["Lessons"]}
+    g11_actual = [row["lessonCode"] for row in rows
+                  if str(row.get("lessonCode") or "").startswith("PED:UAE-MOE-MATH:L11:")]
+    if (len(g11_expected) != 130 or len(g11_actual) != 130
+            or set(g11_actual) != g11_expected
+            or not all(code.startswith("PED:UAE-MOE-MATH:L11:UNIFIED:") for code in g11_actual)):
+        blockers.append("UAE Grade11 must contain exactly the 130 Unified identities and no retired routes")
     expected_catalogue_count = (
-        5110 - 93 + grade4_count + grade12_count + g10_delta - 123
+        5110 - 93 + grade4_count + grade12_count + g10_delta - 123 + 130
         - 59 + grade6_count - 62 + grade7_count
         - 77 + grade8_general_count - (77 - grade8_advanced_count)
         - 220 + grade9_general_count

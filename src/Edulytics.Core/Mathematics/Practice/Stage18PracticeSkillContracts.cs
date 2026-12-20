@@ -12,6 +12,18 @@ public sealed record Stage18PracticeSkillContract(
     IReadOnlyList<string> AllowedQuestionFamilies)
 {
     public IReadOnlyList<string> SkillIds { get; init; } = [SkillId];
+    public IReadOnlyDictionary<string, string> FamilySkillIds { get; init; } =
+        new Dictionary<string, string>(StringComparer.Ordinal);
+
+    public string ResolveSkillForFamily(string family)
+    {
+        if (FamilySkillIds.Count == 0)
+            return SkillId;
+        if (!FamilySkillIds.TryGetValue(family, out var skill) ||
+            !SkillIds.Contains(skill, StringComparer.Ordinal))
+            throw new InvalidOperationException("Exact Practice family has no authorized skill binding.");
+        return skill;
+    }
 }
 
 public static class Stage18PracticeSkillContracts

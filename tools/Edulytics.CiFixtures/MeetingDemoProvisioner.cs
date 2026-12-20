@@ -379,7 +379,25 @@ internal static class MeetingDemoProvisioner
             string.Equals(new NpgsqlConnectionStringBuilder(
                 db.Database.GetDbConnection().ConnectionString).Host,
                 "127.0.0.1", StringComparison.Ordinal);
-        var activeSchools = isUaeG10Ci
+        // G11 diagnostic fixtures use the existing disposable local CI boundary.
+        // Never select these fixture classes for a production or permanent demo.
+        var isUaeG11Ci = disposableCi &&
+            string.Equals(ciProgramme, "UAE-G11", StringComparison.Ordinal) &&
+            string.Equals(new NpgsqlConnectionStringBuilder(
+                db.Database.GetDbConnection().ConnectionString).Host,
+                "127.0.0.1", StringComparison.Ordinal);
+        var activeSchools = isUaeG11Ci
+            ? Schools.Where(s => s.Key is "uae-secondary" or "commoncore-secondary")
+                .Select(s => s.Key == "uae-secondary"
+                    ? s with
+                    {
+                        DefaultCulture = "ar",
+                        PrimaryLoginLogicalLevel = 11,
+                        SecondaryLoginLogicalLevel = 12,
+                        SecondaryLoginPathway = "General"
+                    }
+                    : s).ToArray()
+            : isUaeG10Ci
             ? Schools.Where(s => s.Key is "uae-secondary" or "commoncore-secondary")
                 .Select(s => s.Key == "uae-secondary"
                     ? s with

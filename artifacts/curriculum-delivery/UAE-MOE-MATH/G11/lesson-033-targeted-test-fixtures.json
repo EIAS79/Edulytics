@@ -1,0 +1,48 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:01",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPowerRadicalTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "five-family-contracts",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPowerRadicalTests.cs",
+      "detail": "21 modes, fixed seeds, positive and negative responses, invalid parameter, malformed response, Arabic digits."
+    },
+    {
+      "id": "goldens",
+      "cases": [
+        {
+          "group": "A49",
+          "expected": "x=4 repeated"
+        },
+        {
+          "group": "A68",
+          "expected": "x≤−7 or x≥11"
+        },
+        {
+          "group": "A79",
+          "expected": "d=12 and r=10"
+        },
+        {
+          "group": "B47",
+          "expected": "−2√(x+5)+8"
+        },
+        {
+          "group": "COOLDOWN",
+          "expected": "[3,∞), (−∞,1], point accepted"
+        }
+      ]
+    },
+    {
+      "id": "NoAnswerLeak-visual-alignment",
+      "detail": "Check curves, domains, disconnected reciprocal branches, dashed vs solid boundary, shading, tables, transformations, and question-only practice. Stage D pending."
+    },
+    {
+      "id": "ExactSourceLessonIdentity-WrongPathway-EnglishFallbackRejected",
+      "detail": "Check UAE-MOE-MATH G11 Unified ar/RTL exact PED:UAE-MOE-MATH:L11:UNIFIED:05:01; wrong pathway, grade and fallback rejected. Stage D pending."
+    }
+  ],
+  "remaining": []
+}

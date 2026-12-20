@@ -1,0 +1,4396 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-039",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+  "title": "جمع التعابير النسبية وطرحها",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "G2",
+      "file": "02-1.pdf",
+      "edition": "2019–2020",
+      "start": 84,
+      "count": 7,
+      "printedStart": 434,
+      "review": "VISIBLE_PAGE_SPAN_REVIEWED",
+      "sha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+      "pathway": "General",
+      "term": "T2",
+      "location": "Grade_11/01_Student_Books/New folder/02-1.pdf"
+    }
+  ],
+  "sections": [
+    {
+      "title": "المضاعف المشترك الأصغر",
+      "explanation": "حلل كل مقام؛ خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل ظاهر. لا تضرب كل المقامات دون فحص العوامل المشتركة.",
+      "example": "LCD(6x²,9x)=18x²."
+    },
+    {
+      "title": "جمع التعابير وطرحها",
+      "explanation": "سجل قيود المجال أولًا، ووحّد المقامات باستعمال المضاعف المشترك الأصغر، ثم اجمع البسوط أو اطرحها. وزع السالب على جميع حدود البسط الثاني.",
+      "example": "2/(x+1)−1/(x−1)=(x−3)/(x²−1)، x≠±1."
+    },
+    {
+      "title": "الكسور المركبة",
+      "explanation": "بسّط البسط والمقام على حدة أو اضرب كليهما في المقام المشترك لكل الكسور الداخلية؛ استبعد المقامات الصفرية والمقسوم عليه الصفري.",
+      "example": "(1+1/x)/(1−1/x)=(x+1)/(x−1)، x≠0،1."
+    },
+    {
+      "title": "التطبيقات والتحقق",
+      "explanation": "في النماذج حدد مجال القيم الواقعية ووحدات القياس، واحسب القيمة بعد التبسيط. لا يُعيد الاختصار قيمة مستبعدة من التعبير الأصلي.",
+      "example": "12/x+12/(x−3) زمن رحلة عندما x>3."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "INTRO",
+      "topic": "نموذج تغير التردد",
+      "prompt": "في نموذج افتراضي f(v)=400·340/(340−v)، جد f(0) وf(20) والفرق.",
+      "answer": "400 Hz؛ 425 Hz؛ الفرق 25 Hz. v≠340، وفي النموذج 0≤v<340.",
+      "steps": [
+        "عند v=0: f(0)=400×340/340=400 Hz.",
+        "عند v=20: f(20)=136000/(340−20)=425 Hz.",
+        "الفرق 425−400=25 Hz؛ المجال الرياضي v≠340، وواقعيًا في النموذج 0≤v<340."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "400 Hz؛ 425 Hz؛ الفرق 25 Hz. v≠340، وفي النموذج 0≤v<340."
+    },
+    {
+      "id": "EX1A",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من 8xy، 12x^2y، 18xy^3.",
+      "answer": "72x^2y^3",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "72x^2y^3"
+    },
+    {
+      "id": "EX1B",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من x^4+6x^3+8x^2، x^2−3x−28.",
+      "answer": "(x+4)(x+2)x^2(x−7)",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.lcd_factor"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(x+4)(x+2)x^2(x−7)"
+    },
+    {
+      "id": "G1A",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من 10a^2b، 15abc، 6b^2c^3.",
+      "answer": "30a^2b^2c^3",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "30a^2b^2c^3"
+    },
+    {
+      "id": "G1B",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من 3x^2−9x−12، x^3−9x^2+20x.",
+      "answer": "3(x+1)x(x−4)(x−5)",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.lcd_factor"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "3(x+1)x(x−4)(x−5)"
+    },
+    {
+      "id": "RULE",
+      "topic": "قانون الجمع والطرح",
+      "prompt": "اكتب قاعدة جمع وطرح a/b وc/d.",
+      "answer": "(ad±bc)/(bd)، b,d≠0. يُفضل استعمال المقام المشترك الأصغر.",
+      "steps": [
+        "عند b,d≠0 نختار bd مقامًا مشتركًا، أو مضاعفًا مشتركًا أصغر.",
+        "نعيد كتابة a/b=ad/(bd) وc/d=bc/(bd).",
+        "نجمع أو نطرح البسطين فنحصل على (ad±bc)/(bd)، مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "RULE-table"
+      ],
+      "check": "(ad±bc)/(bd)، b,d≠0. يُفضل استعمال المقام المشترك الأصغر."
+    },
+    {
+      "id": "EX2",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 4y/(3x^3) + 5x/(8xy^2) وحدد المجال.",
+      "answer": "(15x^3+32y^3)/(24x^3y^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(15x^3+32y^3)/(24x^3y^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "G2A",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 3/(4x^2y^2) + 7z/(6xy) وحدد المجال.",
+      "answer": "(14xyz+9)/(12x^2y^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(14xyz+9)/(12x^2y^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "G2B",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 5x^2/(12y^2) − 7x/(8x^3y) وحدد المجال.",
+      "answer": "(10x^4−21y)/(24x^2y^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(10x^4−21y)/(24x^2y^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "EX3",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (7)/(4x−8) − (x−1)/(2x^2−14x+20) وحدد المجال الأصلي.",
+      "answer": "(5x−33)/(4(x−2)(x−5))؛ x≠2،5",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(5x−33)/(4(x−2)(x−5))؛ x≠2،5"
+    },
+    {
+      "id": "G3A",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (x−2)/(x^2−x−6) − (4)/(5x+10) وحدد المجال الأصلي.",
+      "answer": "(1)/(5(x−3))؛ x≠-2،3",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(1)/(5(x−3))؛ x≠-2،3"
+    },
+    {
+      "id": "G3B",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (x+7)/(2x^2+12x+10) + (5)/(6x+6) وحدد المجال الأصلي.",
+      "answer": "(4x+23)/(3(x+5)(x+1))؛ x≠-5،-1",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(4x+23)/(3(x+5)(x+1))؛ x≠-5،-1"
+    },
+    {
+      "id": "EX4",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (1+2/x)/(1−x/y) وحدد القيود.",
+      "answer": "y(x+2)/[x(y−x)]؛ x,y≠0، x≠y.",
+      "steps": [
+        "نوحد داخل البسط: 1+2/x=(x+2)/x.",
+        "نوحد داخل المقام: 1−x/y=(y−x)/y؛ يلزم x,y≠0 وy≠x.",
+        "نضرب (x+2)/x في y/(y−x) فنحصل على y(x+2)/[x(y−x)]."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "y(x+2)/[x(y−x)]؛ x,y≠0، x≠y."
+    },
+    {
+      "id": "G4A",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (1−2y/x)/(1/y+2/x) وحدد القيود.",
+      "answer": "y(x−2y)/(x+2y)؛ x,y≠0، x+2y≠0.",
+      "steps": [
+        "1−2y/x=(x−2y)/x، و1/y+2/x=(x+2y)/(xy).",
+        "يشترط x,y≠0 وx+2y≠0 حتى يكون المقسوم عليه غير صفري.",
+        "نضرب (x−2y)/x في xy/(x+2y)، ونختصر x فنحصل على y(x−2y)/(x+2y)."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "y(x−2y)/(x+2y)؛ x,y≠0، x+2y≠0."
+    },
+    {
+      "id": "G4B",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (2c/d−d/c)/(d/c+3) وحدد القيود.",
+      "answer": "(2c²−d²)/[d(d+3c)]؛ c,d≠0، d+3c≠0.",
+      "steps": [
+        "2c/d−d/c=(2c²−d²)/(cd).",
+        "d/c+3=(d+3c)/c؛ يشترط c,d≠0 وd+3c≠0.",
+        "نضرب البسط في مقلوب المقام c/(d+3c) ونختصر c؛ الناتج (2c²−d²)/[d(d+3c)]."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(2c²−d²)/[d(d+3c)]؛ c,d≠0، d+3c≠0."
+    },
+    {
+      "id": "EX5",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (1+2/x)/(1−x/y) وحدد القيود.",
+      "answer": "y(x+2)/[x(y−x)]؛ x,y≠0، x≠y.",
+      "steps": [
+        "نوحد داخل البسط: 1+2/x=(x+2)/x.",
+        "نوحد داخل المقام: 1−x/y=(y−x)/y؛ يلزم x,y≠0 وy≠x.",
+        "نضرب (x+2)/x في y/(y−x) فنحصل على y(x+2)/[x(y−x)]."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "y(x+2)/[x(y−x)]؛ x,y≠0، x≠y."
+    },
+    {
+      "id": "G5A",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (1+3/x)/(4/y−2/x) وحدد القيود.",
+      "answer": "y(x+3)/(4x−2y)؛ x,y≠0، 2x≠y.",
+      "steps": [
+        "1+3/x=(x+3)/x، و4/y−2/x=(4x−2y)/(xy).",
+        "المقامات تفرض x,y≠0 والمقسوم عليه يفرض 4x−2y≠0.",
+        "نضرب (x+3)/x في xy/(4x−2y) فنحصل على y(x+3)/(4x−2y)."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "y(x+3)/(4x−2y)؛ x,y≠0، 2x≠y."
+    },
+    {
+      "id": "G5B",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (2/d−d/c)/(2/c+5) وحدد القيود.",
+      "answer": "(2c−d²)/[d(2+5c)]؛ c,d≠0، c≠−2/5.",
+      "steps": [
+        "2/d−d/c=(2c−d²)/(cd)، و2/c+5=(2+5c)/c.",
+        "يشترط c,d≠0 و2+5c≠0 أي c≠−2/5.",
+        "نضرب في c/(2+5c) ونختصر c؛ الناتج (2c−d²)/[d(2+5c)]."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(2c−d²)/[d(2+5c)]؛ c,d≠0، c≠−2/5."
+    },
+    {
+      "id": "G5C",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (2/y+1/x)/(1/y−2/x) وحدد القيود.",
+      "answer": "(2x+y)/(x−2y)؛ x,y≠0، x≠2y.",
+      "steps": [
+        "2/y+1/x=(2x+y)/(xy)، و1/y−2/x=(x−2y)/(xy).",
+        "القيود x,y≠0 وx≠2y.",
+        "نضرب في xy/(x−2y)، فنحصل على (2x+y)/(x−2y)."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(2x+y)/(x−2y)؛ x,y≠0، x≠2y."
+    },
+    {
+      "id": "G5D",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (2a/b+1)/(1−b/a) وحدد القيود.",
+      "answer": "a(2a+b)/[b(a−b)]؛ a,b≠0، a≠b.",
+      "steps": [
+        "2a/b+1=(2a+b)/b، و1−b/a=(a−b)/a.",
+        "يشترط a,b≠0 وa≠b.",
+        "نضرب (2a+b)/b في a/(a−b)، فيكون الناتج a(2a+b)/[b(a−b)]."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "a(2a+b)/[b(a−b)]؛ a,b≠0، a≠b."
+    },
+    {
+      "id": "Q1",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من 12x، 8x^2y^3، 5x^3y.",
+      "answer": "120x^3y^3",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "120x^3y^3"
+    },
+    {
+      "id": "Q2",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من 6a^2، 10ab^3، 15abc^4.",
+      "answer": "30a^2b^3c^4",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "30a^2b^3c^4"
+    },
+    {
+      "id": "Q3",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من 2x^2−8x، x^2−10x+24.",
+      "answer": "2x(x−4)(x−6)",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.lcd_factor"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "2x(x−4)(x−6)"
+    },
+    {
+      "id": "Q4",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من x^3−3x^2−18x، x^2−4.",
+      "answer": "(x+3)(x+2)x(x−2)(x−6)",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.lcd_factor"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(x+3)(x+2)x(x−2)(x−6)"
+    },
+    {
+      "id": "Q5",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 7y/(2x) − x/(3y^2) وحدد المجال.",
+      "answer": "(−2x^2+21y^3)/(6xy^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(−2x^2+21y^3)/(6xy^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "Q6",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 8y/(2x) + 2x/(3y^2) وحدد المجال.",
+      "answer": "(2x^2+12y^3)/(3xy^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(2x^2+12y^3)/(3xy^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "Q7",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 2y/(2x) − 3x/(3y^2) وحدد المجال.",
+      "answer": "(−x^2+y^3)/(xy^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(−x^2+y^3)/(xy^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "Q8",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 3y/(2x) + 4x/(3y^2) وحدد المجال.",
+      "answer": "(8x^2+9y^3)/(6xy^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(8x^2+9y^3)/(6xy^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "Q9",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (3x)/(x^2+7x+10) + (4)/(x+5) وحدد المجال الأصلي.",
+      "answer": "(7x+8)/((x+5)(x+2))؛ x≠-5،-2",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(7x+8)/((x+5)(x+2))؛ x≠-5،-2"
+    },
+    {
+      "id": "Q10",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (7)/(x−4) + (2x−2)/(x^2−12x+32) وحدد المجال الأصلي.",
+      "answer": "(9x−58)/((x−4)(x−8))؛ x≠4،8",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(9x−58)/((x−4)(x−8))؛ x≠4،8"
+    },
+    {
+      "id": "Q11",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (5)/(3x+6) − (x+1)/(x^2−4) وحدد المجال الأصلي.",
+      "answer": "(2x−13)/(3(x+2)(x−2))؛ x≠-2،2",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(2x−13)/(3(x+2)(x−2))؛ x≠-2،2"
+    },
+    {
+      "id": "Q12",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (2x+6)/(x^2−25) − (4)/(3x+15) وحدد المجال الأصلي.",
+      "answer": "(2x+38)/(3(x+5)(x−5))؛ x≠-5،5",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(2x+38)/(3(x+5)(x−5))؛ x≠-5،5"
+    },
+    {
+      "id": "Q13",
+      "topic": "محيط مستطيل",
+      "prompt": "طولا ضلعي مستطيل 5/(x+2) و4/(x−3)، x>3. أوجد المحيط.",
+      "answer": "2[5/(x+2)+4/(x−3)]=(18x−14)/[(x+2)(x−3)].",
+      "steps": [
+        "المحيط P=2[5/(x+2)+4/(x−3)]، حيث x>3.",
+        "نوحد المقام: 5(x−3)+4(x+2)=9x−7.",
+        "نضرب البسط في 2: P=(18x−14)/[(x+2)(x−3)]."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q13-rect"
+      ],
+      "check": "2[5/(x+2)+4/(x−3)]=(18x−14)/[(x+2)(x−3)]."
+    },
+    {
+      "id": "Q14",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (5+3/x)/(4−1/x) وحدد القيود.",
+      "answer": "(5x+3)/(4x−1)؛ x≠0،1/4.",
+      "steps": [
+        "5+3/x=(5x+3)/x و4−1/x=(4x−1)/x.",
+        "يشترط x≠0 و4x−1≠0 أي x≠1/4.",
+        "نقسم الكسرين باختصار المقام المشترك x، فنحصل على (5x+3)/(4x−1)."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(5x+3)/(4x−1)؛ x≠0،1/4."
+    },
+    {
+      "id": "Q15",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (7+3/y)/(3+4/y) وحدد القيود.",
+      "answer": "(7y+3)/(3y+4)؛ y≠0،−4/3.",
+      "steps": [
+        "7+3/y=(7y+3)/y و3+4/y=(3y+4)/y.",
+        "يشترط y≠0 و3y+4≠0 أي y≠−4/3.",
+        "نضرب في y/(3y+4)، فنحصل على (7y+3)/(3y+4)."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(7y+3)/(3y+4)؛ y≠0،−4/3."
+    },
+    {
+      "id": "Q16",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (4/x+3/y)/(2+5/y) وحدد القيود.",
+      "answer": "(4y+3x)/[x(2y+5)]؛ x,y≠0، y≠−5/2.",
+      "steps": [
+        "4/x+3/y=(4y+3x)/(xy)، و2+5/y=(2y+5)/y.",
+        "القيود x,y≠0 و2y+5≠0 أي y≠−5/2.",
+        "نضرب في y/(2y+5)، فيكون الناتج (4y+3x)/[x(2y+5)]."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(4y+3x)/[x(2y+5)]؛ x,y≠0، y≠−5/2."
+    },
+    {
+      "id": "Q17",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (3/b+4/a)/(5/a−2/b) وحدد القيود.",
+      "answer": "(3a+4b)/(5b−2a)؛ a,b≠0، 5b≠2a.",
+      "steps": [
+        "3/b+4/a=(3a+4b)/(ab)، و5/a−2/b=(5b−2a)/(ab).",
+        "يشترط a,b≠0 و5b≠2a.",
+        "نضرب في ab/(5b−2a) فنحصل على (3a+4b)/(5b−2a)."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(3a+4b)/(5b−2a)؛ a,b≠0، 5b≠2a."
+    },
+    {
+      "id": "Q18",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من 20cd، 30a^2c^3d^4، 12abd^3.",
+      "answer": "60a^2bc^3d^4",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "60a^2bc^3d^4"
+    },
+    {
+      "id": "Q19",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من 6x^2y^3، 15xy^4، 12xz^2.",
+      "answer": "60x^2y^4z^2",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "60x^2y^4z^2"
+    },
+    {
+      "id": "Q20",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من x^2−11x+28، x^2−5x−14.",
+      "answer": "(x+2)(x−4)(x−7)",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.lcd_factor"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(x+2)(x−4)(x−7)"
+    },
+    {
+      "id": "Q21",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من 3x^2+9x−12، 2x^2+20x+48.",
+      "answer": "6(x+6)(x+4)(x−1)",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.lcd_factor"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "6(x+6)(x+4)(x−1)"
+    },
+    {
+      "id": "Q22",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 5x/(6y^2z) + 3x/(8yz^2) وحدد المجال.",
+      "answer": "(9xy+20xz)/(24y^2z^2)؛ y≠0، z≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(9xy+20xz)/(24y^2z^2)؛ y≠0، z≠0"
+    },
+    {
+      "id": "Q23",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 5x/(6y^2z) − 3x/(8yz^2) وحدد المجال.",
+      "answer": "(−9xy+20xz)/(24y^2z^2)؛ y≠0، z≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(−9xy+20xz)/(24y^2z^2)؛ y≠0، z≠0"
+    },
+    {
+      "id": "Q24",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 5y/(2x) + 5x/(3y^2) + 2/(5x^2y) وحدد المجال.",
+      "answer": "(50x^3+75xy^3+12y)/(30x^2y^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(50x^3+75xy^3+12y)/(30x^2y^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "Q25",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 6y/(2x) − x/(3y^2) + 2/(5x^2y) وحدد المجال.",
+      "answer": "(−5x^3+45xy^3+6y)/(15x^2y^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(−5x^3+45xy^3+6y)/(15x^2y^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "Q26",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 7y/(2x) + 2x/(3y^2) − 2/(5x^2y) وحدد المجال.",
+      "answer": "(20x^3+105xy^3−12y)/(30x^2y^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(20x^3+105xy^3−12y)/(30x^2y^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "Q27",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 8y/(2x) − 3x/(3y^2) + 2/(5x^2y) وحدد المجال.",
+      "answer": "(−5x^3+20xy^3+2y)/(5x^2y^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(−5x^3+20xy^3+2y)/(5x^2y^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "Q28",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (6)/(x^2−5x−14) + (5)/(x^2−2x−35) وحدد المجال الأصلي.",
+      "answer": "(11x+40)/((x+5)(x+2)(x−7))؛ x≠-5،-2،7",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(11x+40)/((x+5)(x+2)(x−7))؛ x≠-5،-2،7"
+    },
+    {
+      "id": "Q29",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (7)/(x^2−3x−18) + (3)/(x^2+7x+12) وحدد المجال الأصلي.",
+      "answer": "(10x+10)/((x+4)(x+3)(x−6))؛ x≠-4،-3،6",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(10x+10)/((x+4)(x+3)(x−6))؛ x≠-4،-3،6"
+    },
+    {
+      "id": "Q30",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (8)/(2x^2−8x−10) − (3)/(x^2−8x+15) وحدد المجال الأصلي.",
+      "answer": "(x−15)/((x+1)(x−3)(x−5))؛ x≠-1،3،5",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(x−15)/((x+1)(x−3)(x−5))؛ x≠-1،3،5"
+    },
+    {
+      "id": "Q31",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (5)/(2x^2+6x−36) − (7)/(x^2+x−12) وحدد المجال الأصلي.",
+      "answer": "(−9x−64)/(2(x+6)(x+4)(x−3))؛ x≠-6،-4،3",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(−9x−64)/(2(x+6)(x+4)(x−3))؛ x≠-6،-4،3"
+    },
+    {
+      "id": "Q32",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (2x)/(3x^2+21x+30) + (5)/(2x^2−4x−16) وحدد المجال الأصلي.",
+      "answer": "(4x^2−x+75)/(6(x+5)(x+2)(x−4))؛ x≠-5،-2،4",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(4x^2−x+75)/(6(x+5)(x+2)(x−4))؛ x≠-5،-2،4"
+    },
+    {
+      "id": "Q33",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (4x)/(3x^2+3x−18) − (2x)/(x^2+10x+21) وحدد المجال الأصلي.",
+      "answer": "(−2x^2+40x)/(3(x+7)(x+3)(x−2))؛ x≠-7،-3،2",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(−2x^2+40x)/(3(x+7)(x+3)(x−2))؛ x≠-7،-3،2"
+    },
+    {
+      "id": "Q34",
+      "topic": "نموذج حموضة",
+      "prompt": "في نموذج تعليمي A=7−18t/(t²+25)، t بالدقائق منذ تناول الطعام. اكتب كسرًا واحدًا واحسب A(25).",
+      "answer": "(7t²−18t+175)/(t²+25)؛ A(25)=82/13≈6.308.",
+      "steps": [
+        "المقام t²+25 موجب لكل t حقيقي؛ نوحد A= [7(t²+25)−18t]/(t²+25).",
+        "بالتوزيع A=(7t²−18t+175)/(t²+25).",
+        "A(25)=(4375−450+175)/(625+25)=4100/650=82/13≈6.308."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(7t²−18t+175)/(t²+25)؛ A(25)=82/13≈6.308."
+    },
+    {
+      "id": "Q35",
+      "topic": "مسافة هندسية",
+      "prompt": "مثلثان متساويا الساقين لهما ارتفاعان أفقيان؛ مساحة الأول 180 وقاعدته x+2y، والثاني 120 وقاعدته x. أوجد مجموع الارتفاعين، x,y>0.",
+      "answer": "360/(x+2y)+240/x=(600x+480y)/[x(x+2y)].",
+      "steps": [
+        "من A=bh/2 نحصل على h₁=360/(x+2y) وh₂=240/x.",
+        "نوحد المقام x(x+2y)، وهو موجب لأن x,y>0.",
+        "البسط 360x+240(x+2y)=600x+480y؛ هذا هو مجموع الارتفاعين على المقام المشترك."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q35-tri"
+      ],
+      "check": "360/(x+2y)+240/x=(600x+480y)/[x(x+2y)]."
+    },
+    {
+      "id": "Q36",
+      "topic": "كسر مركب",
+      "prompt": "بسّط [(3)/(x−2) + (3x)/(x^2−x−2)]/[(4)/(x+1) + (1)/(x−2)] وحدد القيود.",
+      "answer": "(6x+3)/(5x−7)؛ x≠-1،2؛ 5x−7≠0",
+      "steps": [
+        "اجمع حدود البسط والمقام كلًّا على حدة.",
+        "استبعد أصفار المقامات الأصلية وأصفار بسط المقسوم عليه.",
+        "اضرب في المقلوب واختصر العوامل."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(6x+3)/(5x−7)؛ x≠-1،2؛ 5x−7≠0"
+    },
+    {
+      "id": "Q37",
+      "topic": "كسر مركب",
+      "prompt": "بسّط [(4)/(x−3) + (3)/(x+2)]/[(4)/(x+2) − (1)/(x−3)] وحدد القيود.",
+      "answer": "(7x−1)/(3x−14)؛ x≠-2،3؛ 3x−14≠0",
+      "steps": [
+        "اجمع حدود البسط والمقام كلًّا على حدة.",
+        "استبعد أصفار المقامات الأصلية وأصفار بسط المقسوم عليه.",
+        "اضرب في المقلوب واختصر العوامل."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(7x−1)/(3x−14)؛ x≠-2،3؛ 3x−14≠0"
+    },
+    {
+      "id": "Q38",
+      "topic": "كسر مركب",
+      "prompt": "بسّط [(5)/(x−4) + (3x)/(x+3)]/[(4)/(x+3) + (1)/(x−4)] وحدد القيود.",
+      "answer": "(3x^2−7x+15)/(5x−13)؛ x≠-3،4؛ 5x−13≠0",
+      "steps": [
+        "اجمع حدود البسط والمقام كلًّا على حدة.",
+        "استبعد أصفار المقامات الأصلية وأصفار بسط المقسوم عليه.",
+        "اضرب في المقلوب واختصر العوامل."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(3x^2−7x+15)/(5x−13)؛ x≠-3،4؛ 5x−13≠0"
+    },
+    {
+      "id": "Q39",
+      "topic": "كسر مركب",
+      "prompt": "بسّط [(6)/(x−5) + (3)/(x+1)]/[(4)/(x+1) − (1)/(x−5)] وحدد القيود.",
+      "answer": "(3x−3)/(x−7)؛ x≠-1،5؛ 3x−21≠0",
+      "steps": [
+        "اجمع حدود البسط والمقام كلًّا على حدة.",
+        "استبعد أصفار المقامات الأصلية وأصفار بسط المقسوم عليه.",
+        "اضرب في المقلوب واختصر العوامل."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(3x−3)/(x−7)؛ x≠-1،5؛ 3x−21≠0"
+    },
+    {
+      "id": "Q40",
+      "topic": "نموذج إنتاج",
+      "prompt": "معدل افتراضي R(t)=24/t+120t/(2t²+12)، t>0. بسّط واحسب عند t=6.",
+      "answer": "R(t)=(84t²+144)/[t(t²+6)]؛ R(6)=88/7≈12.571.",
+      "steps": [
+        "نختصر الحد الثاني 120t/(2t²+12)=60t/(t²+6).",
+        "نوحد المقام t(t²+6): البسط 24(t²+6)+60t²=84t²+144.",
+        "R(6)=(84×36+144)/(6×42)=3168/252=88/7≈12.571."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "R(t)=(84t²+144)/[t(t²+6)]؛ R(6)=88/7≈12.571."
+    },
+    {
+      "id": "Q41",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من 10xy^4، 14x^4y^2، 6xyz^3، 15x^5y^3.",
+      "answer": "210x^5y^4z^3",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "210x^5y^4z^3"
+    },
+    {
+      "id": "Q42",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من 8abc^2، 12a^2b^3، 18a^4c، 6b^3.",
+      "answer": "72a^4b^3c^2",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "72a^4b^3c^2"
+    },
+    {
+      "id": "Q43",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من x^2−5x−24، 2x^2+8x+6، x^2−16.",
+      "answer": "2(x+4)(x+3)(x+1)(x−4)(x−8)",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.lcd_factor"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "2(x+4)(x+3)(x+1)(x−4)(x−8)"
+    },
+    {
+      "id": "Q44",
+      "topic": "المضاعف المشترك الأصغر",
+      "prompt": "أوجد المضاعف المشترك الأصغر لكل من x^2−5x−14، x^2−16، 3x^2−6x−24.",
+      "answer": "3(x+4)(x+2)(x−4)(x−7)",
+      "steps": [
+        "حلل المعاملات والحدود إلى عوامل.",
+        "خذ المضاعف المشترك الأصغر للمعاملات وأكبر أس لكل عامل.",
+        "تحقق من قابلية قسمة الناتج على كل تعبير."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.lcd_factor"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "3(x+4)(x+2)(x−4)(x−7)"
+    },
+    {
+      "id": "Q45",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 5y/(2x) − x/(3y^2) − 2/(5x^2y) وحدد المجال.",
+      "answer": "(−10x^3+75xy^3−12y)/(30x^2y^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(−10x^3+75xy^3−12y)/(30x^2y^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "Q46",
+      "topic": "مقامات أحادية الحدود",
+      "prompt": "بسّط 6y/(2x) + 2x/(3y^2) − 2/(5x^2y) وحدد المجال.",
+      "answer": "(10x^3+45xy^3−6y)/(15x^2y^2)؛ x≠0، y≠0",
+      "steps": [
+        "حدد أكبر أس لكل متغير في المقامات ومضاعف المعاملات المشترك.",
+        "وحّد المقامات، واجمع البسوط ثم اختصر.",
+        "لا تحذف القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_monomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(10x^3+45xy^3−6y)/(15x^2y^2)؛ x≠0، y≠0"
+    },
+    {
+      "id": "Q47",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (5)/(6x^2+12x−48) + (2)/(6x^2+42x+72) وحدد المجال الأصلي.",
+      "answer": "(7x+11)/(6(x+4)(x+3)(x−2))؛ x≠-4،-3،2",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(7x+11)/(6(x+4)(x+3)(x−2))؛ x≠-4،-3،2"
+    },
+    {
+      "id": "Q48",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (1)/(4x^2−4x−24) + (4)/(6x^2+42x+60) وحدد المجال الأصلي.",
+      "answer": "(11x−9)/(12(x+5)(x+2)(x−3))؛ x≠-5،-2،3",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(11x−9)/(12(x+5)(x+2)(x−3))؛ x≠-5،-2،3"
+    },
+    {
+      "id": "Q49",
+      "topic": "جمع وطرح تعابير متعددة",
+      "prompt": "بسّط (x²+y²)/(x²−y²)+2y/(x+y)−2x/(x−y).",
+      "answer": "−(x²+y²)/(x²−y²)؛ x≠±y.",
+      "steps": [
+        "المقام المشترك x²−y²=(x−y)(x+y)؛ x≠±y.",
+        "البسط بعد التوحيد x²+y²+2y(x−y)−2x(x+y).",
+        "نجمع الحدود فيصبح −x²−y²؛ الناتج −(x²+y²)/(x²−y²)."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "−(x²+y²)/(x²−y²)؛ x≠±y."
+    },
+    {
+      "id": "Q50",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (x^2+x)/(x^2−8x+7) + (3)/(x−1) − (2)/(x−7) وحدد المجال الأصلي.",
+      "answer": "(x^2+2x−19)/((x−1)(x−7))؛ x≠1،7",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(x^2+2x−19)/((x−1)(x−7))؛ x≠1،7"
+    },
+    {
+      "id": "Q51",
+      "topic": "كسر مركب",
+      "prompt": "بسّط [(3)/(x−5) + (3)/(x^2−4x−5)]/[(4)/(x+1) − (1)/(x−5)] وحدد القيود.",
+      "answer": "(x+2)/(x−7)؛ x≠-1،5؛ 3x−21≠0",
+      "steps": [
+        "اجمع حدود البسط والمقام كلًّا على حدة.",
+        "استبعد أصفار المقامات الأصلية وأصفار بسط المقسوم عليه.",
+        "اضرب في المقلوب واختصر العوامل."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(x+2)/(x−7)؛ x≠-1،5؛ 3x−21≠0"
+    },
+    {
+      "id": "Q52",
+      "topic": "كسر مركب",
+      "prompt": "بسّط (2/x+1/y)/[(1/x−2/y)(x+y)] وحدد القيود.",
+      "answer": "(2y+x)/[(y−2x)(x+y)]؛ x,y≠0، y≠2x، x+y≠0.",
+      "steps": [
+        "البسط 2/x+1/y=(2y+x)/(xy).",
+        "المقام (1/x−2/y)(x+y)=(y−2x)(x+y)/(xy)؛ x,y≠0 وy≠2x وx+y≠0.",
+        "نضرب في المقلوب ونختصر xy فنحصل على (2y+x)/[(y−2x)(x+y)]."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(2y+x)/[(y−2x)(x+y)]؛ x,y≠0، y≠2x، x+y≠0."
+    },
+    {
+      "id": "Q53",
+      "topic": "عامل قياس طولين",
+      "prompt": "طولا مستطيلين متشابهين (x²−16)/(x−3) و(x+4)/(x²−9)، حيث x>4. أوجد عامل قياس طول الأول إلى الثاني.",
+      "answer": "(x−4)(x+3).",
+      "steps": [
+        "عامل القياس من الطول الثاني إلى الأول هو نسبة الأول إلى الثاني.",
+        "نحلل x²−16=(x−4)(x+4)، وx²−9=(x−3)(x+3).",
+        "نضرب (x−4)(x+4)/(x−3) في (x−3)(x+3)/(x+4)، فنحصل على (x−4)(x+3)، حيث x>4."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l01.operation_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x−4)(x+3)."
+    },
+    {
+      "id": "Q54",
+      "topic": "زمن رحلة",
+      "prompt": "رحلة 24 km، نصفها بسرعة x والنصف الثاني بسرعة x−3 km/h. أوجد زمني الجزأين والزمن الكلي، x>3.",
+      "answer": "12/x؛ 12/(x−3)؛ 12(2x−3)/[x(x−3)] ساعة.",
+      "steps": [
+        "كل جزء طوله 24/2=12 km، لذا الزمنان 12/x و12/(x−3) ساعة.",
+        "المجال الواقعي x>3 حتى تكون السرعتان موجبتين.",
+        "نوحد مقام مجموع الزمنين: [12(x−3)+12x]/[x(x−3)]=12(2x−3)/[x(x−3)]."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "12/x؛ 12/(x−3)؛ 12(2x−3)/[x(x−3)] ساعة."
+    },
+    {
+      "id": "Q55",
+      "topic": "ميل بين نقطتين بمعامل",
+      "prompt": "أوجد ميل المستقيم بين (4/a,1/4) و(1/4,4/a)، حيث a≠0، a≠16.",
+      "answer": "−1.",
+      "steps": [
+        "ميل المستقيم m=(y₂−y₁)/(x₂−x₁)؛ النقطتان (4/a,1/4) و(1/4,4/a).",
+        "البسط 4/a−1/4 = (16−a)/(4a)، والمقام 1/4−4/a = (a−16)/(4a).",
+        "بما أن a≠0 وa≠16 فإن القسمة معرفة؛ البسط سالب المقام، وبالتالي m=−1."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g11.unified.u02.l03.slope_points"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "−1."
+    },
+    {
+      "id": "Q56",
+      "topic": "ميل بين نقطتين بمعامل",
+      "prompt": "أوجد ميل المستقيم بين (5/a,1/5) و(1/5,5/a)، حيث a≠0، a≠25.",
+      "answer": "−1.",
+      "steps": [
+        "ميل المستقيم m=(y₂−y₁)/(x₂−x₁)؛ النقطتان (5/a,1/5) و(1/5,5/a).",
+        "البسط 5/a−1/5 = (25−a)/(5a)، والمقام 1/5−5/a = (a−25)/(5a).",
+        "بما أن a≠0 وa≠25 فإن القسمة معرفة؛ البسط سالب المقام، وبالتالي m=−1."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g11.unified.u02.l03.slope_points"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "−1."
+    },
+    {
+      "id": "Q57",
+      "topic": "ميل بين نقطتين بمعامل",
+      "prompt": "أوجد ميل المستقيم بين (6/a,1/6) و(1/6,6/a)، حيث a≠0، a≠36.",
+      "answer": "−1.",
+      "steps": [
+        "ميل المستقيم m=(y₂−y₁)/(x₂−x₁)؛ النقطتان (6/a,1/6) و(1/6,6/a).",
+        "البسط 6/a−1/6 = (36−a)/(6a)، والمقام 1/6−6/a = (a−36)/(6a).",
+        "بما أن a≠0 وa≠36 فإن القسمة معرفة؛ البسط سالب المقام، وبالتالي m=−1."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g11.unified.u02.l03.slope_points"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "−1."
+    },
+    {
+      "id": "Q58",
+      "topic": "ميل بين نقطتين بمعامل",
+      "prompt": "أوجد ميل المستقيم بين (7/a,1/7) و(1/7,7/a)، حيث a≠0، a≠49.",
+      "answer": "−1.",
+      "steps": [
+        "ميل المستقيم m=(y₂−y₁)/(x₂−x₁)؛ النقطتان (7/a,1/7) و(1/7,7/a).",
+        "البسط 7/a−1/7 = (49−a)/(7a)، والمقام 1/7−7/a = (a−49)/(7a).",
+        "بما أن a≠0 وa≠49 فإن القسمة معرفة؛ البسط سالب المقام، وبالتالي m=−1."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g11.unified.u02.l03.slope_points"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "−1."
+    },
+    {
+      "id": "Q59",
+      "topic": "نموذج عدسة",
+      "prompt": "إذا 1/x+1/y=1/60، عبر عن y بدلالة x، وماذا يحدث عند x=60؟",
+      "answer": "y=60x/(x−60)؛ x≠0،60. عند 60 لا توجد قيمة منتهية لـ y.",
+      "steps": [
+        "من 1/x+1/y=1/60 نحصل على 1/y=1/60−1/x=(x−60)/(60x).",
+        "نعكس الطرفين عندما x≠0،60: y=60x/(x−60).",
+        "عند x=60 تصبح 1/y=0، وهو مستحيل لقيمة y حقيقية منتهية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g11.unified.u06.l02.complex_sum"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "y=60x/(x−60)؛ x≠0،60. عند 60 لا توجد قيمة منتهية لـ y."
+    },
+    {
+      "id": "Q60",
+      "topic": "جمع نموذجين",
+      "prompt": "في نموذج رياضي افتراضي f(t)=2t/[2(t+1)(t+2)] وg(t)=3t/[(t+1)(t+2)]، t≥0. أوجد مجموعهما وقيمته عند t=4.",
+      "answer": "4t/[(t+1)(t+2)]؛ عند 4 يساوي 8/15.",
+      "steps": [
+        "نختصر f(t)=t/[(t+1)(t+2)]؛ مقام النموذج موجب عندما t≥0.",
+        "نجمع f+g=(t+3t)/[(t+1)(t+2)]=4t/[(t+1)(t+2)].",
+        "عند t=4 يكون المجموع 16/(5×6)=8/15."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "4t/[(t+1)(t+2)]؛ عند 4 يساوي 8/15."
+    },
+    {
+      "id": "Q61",
+      "topic": "فرق ترددين",
+      "prompt": "في نموذج افتراضي F(v)=500·340/(340−v)، قارن فرق التردد بين سرعتين a,b، واحسب عند a=40 وb=15.",
+      "answer": "170000(a−b)/[(340−a)(340−b)]؛ ≈43.59 Hz.",
+      "steps": [
+        "F(a)−F(b)=170000[1/(340−a)−1/(340−b)]، حيث a,b≠340.",
+        "بعد التوحيد يكون البسط 170000[(340−b)−(340−a)]=170000(a−b).",
+        "عند a=40 وb=15 يكون الفرق 4250000/(300×325)≈43.59 Hz."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "170000(a−b)/[(340−a)(340−b)]؛ ≈43.59 Hz."
+    },
+    {
+      "id": "Q62",
+      "topic": "نموذج زمن تعلم",
+      "prompt": "T(x)=5+12/x، x عدد المحاولات الموجب. حدد المجال، ارسم لـ0<x≤10، وجد T(20),T(40),T(100),T(200)، والحد عند تزايد x.",
+      "answer": "المجال الواقعي الأعداد الصحيحة الموجبة؛ 5.6،5.3،5.12،5.06؛ يقترب الزمن من 5 دون بلوغه.",
+      "steps": [
+        "x عدد محاولات، فالمجال الواقعي {1,2,3,…}؛ للدالة المستمرة المساعدة على الرسم x>0.",
+        "قيم x=1 إلى10 هي 17،11،9،8،7.4،7،≈6.714،6.5،≈6.333،6.2؛ نرسم نقاطًا للمجال الواقعي.",
+        "T(20)=5.6، T(40)=5.3، T(100)=5.12، T(200)=5.06.",
+        "لأن 12/x موجب ويتضاءل مع تزايد x، يقترب T من 5 دون أن يبلغه."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g11.unified.u03.l09.end_behavior"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q62-table",
+        "Q62-graph"
+      ],
+      "check": "المجال الواقعي الأعداد الصحيحة الموجبة؛ 5.6،5.3،5.12،5.06؛ يقترب الزمن من 5 دون بلوغه."
+    },
+    {
+      "id": "Q63",
+      "topic": "كسر مركب",
+      "prompt": "بسّط [3x^(−2)−(x+2)/x]/[2/(4−x^(−1))+4x^(−1)] وحدد القيود.",
+      "answer": "(3−x²−2x)(4x−1)/[x(2x²+16x−4)]؛ x≠0،1/4،−4±3√2.",
+      "steps": [
+        "نحوّل البسط 3/x²−(x+2)/x إلى (3−x²−2x)/x²؛ x≠0.",
+        "المقام 2x/(4x−1)+4/x=(2x²+16x−4)/[x(4x−1)]؛ x≠1/4.",
+        "أصفار 2x²+16x−4 هي −4±3√2 ويجب استبعادها لأن المقسوم عليه غير صفري.",
+        "نضرب في المقلوب ونختصر x؛ الناتج (3−x²−2x)(4x−1)/[x(2x²+16x−4)]."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.complex_sum",
+        "uae.g10.general.u06.l04.complex_fraction_sum",
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(3−x²−2x)(4x−1)/[x(2x²+16x−4)]؛ x≠0،1/4،−4±3√2."
+    },
+    {
+      "id": "Q64",
+      "topic": "تبرير وكتابة رياضية",
+      "prompt": "هل التعابير النسبية مغلقة تحت الجمع والطرح والضرب والقسمة على تعبير غير صفري؟",
+      "answer": "نعم جبريًا؛ النتائج نسب كثيرات حدود على المجال المشترك، والقسمة تتطلب مقسومًا عليه غير صفري.",
+      "steps": [
+        "إذا كانت A/B وC/D نسب كثيرات حدود، فـ B,D≠0 على المجال المشترك.",
+        "الجمع والطرح يعطيان (AD±BC)/(BD)، والضرب AC/(BD)؛ البسوط والمقامات كثيرات حدود.",
+        "القسمة تعطي AD/(BC) إذا C≠0؛ إذن الإغلاق جبري مع قيود المجال."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g11.unified.u06.l02.lcd_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "نعم جبريًا؛ النتائج نسب كثيرات حدود على المجال المشترك، والقسمة تتطلب مقسومًا عليه غير صفري."
+    },
+    {
+      "id": "Q65",
+      "topic": "تبرير وكتابة رياضية",
+      "prompt": "اكتب ثلاث أحاديات حد مضاعفها المشترك الأصغر 120a⁴b³c².",
+      "answer": "مثال: 24a⁴b، 15b³c²، 10a²bc.",
+      "steps": [
+        "نختار المعاملات 24=2³×3،15=3×5،10=2×5؛ المضاعف المشترك الأصغر 2³×3×5=120.",
+        "نختار القوى بحيث تكون القيم العظمى للأسس a⁴,b³,c²: 24a⁴b،15b³c²،10a²bc.",
+        "بأخذ أكبر قوة لكل متغير نحصل على 120a⁴b³c²."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g11.unified.u06.l02.lcd_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "مثال: 24a⁴b، 15b³c²، 10a²bc."
+    },
+    {
+      "id": "Q66",
+      "topic": "تبرير وكتابة رياضية",
+      "prompt": "اشرح طريقة جمع التعابير النسبية ذات المقامات المختلفة.",
+      "answer": "حلل المقامات، كوّن المضاعف المشترك الأصغر، وحّد المقامات، اجمع البسوط، اختصر واحفظ القيود.",
+      "steps": [
+        "نحلل المقامات ونستبعد أصفار المقامات الأصلية.",
+        "نكوّن المضاعف المشترك الأصغر بأخذ أكبر أس لكل عامل، ثم نضرب كل بسط ومقام بالعوامل الناقصة.",
+        "نجمع البسوط على المقام المشترك ثم نحلل ونختصر العوامل غير الصفرية؛ تبقى القيود الأصلية."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g11.unified.u06.l02.lcd_factor"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "حلل المقامات، كوّن المضاعف المشترك الأصغر، وحّد المقامات، اجمع البسوط، اختصر واحفظ القيود."
+    },
+    {
+      "id": "Q67",
+      "topic": "احتمال موزون",
+      "prompt": "سحب بطاقات: 80 طالبًا لكل منهم 3 بطاقات و120 طالبًا لكل منهم بطاقتان و160 طالبًا لكل منهم بطاقة. ما احتمال سحب بطاقة من المجموعة الأولى؟",
+      "answer": "240/640=3/8.",
+      "steps": [
+        "بطاقات المجموعة الأولى=80×3=240.",
+        "المجموع الكلي=240+120×2+160×1=640 بطاقة.",
+        "عند سحب بطاقة عشوائيًا بالتساوي يكون الاحتمال 240/640=3/8."
+      ],
+      "families": [
+        "uae.g10.general.u16.l05.three_category_probability"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "240/640=3/8."
+    },
+    {
+      "id": "Q68",
+      "topic": "مساحة شكل مركب",
+      "prompt": "مثلث قائم ضلعاه 9 و12 cm، ونصف دائرة قطرها الوتر. أوجد المساحة.",
+      "answer": "54+225π/8 cm².",
+      "steps": [
+        "مساحة المثلث=9×12/2=54 cm².",
+        "الوتر √(9²+12²)=15 cm؛ نصف قطر نصف الدائرة 15/2.",
+        "مساحة نصف الدائرة=½π(15/2)²=225π/8؛ المساحة الكلية 54+225π/8 cm²."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l01.dimensional_analysis"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q68-shape"
+      ],
+      "check": "54+225π/8 cm²."
+    },
+    {
+      "id": "Q69",
+      "topic": "نموذج عدد الكتب",
+      "prompt": "بعد إضافة b كتابًا أصبح عدد الكتب t أمثال العدد الأصلي. جد العدد الأصلي.",
+      "answer": "b/(t−1)، t>1.",
+      "steps": [
+        "ليكن العدد الأصلي n؛ بعد الإضافة يصبح n+b.",
+        "حسب المعطى n+b=tn، فنحصل على b=(t−1)n.",
+        "لأن t>1 يكون n=b/(t−1)."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "b/(t−1)، t>1."
+    },
+    {
+      "id": "Q70",
+      "topic": "معادلة نسبية",
+      "prompt": "إذا 3a/a+2/a=7، أوجد a.",
+      "answer": "a=1/2، a≠0.",
+      "steps": [
+        "المقام a يفرض a≠0.",
+        "نختصر 3a/a=3، ثم 3+2/a=7 ⇒ 2/a=4.",
+        "نضرب في a فنحصل على a=1/2؛ التحقق 3+2/(1/2)=7."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "a=1/2، a≠0."
+    },
+    {
+      "id": "Q71",
+      "topic": "مراجعة ضرب",
+      "prompt": "بسّط (−6ab/15c)×(10c²/9a²).",
+      "answer": "−4bc/(9a)، a,c≠0.",
+      "steps": [
+        "المقامات تفرض a,c≠0؛ نضرب البسطين والمقامين.",
+        "الناتج −60abc²/(135ca²)، ونختصر العامل العددي 15 والعاملين ac.",
+        "الناتج −4bc/(9a)، مع بقاء a,c≠0."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l01.monomial_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "−4bc/(9a)، a,c≠0."
+    },
+    {
+      "id": "Q72",
+      "topic": "مراجعة قسمة",
+      "prompt": "بسّط [(x²−y²)/(8y)]÷[(x+y)/(24y²)].",
+      "answer": "3y(x−y)، y≠0، x+y≠0.",
+      "steps": [
+        "نحلل x²−y²=(x−y)(x+y)، والقيود y≠0 وx+y≠0.",
+        "نضرب (x−y)(x+y)/(8y) في 24y²/(x+y).",
+        "نختصر x+y و8y فنحصل على 3y(x−y)."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l01.operation_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "3y(x−y)، y≠0، x+y≠0."
+    },
+    {
+      "id": "Q73",
+      "topic": "مراجعة قسمة",
+      "prompt": "بسّط [(x²−x−6)/(x+1)]÷[(x−3)/(x²−4)].",
+      "answer": "(x+2)²(x−2)/(x+1)، x≠−1،3،±2.",
+      "steps": [
+        "نحلل x²−x−6=(x−3)(x+2) وx²−4=(x−2)(x+2).",
+        "القيود x≠−1،3،±2؛ نضرب الكسر الأول في (x−2)(x+2)/(x−3).",
+        "نختصر x−3، فالناتج (x+2)²(x−2)/(x+1)."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l01.operation_normal_form"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "(x+2)²(x−2)/(x+1)، x≠−1،3،±2."
+    },
+    {
+      "id": "Q74",
+      "topic": "نموذج نمو أسي",
+      "prompt": "تتضاعف مجموعة بكتيرية افتراضية كل 30 دقيقة. أوجد ثابت النمو k في N=N₀e^(kt) حيث t بالدقائق، واكتب النموذج.",
+      "answer": "k=ln(2)/30؛ N=N₀·2^(t/30).",
+      "steps": [
+        "عند t=30 تكون N(30)=2N₀، إذن e^(30k)=2.",
+        "بأخذ ln نحصل على 30k=ln 2، أي k=ln(2)/30 لكل دقيقة.",
+        "نعوض في N=N₀e^(kt) فنحصل على N=N₀·2^(t/30)."
+      ],
+      "families": [
+        "uae.g10.general.u05.l08.continuous_growth_rate"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "k=ln(2)/30؛ N=N₀·2^(t/30)."
+    },
+    {
+      "id": "Q75",
+      "topic": "مراجعة رسم الجذر",
+      "prompt": "ارسم y=-1√(2x+(4))+(0) وحدد المجال والمدى.",
+      "answer": "x≥-2؛ y≤0؛ نقطة البداية (-2,0).",
+      "steps": [
+        "يشترط 2x+(4)≥0، لذا x≥-2.",
+        "عند x=-2 يكون ما تحت الجذر صفرًا؛ نقطة البداية (-2,0). لأن الجذر غير سالب ومعامله -1، فإن y≤0.",
+        "للرسم نختار ما تحت الجذر 1 ثم 4: النقطتان ((-3)/2,-1) و((0)/2,-2)؛ يمتد الفرع في جهة المجال."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l01.radical_domain_range"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q75-curve"
+      ],
+      "check": "x≥-2؛ y≤0؛ نقطة البداية (-2,0)."
+    },
+    {
+      "id": "Q76",
+      "topic": "مراجعة رسم الجذر",
+      "prompt": "ارسم y=1√(3x+(-6))+(0) وحدد المجال والمدى.",
+      "answer": "x≥2؛ y≥0؛ نقطة البداية (2,0).",
+      "steps": [
+        "يشترط 3x+(-6)≥0، لذا x≥2.",
+        "عند x=2 يكون ما تحت الجذر صفرًا؛ نقطة البداية (2,0). لأن الجذر غير سالب ومعامله 1، فإن y≥0.",
+        "للرسم نختار ما تحت الجذر 1 ثم 4: النقطتان ((7)/3,1) و((10)/3,2)؛ يمتد الفرع في جهة المجال."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l01.radical_domain_range"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q76-curve"
+      ],
+      "check": "x≥2؛ y≥0؛ نقطة البداية (2,0)."
+    },
+    {
+      "id": "Q77",
+      "topic": "مراجعة رسم الجذر",
+      "prompt": "ارسم y=1√(1x+(5))+(-2) وحدد المجال والمدى.",
+      "answer": "x≥-5؛ y≥-2؛ نقطة البداية (-5,-2).",
+      "steps": [
+        "يشترط 1x+(5)≥0، لذا x≥-5.",
+        "عند x=-5 يكون ما تحت الجذر صفرًا؛ نقطة البداية (-5,-2). لأن الجذر غير سالب ومعامله 1، فإن y≥-2.",
+        "للرسم نختار ما تحت الجذر 1 ثم 4: النقطتان ((-4)/1,-1) و((-1)/1,0)؛ يمتد الفرع في جهة المجال."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l01.radical_domain_range"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q77-curve"
+      ],
+      "check": "x≥-5؛ y≥-2؛ نقطة البداية (-5,-2)."
+    },
+    {
+      "id": "Q78",
+      "topic": "مراجعة رسم الجذر",
+      "prompt": "ارسم y=-1√(1x+(3))+(6) وحدد المجال والمدى.",
+      "answer": "x≥-3؛ y≤6؛ نقطة البداية (-3,6).",
+      "steps": [
+        "يشترط 1x+(3)≥0، لذا x≥-3.",
+        "عند x=-3 يكون ما تحت الجذر صفرًا؛ نقطة البداية (-3,6). لأن الجذر غير سالب ومعامله -1، فإن y≤6.",
+        "للرسم نختار ما تحت الجذر 1 ثم 4: النقطتان ((-2)/1,5) و((1)/1,4)؛ يمتد الفرع في جهة المجال."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l01.radical_domain_range"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q78-curve"
+      ],
+      "check": "x≥-3؛ y≤6؛ نقطة البداية (-3,6)."
+    },
+    {
+      "id": "Q79",
+      "topic": "مراجعة رسم الجذر",
+      "prompt": "ارسم y=1√(4x+(-8))+(3) وحدد المجال والمدى.",
+      "answer": "x≥2؛ y≥3؛ نقطة البداية (2,3).",
+      "steps": [
+        "يشترط 4x+(-8)≥0، لذا x≥2.",
+        "عند x=2 يكون ما تحت الجذر صفرًا؛ نقطة البداية (2,3). لأن الجذر غير سالب ومعامله 1، فإن y≥3.",
+        "للرسم نختار ما تحت الجذر 1 ثم 4: النقطتان ((9)/4,4) و((12)/4,5)؛ يمتد الفرع في جهة المجال."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l01.radical_domain_range"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q79-curve"
+      ],
+      "check": "x≥2؛ y≥3؛ نقطة البداية (2,3)."
+    },
+    {
+      "id": "Q80",
+      "topic": "مراجعة رسم الجذر",
+      "prompt": "ارسم y=2√(-3x+(6))+(2) وحدد المجال والمدى.",
+      "answer": "x≤2؛ y≥2؛ نقطة البداية (2,2).",
+      "steps": [
+        "يشترط -3x+(6)≥0، لذا x≤2.",
+        "عند x=2 يكون ما تحت الجذر صفرًا؛ نقطة البداية (2,2). لأن الجذر غير سالب ومعامله 2، فإن y≥2.",
+        "للرسم نختار ما تحت الجذر 1 ثم 4: النقطتان ((-5)/-3,4) و((-2)/-3,6)؛ يمتد الفرع في جهة المجال."
+      ],
+      "families": [
+        "uae.g11.unified.u05.l01.radical_domain_range"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q80-curve"
+      ],
+      "check": "x≤2؛ y≥2؛ نقطة البداية (2,2)."
+    },
+    {
+      "id": "Q81",
+      "topic": "مراجعة جذور المعادلات",
+      "prompt": "حل 4x+10=0 واذكر عدد الجذور ونوعها.",
+      "answer": "x=−5/2؛ جذر حقيقي واحد.",
+      "steps": [
+        "نطرح 10 من الطرفين: 4x=−10.",
+        "نقسم على 4: x=−10/4=−5/2.",
+        "المعادلة خطية ذات معامل غير صفري؛ لها جذر حقيقي واحد، والتحقق 4(−5/2)+10=0."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l06.all_roots_exact"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x=−5/2؛ جذر حقيقي واحد."
+    },
+    {
+      "id": "Q82",
+      "topic": "مراجعة جذور المعادلات",
+      "prompt": "حل 3x²−4x+5=0 واذكر عدد الجذور ونوعها.",
+      "answer": "x=(2±i√11)/3؛ جذران غير حقيقيين.",
+      "steps": [
+        "المميز Δ=(−4)²−4×3×5=16−60=−44.",
+        "من القانون العام x=(4±√(−44))/6=(4±2i√11)/6.",
+        "الناتج (2±i√11)/3؛ جذران مركبان غير حقيقيين مترافقان."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l06.all_roots_exact"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x=(2±i√11)/3؛ جذران غير حقيقيين."
+    },
+    {
+      "id": "Q83",
+      "topic": "مراجعة جذور المعادلات",
+      "prompt": "حل x³+16x=0 واذكر عدد الجذور ونوعها.",
+      "answer": "x=0،±4i؛ واحد حقيقي واثنان غير حقيقيين.",
+      "steps": [
+        "نستخرج العامل x: x³+16x=x(x²+16).",
+        "إما x=0 أو x²=−16.",
+        "الجذور 0 و±4i؛ واحد حقيقي واثنان غير حقيقيين."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l06.all_roots_exact"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x=0،±4i؛ واحد حقيقي واثنان غير حقيقيين."
+    },
+    {
+      "id": "Q84",
+      "topic": "مراجعة جذور المعادلات",
+      "prompt": "حل x⁴−16=0 واذكر عدد الجذور ونوعها.",
+      "answer": "x=±2،±2i؛ جذران حقيقيان واثنان غير حقيقيين.",
+      "steps": [
+        "نحلل فرق مربعين: x⁴−16=(x²−4)(x²+4).",
+        "من x²−4=0 نجد x=±2؛ ومن x²+4=0 نجد x=±2i.",
+        "إذن جذران حقيقيان وجذران غير حقيقيين."
+      ],
+      "families": [
+        "uae.g11.unified.u04.l06.all_roots_exact"
+      ],
+      "teacherReview": true,
+      "visualIds": [],
+      "check": "x=±2،±2i؛ جذران حقيقيان واثنان غير حقيقيين."
+    },
+    {
+      "id": "Q85",
+      "topic": "مراجعة رسم قطع مكافئ",
+      "prompt": "ارسم y=3(x−(-2))²+(1).",
+      "answer": "الرأس (-2,1)، محور التماثل x=-2، الاتجاه لأعلى.",
+      "steps": [
+        "الصيغة الرأسية y=a(x−h)²+k تعطي h=-2 وk=1 وa=3.",
+        "الرأس (-2,1) ومحور التماثل x=-2؛ يفتح لأعلى لأن a موجب.",
+        "نأخذ x=-4 وx=0 فنجد y=13 في الحالتين؛ نرسم النقطتين والرأس والمنحنى المتناظر."
+      ],
+      "families": [
+        "uae.g10.general.u04.l07.vertex_h",
+        "uae.g10.general.u04.l07.vertex_k"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q85-curve"
+      ],
+      "check": "الرأس (-2,1)، محور التماثل x=-2، الاتجاه لأعلى."
+    },
+    {
+      "id": "Q86",
+      "topic": "مراجعة رسم قطع مكافئ",
+      "prompt": "ارسم y=-1(x−(4))²+(-2).",
+      "answer": "الرأس (4,-2)، محور التماثل x=4، الاتجاه لأسفل.",
+      "steps": [
+        "الصيغة الرأسية y=a(x−h)²+k تعطي h=4 وk=-2 وa=-1.",
+        "الرأس (4,-2) ومحور التماثل x=4؛ يفتح لأسفل لأن a سالب.",
+        "نأخذ x=2 وx=6 فنجد y=-6 في الحالتين؛ نرسم النقطتين والرأس والمنحنى المتناظر."
+      ],
+      "families": [
+        "uae.g10.general.u04.l07.vertex_h",
+        "uae.g10.general.u04.l07.vertex_k"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q86-curve"
+      ],
+      "check": "الرأس (4,-2)، محور التماثل x=4، الاتجاه لأسفل."
+    },
+    {
+      "id": "Q87",
+      "topic": "مراجعة رسم قطع مكافئ",
+      "prompt": "ارسم y=1/4(x−(2))²+(3).",
+      "answer": "الرأس (2,3)، محور التماثل x=2، الاتجاه لأعلى.",
+      "steps": [
+        "الصيغة الرأسية y=a(x−h)²+k تعطي h=2 وk=3 وa=0.25.",
+        "الرأس (2,3) ومحور التماثل x=2؛ يفتح لأعلى لأن a موجب.",
+        "نأخذ x=0 وx=4 فنجد y=4 في الحالتين؛ نرسم النقطتين والرأس والمنحنى المتناظر."
+      ],
+      "families": [
+        "uae.g10.general.u04.l07.vertex_h",
+        "uae.g10.general.u04.l07.vertex_k"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q87-curve"
+      ],
+      "check": "الرأس (2,3)، محور التماثل x=2، الاتجاه لأعلى."
+    },
+    {
+      "id": "Q88",
+      "topic": "مراجعة رسم قطع مكافئ",
+      "prompt": "ارسم y=1/2(x−(-3))²+(-4).",
+      "answer": "الرأس (-3,-4)، محور التماثل x=-3، الاتجاه لأعلى.",
+      "steps": [
+        "الصيغة الرأسية y=a(x−h)²+k تعطي h=-3 وk=-4 وa=0.5.",
+        "الرأس (-3,-4) ومحور التماثل x=-3؛ يفتح لأعلى لأن a موجب.",
+        "نأخذ x=-5 وx=-1 فنجد y=-2 في الحالتين؛ نرسم النقطتين والرأس والمنحنى المتناظر."
+      ],
+      "families": [
+        "uae.g10.general.u04.l07.vertex_h",
+        "uae.g10.general.u04.l07.vertex_k"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q88-curve"
+      ],
+      "check": "الرأس (-3,-4)، محور التماثل x=-3، الاتجاه لأعلى."
+    },
+    {
+      "id": "Q89",
+      "topic": "مراجعة رسم قطع مكافئ",
+      "prompt": "ارسم y=x²+8x+9.",
+      "answer": "الرأس (-4,-7)، محور التماثل x=-4، الاتجاه لأعلى.",
+      "steps": [
+        "نكمل المربع: x²+8x+9=(x+4)²−16+9=(x+4)²−7.",
+        "الرأس (−4,−7)، محور التماثل x=−4، والقطع مفتوح لأعلى.",
+        "نرسم الرأس ونقطتين متناظرتين مثل (−3,−6)،(−5,−6)، ثم (−2,−3)،(−6,−3)."
+      ],
+      "families": [
+        "uae.g10.general.u04.l07.vertex_h",
+        "uae.g10.general.u04.l07.vertex_k"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q89-curve"
+      ],
+      "check": "الرأس (-4,-7)، محور التماثل x=-4، الاتجاه لأعلى."
+    },
+    {
+      "id": "Q90",
+      "topic": "مراجعة رسم قطع مكافئ",
+      "prompt": "ارسم y=x²−10x+19.",
+      "answer": "الرأس (5,-6)، محور التماثل x=5، الاتجاه لأعلى.",
+      "steps": [
+        "نكمل المربع: x²−10x+19=(x−5)²−25+19=(x−5)²−6.",
+        "الرأس (5,−6)، محور التماثل x=5، والقطع مفتوح لأعلى.",
+        "نرسم الرأس ونقطتين متناظرتين (4,−5)،(6,−5)، ثم (3,−2)،(7,−2)."
+      ],
+      "families": [
+        "uae.g10.general.u04.l07.vertex_h",
+        "uae.g10.general.u04.l07.vertex_k"
+      ],
+      "teacherReview": true,
+      "visualIds": [
+        "Q90-curve"
+      ],
+      "check": "الرأس (5,-6)، محور التماثل x=5، الاتجاه لأعلى."
+    },
+    {
+      "id": "COOLDOWN",
+      "topic": "جمع وطرح تعابير نسبية",
+      "prompt": "بسّط (3)/(x−2) − (5)/(x^2−x−2) وحدد المجال الأصلي.",
+      "answer": "(3x−2)/((x+1)(x−2))؛ x≠-1،2",
+      "steps": [
+        "حلل المقامات وحدد القيم المستبعدة.",
+        "كوّن المقام المشترك الأصغر واضرب كل بسط بالعوامل الناقصة.",
+        "اجمع البسوط مع توزيع إشارة الطرح، ثم اختصر مع حفظ القيود."
+      ],
+      "families": [
+        "uae.g11.unified.u06.l02.sum_polynomial",
+        "uae.g10.general.u06.l04.unlike_denominator_linear_coefficient",
+        "uae.g10.general.u06.l04.unlike_denominator_constant"
+      ],
+      "teacherReview": false,
+      "visualIds": [],
+      "check": "(3x−2)/((x+1)(x−2))؛ x≠-1،2"
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "G2",
+      "physicalPage": 84,
+      "printedPage": 434,
+      "item": "INTRO",
+      "group": "INTRO",
+      "expected": "نموذج تغير التردد",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 85,
+      "printedPage": 435,
+      "item": "RULE",
+      "group": "RULE",
+      "expected": "قانون الجمع والطرح",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 84,
+      "printedPage": 434,
+      "item": "EX1A",
+      "group": "EX1A",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 84,
+      "printedPage": 434,
+      "item": "G1A",
+      "group": "G1A",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 84,
+      "printedPage": 434,
+      "item": "EX1B",
+      "group": "EX1B",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 84,
+      "printedPage": 434,
+      "item": "G1B",
+      "group": "G1B",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 85,
+      "printedPage": 435,
+      "item": "EX2",
+      "group": "EX2",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 85,
+      "printedPage": 435,
+      "item": "G2A",
+      "group": "G2A",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 85,
+      "printedPage": 435,
+      "item": "G2B",
+      "group": "G2B",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 85,
+      "printedPage": 435,
+      "item": "EX3",
+      "group": "EX3",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 85,
+      "printedPage": 435,
+      "item": "G3A",
+      "group": "G3A",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 85,
+      "printedPage": 435,
+      "item": "G3B",
+      "group": "G3B",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 86,
+      "printedPage": 436,
+      "item": "EX4",
+      "group": "EX4",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 86,
+      "printedPage": 436,
+      "item": "EX5",
+      "group": "EX5",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 86,
+      "printedPage": 436,
+      "item": "G4A",
+      "group": "G4A",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 86,
+      "printedPage": 436,
+      "item": "G4B",
+      "group": "G4B",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 86,
+      "printedPage": 436,
+      "item": "G5A",
+      "group": "G5A",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 86,
+      "printedPage": 436,
+      "item": "G5B",
+      "group": "G5B",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 86,
+      "printedPage": 436,
+      "item": "G5C",
+      "group": "G5C",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 86,
+      "printedPage": 436,
+      "item": "G5D",
+      "group": "G5D",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q1",
+      "group": "Q1",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q2",
+      "group": "Q2",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q18",
+      "group": "Q18",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q19",
+      "group": "Q19",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q41",
+      "group": "Q41",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q42",
+      "group": "Q42",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q3",
+      "group": "Q3",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q4",
+      "group": "Q4",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q20",
+      "group": "Q20",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q21",
+      "group": "Q21",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q43",
+      "group": "Q43",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q44",
+      "group": "Q44",
+      "expected": "المضاعف المشترك الأصغر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q5",
+      "group": "Q5",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q6",
+      "group": "Q6",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q7",
+      "group": "Q7",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q8",
+      "group": "Q8",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q22",
+      "group": "Q22",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q23",
+      "group": "Q23",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q24",
+      "group": "Q24",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q25",
+      "group": "Q25",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q26",
+      "group": "Q26",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q27",
+      "group": "Q27",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q45",
+      "group": "Q45",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q46",
+      "group": "Q46",
+      "expected": "مقامات أحادية الحدود",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q9",
+      "group": "Q9",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q10",
+      "group": "Q10",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q11",
+      "group": "Q11",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q12",
+      "group": "Q12",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q28",
+      "group": "Q28",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q29",
+      "group": "Q29",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q30",
+      "group": "Q30",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q31",
+      "group": "Q31",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q32",
+      "group": "Q32",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q33",
+      "group": "Q33",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q47",
+      "group": "Q47",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q48",
+      "group": "Q48",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q50",
+      "group": "Q50",
+      "expected": "جمع وطرح تعابير نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q14",
+      "group": "Q14",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q15",
+      "group": "Q15",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q16",
+      "group": "Q16",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q17",
+      "group": "Q17",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q36",
+      "group": "Q36",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q37",
+      "group": "Q37",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q38",
+      "group": "Q38",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q39",
+      "group": "Q39",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q51",
+      "group": "Q51",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q52",
+      "group": "Q52",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "item": "Q63",
+      "group": "Q63",
+      "expected": "كسر مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q13",
+      "group": "Q13",
+      "expected": "محيط مستطيل",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "item": "Q34",
+      "group": "Q34",
+      "expected": "نموذج حموضة",
+      "parts": [
+        "التبسيط",
+        "التعويض"
+      ],
+      "printedParts": true,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q35",
+      "group": "Q35",
+      "expected": "مسافة هندسية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q40",
+      "group": "Q40",
+      "expected": "نموذج إنتاج",
+      "parts": [
+        "التبسيط",
+        "التعويض"
+      ],
+      "printedParts": true,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q49",
+      "group": "Q49",
+      "expected": "جمع وطرح تعابير متعددة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q53",
+      "group": "Q53",
+      "expected": "فرق طولين",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q54",
+      "group": "Q54",
+      "expected": "زمن رحلة",
+      "parts": [
+        "زمن الجزء الأول",
+        "زمن الجزء الثاني",
+        "الزمن الكلي"
+      ],
+      "printedParts": true,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q55",
+      "group": "Q55",
+      "expected": "ميل بين نقطتين بمعامل",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q56",
+      "group": "Q56",
+      "expected": "ميل بين نقطتين بمعامل",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q57",
+      "group": "Q57",
+      "expected": "ميل بين نقطتين بمعامل",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "item": "Q58",
+      "group": "Q58",
+      "expected": "ميل بين نقطتين بمعامل",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "item": "Q59",
+      "group": "Q59",
+      "expected": "نموذج عدسة",
+      "parts": [
+        "إيجاد الدالة",
+        "تفسير القيد"
+      ],
+      "printedParts": true,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "item": "Q60",
+      "group": "Q60",
+      "expected": "جمع نموذجين",
+      "parts": [
+        "الجمع",
+        "التعويض"
+      ],
+      "printedParts": true,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "item": "Q61",
+      "group": "Q61",
+      "expected": "فرق ترددين",
+      "parts": [
+        "التعبير",
+        "التعويض"
+      ],
+      "printedParts": true,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "item": "Q62",
+      "group": "Q62",
+      "expected": "نموذج زمن تعلم",
+      "parts": [
+        "المجال",
+        "الرسم",
+        "الجدول",
+        "النهاية"
+      ],
+      "printedParts": true,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "item": "Q64",
+      "group": "Q64",
+      "expected": "تبرير وكتابة رياضية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "item": "Q65",
+      "group": "Q65",
+      "expected": "تبرير وكتابة رياضية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "item": "Q66",
+      "group": "Q66",
+      "expected": "تبرير وكتابة رياضية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q67",
+      "group": "Q67",
+      "expected": "احتمال موزون",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q68",
+      "group": "Q68",
+      "expected": "مساحة شكل مركب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q69",
+      "group": "Q69",
+      "expected": "نموذج عدد الكتب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q70",
+      "group": "Q70",
+      "expected": "معادلة نسبية",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q71",
+      "group": "Q71",
+      "expected": "مراجعة ضرب",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q72",
+      "group": "Q72",
+      "expected": "مراجعة قسمة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q73",
+      "group": "Q73",
+      "expected": "مراجعة قسمة",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q74",
+      "group": "Q74",
+      "expected": "نموذج نمو أسي",
+      "parts": [
+        "ثابت النمو",
+        "النموذج"
+      ],
+      "printedParts": true,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q75",
+      "group": "Q75",
+      "expected": "مراجعة رسم الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q76",
+      "group": "Q76",
+      "expected": "مراجعة رسم الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q77",
+      "group": "Q77",
+      "expected": "مراجعة رسم الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q78",
+      "group": "Q78",
+      "expected": "مراجعة رسم الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q79",
+      "group": "Q79",
+      "expected": "مراجعة رسم الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q80",
+      "group": "Q80",
+      "expected": "مراجعة رسم الجذر",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q81",
+      "group": "Q81",
+      "expected": "مراجعة جذور المعادلات",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q82",
+      "group": "Q82",
+      "expected": "مراجعة جذور المعادلات",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q83",
+      "group": "Q83",
+      "expected": "مراجعة جذور المعادلات",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q84",
+      "group": "Q84",
+      "expected": "مراجعة جذور المعادلات",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q85",
+      "group": "Q85",
+      "expected": "مراجعة رسم قطع مكافئ",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q86",
+      "group": "Q86",
+      "expected": "مراجعة رسم قطع مكافئ",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q87",
+      "group": "Q87",
+      "expected": "مراجعة رسم قطع مكافئ",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q88",
+      "group": "Q88",
+      "expected": "مراجعة رسم قطع مكافئ",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q89",
+      "group": "Q89",
+      "expected": "مراجعة رسم قطع مكافئ",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    },
+    {
+      "book": "G2",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "item": "Q90",
+      "group": "Q90",
+      "expected": "مراجعة رسم قطع مكافئ",
+      "parts": [],
+      "printedParts": false,
+      "sourceStatus": "ORIGINAL_EQUIVALENT_AUTHORED_STATIC_SOURCE_REVIEW"
+    }
+  ],
+  "visibleParentInventory": [
+    {
+      "book": "G2",
+      "item": "Q1",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q2",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q18",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q19",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q41",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q42",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q3",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q4",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q20",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q21",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q43",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q44",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q5",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q6",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q7",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q8",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q22",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q23",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q24",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q25",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q26",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q27",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q45",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q46",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q9",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q10",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q11",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q12",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q28",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q29",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q30",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q31",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q32",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q33",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q47",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q48",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q50",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q14",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q15",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q16",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q17",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q36",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q37",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q38",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q39",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q51",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q52",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q63",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q13",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q34",
+      "physicalPage": 87,
+      "printedPage": 437,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q35",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q40",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q49",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q53",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q54",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q55",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q56",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q57",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q58",
+      "physicalPage": 88,
+      "printedPage": 438,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q59",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q60",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q61",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q62",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q64",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q65",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q66",
+      "physicalPage": 89,
+      "printedPage": 439,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q67",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q68",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q69",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q70",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q71",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q72",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q73",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q74",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q75",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q76",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q77",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q78",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q79",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q80",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q81",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q82",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q83",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q84",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q85",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q86",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q87",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q88",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q89",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    },
+    {
+      "book": "G2",
+      "item": "Q90",
+      "physicalPage": 90,
+      "printedPage": 440,
+      "mapped": true
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "sourceElementId": "G11-039-G2-VIS-RULE-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 85,
+        "printedPage": 435,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "قانون الجمع والطرح",
+      "originalEquivalentGroup": "RULE",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q13-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 87,
+        "printedPage": 437,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "محيط مستطيل",
+      "originalEquivalentGroup": "Q13",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q35-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 88,
+        "printedPage": 438,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مسافة هندسية",
+      "originalEquivalentGroup": "Q35",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q62-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 89,
+        "printedPage": 439,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "نموذج زمن تعلم",
+      "originalEquivalentGroup": "Q62",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/3",
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q68-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مساحة شكل مركب",
+      "originalEquivalentGroup": "Q68",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q75-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم الجذر",
+      "originalEquivalentGroup": "Q75",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q76-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم الجذر",
+      "originalEquivalentGroup": "Q76",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q77-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم الجذر",
+      "originalEquivalentGroup": "Q77",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q78-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم الجذر",
+      "originalEquivalentGroup": "Q78",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q79-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم الجذر",
+      "originalEquivalentGroup": "Q79",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q80-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم الجذر",
+      "originalEquivalentGroup": "Q80",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q85-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم قطع مكافئ",
+      "originalEquivalentGroup": "Q85",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q86-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم قطع مكافئ",
+      "originalEquivalentGroup": "Q86",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q87-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم قطع مكافئ",
+      "originalEquivalentGroup": "Q87",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q88-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم قطع مكافئ",
+      "originalEquivalentGroup": "Q88",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q89-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم قطع مكافئ",
+      "originalEquivalentGroup": "Q89",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    },
+    {
+      "sourceElementId": "G11-039-G2-VIS-Q90-VIS",
+      "sourceLocation": {
+        "book": "G2",
+        "physicalPage": 90,
+        "printedPage": 440,
+        "sourcePdfSha256": "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+        "sourcePdfPath": "02-1.pdf",
+        "selectedSourceEdition": "2019–2020",
+        "term": "T2",
+        "originalPathway": "General"
+      },
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
+      "elementCategory": "source_visual_function",
+      "expectedMathematics": "مراجعة رسم قطع مكافئ",
+      "originalEquivalentGroup": "Q90",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ],
+      "sourceStatus": "ORIGINAL_VISUAL_FUNCTION_AUTHORED_STATIC_SOURCE_REVIEW",
+      "rightsStatus": "ORIGINAL_EQUIVALENT_NO_PUBLISHER_ART",
+      "testsRun": "WRITTEN_NOT_RUN",
+      "humanReviewRequired": true
+    }
+  ],
+  "remainingGaps": [],
+  "sourceElementDenominatorVerified": true,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u06-l02-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "13a5e5d14b2e1697ed90c34f936cdfbf534a5cbb8d8afd4fcd32d0b28ea4b335",
+  "sourceLimitations": [
+    {
+      "id": "G11-039-COOLDOWN",
+      "reason": "Teacher-only original not inspected.",
+      "status": "ORIGINAL_EQUIVALENT_FOR_KNOWN_SKILL",
+      "alternative": "Original skill-aligned cooldown authored."
+    },
+    {
+      "id": "G11-039-SOURCE-SCOPE",
+      "reason": "Approved index specifies G2 only.",
+      "status": "VISIBLE_EDITION_SCOPE_REVIEWED",
+      "alternative": "G2 PDF84–90 reviewed; no unsupported edition claim."
+    }
+  ],
+  "sourceInventoryStatus": "VISIBLE_NUMBERED_INSTRUCTIONAL_AND_SOURCE_VISUAL_INVENTORY_STATICALLY_AUTHORED"
+}

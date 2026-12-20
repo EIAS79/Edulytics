@@ -119,6 +119,7 @@ public sealed class PracticeVisualFamilyCoverageTests
         Assert.NotEmpty(families);
 
         var engine = new ExactSkillContractQuestionEngine();
+        var missingRenderers = new List<string>();
         foreach (var family in families)
         {
             Assert.True(
@@ -152,11 +153,16 @@ public sealed class PracticeVisualFamilyCoverageTests
             var json = JsonSerializer.Serialize(new { parameters = first.Parameters });
             var svg = PracticeMathVisualRenderer.RenderSvg(family, json);
 
-            Assert.False(
-                string.IsNullOrWhiteSpace(svg),
-                $"Visual Practice family has no deterministic SVG renderer: {family}; exact generated parameters: {json}");
+            if (string.IsNullOrWhiteSpace(svg))
+            {
+                missingRenderers.Add($"{family}; exact generated parameters: {json}");
+                continue;
+            }
             Assert.StartsWith("<svg", svg!, StringComparison.Ordinal);
             Assert.Contains("</svg>", svg!, StringComparison.Ordinal);
         }
+        Assert.True(missingRenderers.Count == 0,
+            $"Visual Practice families without deterministic SVG renderers ({missingRenderers.Count}):\n" +
+            string.Join("\n", missingRenderers));
     }
 }

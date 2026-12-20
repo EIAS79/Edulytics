@@ -123,12 +123,24 @@ public sealed class LessonPracticeInteractionRegistryTests
             x.FamilyId.StartsWith("uae.g10.general.", StringComparison.Ordinal)).ToArray();
         // 545 previously registered interactions plus 23 rational and 96 remaining G10 candidate families.
         Assert.Equal(664, grade10.Length);
+        var uaeGrade11 = LessonPracticeInteractionRegistry.All
+            .Where(x => x.FamilyId.StartsWith("uae.g11.unified.", StringComparison.Ordinal))
+            .ToArray();
+        Assert.Equal(629, uaeGrade11.Length);
+        // Three existing shared exact families gained lesson routing in the
+        // G11 release; count them separately from the preserved legacy cohort.
+        var sharedG11Routed = LessonPracticeInteractionRegistry.All
+            .Where(x => x.FamilyId is "calculus.polynomial.derivative.exact" or
+                "calculus.polynomial.definite_integral.exact" or
+                "statistics.mean.arithmetic.exact")
+            .ToArray();
+        Assert.Equal(3, sharedG11Routed.Length);
         Assert.Equal(1691,
             LessonPracticeInteractionRegistry.All.Count - grade10.Length -
             algebra2.Length - uaeGrade1.Length - uaeGrade2.Length -
             uaeGrade3.Length - uaeGrade4.Length - uaeGrade5.Length -
             uaeGrade6.Length - uaeGrade7.Length - uaeGrade8.Length -
-            uaeGrade9.Length);
+            uaeGrade9.Length - uaeGrade11.Length - sharedG11Routed.Length);
 
         Assert.All(
             LessonPracticeInteractionRegistry.All,

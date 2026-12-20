@@ -1,0 +1,134 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:01",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u18.l01.study_design_choice"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u18.l01.study_design_choice",
+      "skillId": "supporting.statistics.data_collection",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-117-M3-25-E1a-ACTION-1",
+        "G11-117-M3-25-E1b-ACTION-1",
+        "G11-117-M3-25-G1A-ACTION-1",
+        "G11-117-M3-25-G1B-ACTION-1",
+        "G11-117-M3-25-E2a-ACTION-1",
+        "G11-117-M3-25-E2b-ACTION-1",
+        "G11-117-M3-25-G2A-ACTION-1",
+        "G11-117-M3-25-G2B-ACTION-1",
+        "G11-117-M3-26-E3a-ACTION-1",
+        "G11-117-M3-26-E3b-ACTION-1",
+        "G11-117-M3-26-G3A-ACTION-1",
+        "G11-117-M3-26-G3B-ACTION-1",
+        "G11-117-M3-28-Q1-ACTION-1",
+        "G11-117-M3-28-Q2-ACTION-1",
+        "G11-117-M3-28-Q3-ACTION-1",
+        "G11-117-M3-28-Q4-ACTION-1",
+        "G11-117-M3-28-Q10-ACTION-1",
+        "G11-117-M3-28-Q11-ACTION-1",
+        "G11-117-M3-28-Q12-ACTION-1",
+        "G11-117-M3-28-Q13-ACTION-1",
+        "G11-117-M3-29-Q14-ACTION-1",
+        "G11-117-M3-29-Q15-ACTION-1",
+        "G11-117-M3-29-Q16-ACTION-1",
+        "G11-117-M3-29-Q17-ACTION-1",
+        "G11-117-M3-28-Q5-ACTION-1",
+        "G11-117-M3-28-Q6-ACTION-1",
+        "G11-117-M3-29-Q18-ACTION-1",
+        "G11-117-M3-29-Q19-ACTION-1",
+        "G11-117-M3-29-Q20-ACTION-1",
+        "G11-117-M3-29-Q21-ACTION-1",
+        "G11-117-G2-182-E1a-ACTION-1",
+        "G11-117-G2-182-E1b-ACTION-1",
+        "G11-117-G2-182-G1A-ACTION-1",
+        "G11-117-G2-182-G1B-ACTION-1",
+        "G11-117-G2-182-E2a-ACTION-1",
+        "G11-117-G2-182-E2b-ACTION-1",
+        "G11-117-G2-182-G2A-ACTION-1",
+        "G11-117-G2-182-G2B-ACTION-1",
+        "G11-117-G2-183-E3a-ACTION-1",
+        "G11-117-G2-183-E3b-ACTION-1",
+        "G11-117-G2-183-G3A-ACTION-1",
+        "G11-117-G2-183-G3B-ACTION-1",
+        "G11-117-G2-185-Q1-ACTION-1",
+        "G11-117-G2-185-Q2-ACTION-1",
+        "G11-117-G2-185-Q3-ACTION-1",
+        "G11-117-G2-185-Q4-ACTION-1",
+        "G11-117-G2-185-Q10-ACTION-1",
+        "G11-117-G2-185-Q11-ACTION-1",
+        "G11-117-G2-185-Q12-ACTION-1",
+        "G11-117-G2-185-Q13-ACTION-1",
+        "G11-117-G2-186-Q14-ACTION-1",
+        "G11-117-G2-186-Q15-ACTION-1",
+        "G11-117-G2-186-Q16-ACTION-1",
+        "G11-117-G2-186-Q17-ACTION-1",
+        "G11-117-G2-185-Q5-ACTION-1",
+        "G11-117-G2-185-Q6-ACTION-1",
+        "G11-117-G2-186-Q18-ACTION-1",
+        "G11-117-G2-186-Q19-ACTION-1",
+        "G11-117-G2-186-Q20-ACTION-1",
+        "G11-117-G2-186-Q21-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u16.l04.simulation_relative_frequency"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u16.l04.simulation_relative_frequency",
+      "sourceActionIds": [
+        "G11-117-M3-30-Q276-ACTION-1",
+        "G11-117-M3-30-Q278-ACTION-1",
+        "G11-117-G2-187-Q276-ACTION-1",
+        "G11-117-G2-187-Q278-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u16.l04.simulation_relative_frequency",
+    "uae.g11.unified.u18.l01.study_design_choice"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson117SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-117-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-117-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u18-l01-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

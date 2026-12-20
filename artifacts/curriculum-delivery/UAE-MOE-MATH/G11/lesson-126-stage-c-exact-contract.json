@@ -1,0 +1,77 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:04",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [],
+  "implementedFamilies": [],
+  "reusedFamilies": [
+    "g12.precalculus.u12.l01.polynomial_limit",
+    "g12.precalculus.u12.l02.removable_limit",
+    "uae.g11.unified.u03.l09.end_behavior"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "g12.precalculus.u12.l01.polynomial_limit",
+      "sourceActionIds": [
+        "G11-126-M3-187-E1a-ACTION-1",
+        "G11-126-M3-188-E2a-ACTION-1",
+        "G11-126-M3-194-Q1-ACTION-1",
+        "G11-126-M3-194-Q3-ACTION-1",
+        "G11-126-M3-194-Q5-ACTION-1",
+        "G11-126-M3-194-Q7-ACTION-1",
+        "G11-126-M3-194-Q9-ACTION-1",
+        "G11-126-M3-194-Q12-ACTION-1",
+        "G11-126-M3-194-Q13-ACTION-1",
+        "G11-126-M3-194-Q15-ACTION-1",
+        "G11-126-M3-194-Q17-ACTION-1",
+        "G11-126-M3-194-Q18-ACTION-1",
+        "G11-126-M3-194-Q20-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "g12.precalculus.u12.l02.removable_limit",
+      "sourceActionIds": [
+        "G11-126-M3-189-E3a-ACTION-1",
+        "G11-126-M3-189-E3b-ACTION-1",
+        "G11-126-M3-194-Q23-ACTION-1",
+        "G11-126-M3-194-Q25-ACTION-1",
+        "G11-126-M3-194-Q27-ACTION-1",
+        "G11-126-M3-194-Q29-ACTION-1",
+        "G11-126-M3-194-Q31-ACTION-1",
+        "G11-126-M3-194-Q33-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u03.l09.end_behavior",
+      "sourceActionIds": [
+        "G11-126-M3-191-E5a-ACTION-1",
+        "G11-126-M3-191-E5b-ACTION-1",
+        "G11-126-M3-191-E5c-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "g12.precalculus.u12.l01.polynomial_limit",
+    "g12.precalculus.u12.l02.removable_limit",
+    "uae.g11.unified.u03.l09.end_behavior"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson126SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-126-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-126-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u19-l04-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

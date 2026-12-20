@@ -1,0 +1,24 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:09",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPartialFractionsTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "full-family-contracts",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPartialFractionsTests.cs",
+      "detail": "All ten new shared-engine families, 21 modes and 3 denominators; generation, routing, correct and invalid responses."
+    },
+    {
+      "id": "polynomial-identity",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPartialFractionsTests.cs",
+      "detail": "Distinct, repeated, quadratic and improper factors; omission or change of coefficient rejected by recombination."
+    },
+    {
+      "id": "end-behavior-and-error-analysis",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedPartialFractionsTests.cs",
+      "detail": "Proper remainder limit, correct and incorrect candidate decomposition."
+    }
+  ]
+}

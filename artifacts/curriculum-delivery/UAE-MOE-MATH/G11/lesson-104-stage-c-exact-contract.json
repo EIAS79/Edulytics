@@ -1,0 +1,187 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:04",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u16.l04.geometric_context",
+    "uae.g11.unified.u16.l04.geometric_ratio_odd_gap"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u16.l04.geometric_context",
+      "skillId": "supporting.sequences.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    },
+    {
+      "family": "uae.g11.unified.u16.l04.geometric_ratio_odd_gap",
+      "skillId": "supporting.sequences.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-104-M2-243-Q39-ACTION-1",
+        "G11-104-M2-243-Q40-ACTION-1",
+        "G11-104-G2-150-Q39-ACTION-1",
+        "G11-104-G2-150-Q40-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u17.l03.geometric_finite_sum",
+    "uae.g10.general.u17.l03.geometric_nth_term"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u17.l03.geometric_finite_sum",
+      "sourceActionIds": [
+        "G11-104-M2-241-E4-ACTION-1",
+        "G11-104-M2-241-G4A-ACTION-1",
+        "G11-104-M2-241-G4B-ACTION-1",
+        "G11-104-M2-241-E5-ACTION-1",
+        "G11-104-M2-241-G5A-ACTION-1",
+        "G11-104-M2-241-G5B-ACTION-1",
+        "G11-104-M2-242-Q10-ACTION-1",
+        "G11-104-M2-242-Q11-ACTION-1",
+        "G11-104-M2-242-Q12-ACTION-1",
+        "G11-104-M2-243-Q17-ACTION-1",
+        "G11-104-M2-243-Q42-ACTION-1",
+        "G11-104-M2-243-Q43-ACTION-1",
+        "G11-104-M2-243-Q44-ACTION-1",
+        "G11-104-M2-243-Q45-ACTION-1",
+        "G11-104-M2-243-Q47-ACTION-1",
+        "G11-104-M2-243-Q48-ACTION-1",
+        "G11-104-M2-243-Q49-ACTION-1",
+        "G11-104-M2-243-Q50-ACTION-1",
+        "G11-104-M2-244-Q57-ACTION-1",
+        "G11-104-M2-244-Q60-ACTION-1",
+        "G11-104-M2-244-Q61-ACTION-1",
+        "G11-104-M2-246-T14-ACTION-1",
+        "G11-104-M2-246-T15-ACTION-1",
+        "G11-104-M2-246-T16-ACTION-1",
+        "G11-104-M2-246-T17-ACTION-1",
+        "G11-104-G2-148-E4-ACTION-1",
+        "G11-104-G2-148-G4A-ACTION-1",
+        "G11-104-G2-148-G4B-ACTION-1",
+        "G11-104-G2-148-E5-ACTION-1",
+        "G11-104-G2-148-G5A-ACTION-1",
+        "G11-104-G2-148-G5B-ACTION-1",
+        "G11-104-G2-149-Q10-ACTION-1",
+        "G11-104-G2-149-Q11-ACTION-1",
+        "G11-104-G2-149-Q12-ACTION-1",
+        "G11-104-G2-150-Q17-ACTION-1",
+        "G11-104-G2-150-Q42-ACTION-1",
+        "G11-104-G2-150-Q43-ACTION-1",
+        "G11-104-G2-150-Q44-ACTION-1",
+        "G11-104-G2-150-Q45-ACTION-1",
+        "G11-104-G2-150-Q47-ACTION-1",
+        "G11-104-G2-150-Q48-ACTION-1",
+        "G11-104-G2-150-Q50-ACTION-1",
+        "G11-104-G2-151-Q57-ACTION-1",
+        "G11-104-G2-151-Q60-ACTION-1",
+        "G11-104-G2-151-Q61-ACTION-1",
+        "G11-104-G2-153-T14-ACTION-1",
+        "G11-104-G2-153-T15-ACTION-1",
+        "G11-104-G2-153-T16-ACTION-1",
+        "G11-104-G2-153-T17-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g10.general.u17.l03.geometric_nth_term",
+      "sourceActionIds": [
+        "G11-104-M2-239-E1-ACTION-1",
+        "G11-104-M2-239-G1-ACTION-1",
+        "G11-104-M2-242-Q1-ACTION-1",
+        "G11-104-M2-243-Q18-ACTION-1",
+        "G11-104-M2-243-Q19-ACTION-1",
+        "G11-104-M2-243-Q20-ACTION-1",
+        "G11-104-M2-243-Q21-ACTION-1",
+        "G11-104-M2-243-Q22-ACTION-1",
+        "G11-104-M2-244-Q58-ACTION-1",
+        "G11-104-M2-244-Q59-ACTION-1",
+        "G11-104-M2-245-Q75-ACTION-1",
+        "G11-104-M2-246-T11-ACTION-1",
+        "G11-104-M2-246-T12-ACTION-1",
+        "G11-104-G2-146-E1-ACTION-1",
+        "G11-104-G2-146-G1-ACTION-1",
+        "G11-104-G2-149-Q1-ACTION-1",
+        "G11-104-G2-150-Q18-ACTION-1",
+        "G11-104-G2-150-Q19-ACTION-1",
+        "G11-104-G2-150-Q20-ACTION-1",
+        "G11-104-G2-150-Q21-ACTION-1",
+        "G11-104-G2-150-Q22-ACTION-1",
+        "G11-104-G2-151-Q58-ACTION-1",
+        "G11-104-G2-151-Q59-ACTION-1",
+        "G11-104-G2-152-Q75-ACTION-1",
+        "G11-104-G2-153-T11-ACTION-1",
+        "G11-104-G2-153-T12-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u17.l03.geometric_finite_sum",
+    "uae.g10.general.u17.l03.geometric_nth_term",
+    "uae.g11.unified.u16.l04.geometric_context",
+    "uae.g11.unified.u16.l04.geometric_ratio_odd_gap"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson104SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-104-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-104-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l04-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

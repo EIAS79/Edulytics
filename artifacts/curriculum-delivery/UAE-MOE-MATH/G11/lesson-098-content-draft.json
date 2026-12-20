@@ -1,0 +1,4609 @@
+{
+  "schemaVersion": 1,
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:03",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "sourceBodyPages": [
+    {
+      "book": "M2",
+      "file": "متقدم 02 .pdf",
+      "location": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+      "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+      "edition": "UNKNOWN",
+      "start": 174,
+      "count": 9,
+      "printedStart": 501,
+      "review": "DIRECT_LOCAL_VISUAL_REVIEW"
+    }
+  ],
+  "sourceElementDenominatorVerified": false,
+  "visibleSourceActionDenominatorReconciled": true,
+  "sourceParityPercent": null,
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "remainingGaps": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "indexCode": "G11-098",
+  "title": "الصور القطبية والديكارتية للمعادلات",
+  "sections": [
+    {
+      "title": "من القطبية إلى الديكارتية",
+      "explanation": "نستعمل الشعاع الموجه وإسقاطيه على المحورين؛ القيم السالبة لنصف القطر جزء من التمثيل.",
+      "example": "(4,π/2) تعطي (0,4)."
+    },
+    {
+      "title": "من الديكارتية إلى القطبية",
+      "explanation": "المقدار الموجب من فيثاغورس؛ الزاوية من atan2 مع الربع الصحيح. عند القطب كل زاوية تمثله.",
+      "example": "(−3,0) تعطي (3,π)."
+    },
+    {
+      "title": "المعادلات والتحويل",
+      "explanation": "استبدل المتغيرات وفق الهويات؛ التحويل يجب أن يحفظ مجموعة النقاط ومجال التعريف.",
+      "example": "r=3 يكافئ x²+y²=9."
+    },
+    {
+      "title": "الدوائر",
+      "explanation": "الدوائر المارة بالقطب تبسط بضرب أو قسمة r بعد فحص القطب. الدائرة العامة تحتفظ بالحد الثابت.",
+      "example": "r=6sinθ ⇒ x²+(y−3)²=9."
+    },
+    {
+      "title": "المستقيمات والقطوع",
+      "explanation": "استعمل المعادلة الضمنية r(Acosθ+Bsinθ)=d؛ وللقطع المكافئ أو الزائد عوض المربعات ثم بسط.",
+      "example": "r=2secθ ⇒ x=2."
+    },
+    {
+      "title": "المجال والقيود",
+      "explanation": "القسمة على r أو على دالة مثلثية قد تستبعد حلولاً؛ ضرب مقام صفري أو تربيع طرفين قد يضيف حلولاً.",
+      "example": "r=(4cosθ+4sinθ)/(cos²θ−sin²θ) يستبعد cosθ=±sinθ."
+    },
+    {
+      "title": "التطبيقات والتحويلات المتقدمة",
+      "explanation": "يمكن استخدام التحويل في نماذج المستشعرات والدوائر الاتجاهية؛ وفي الفضاء نضيف زاوية ارتفاع أو زاوية من z.",
+      "example": "a+bi يمثل (a,b) ثم يحول إلى مقدار وزاوية."
+    }
+  ],
+  "equivalentGroups": [
+    {
+      "id": "E1a",
+      "physicalPage": 174,
+      "printedPage": 501,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (6,(1/6)π) إلى ديكارتية.",
+      "answer": "(6cos(30°),6sin(30°))≈(5.196,3.000)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=6 والزاوية (1/6)π تكافئ 30°.",
+        "x=6cos(30°)≈5.196.",
+        "y=6sin(30°)≈3.000؛ إذن النقطة (5.196,3.000)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1b",
+      "physicalPage": 175,
+      "printedPage": 502,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (-4,135°) إلى ديكارتية.",
+      "answer": "(-4cos(135°),-4sin(135°))≈(2.828,-2.828)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=-4 والزاوية 135° تكافئ 135°.",
+        "x=-4cos(135°)≈2.828.",
+        "y=-4sin(135°)≈-2.828؛ إذن النقطة (2.828,-2.828)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E1c",
+      "physicalPage": 175,
+      "printedPage": 502,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (5,-120°) إلى ديكارتية.",
+      "answer": "(5cos(-120°),5sin(-120°))≈(-2.500,-4.330)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=5 والزاوية -120° تكافئ -120°.",
+        "x=5cos(-120°)≈-2.500.",
+        "y=5sin(-120°)≈-4.330؛ إذن النقطة (-2.500,-4.330)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1A",
+      "physicalPage": 175,
+      "printedPage": 502,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (-8,-120°) إلى ديكارتية.",
+      "answer": "(-8cos(-120°),-8sin(-120°))≈(4.000,6.928)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=-8 والزاوية -120° تكافئ -120°.",
+        "x=-8cos(-120°)≈4.000.",
+        "y=-8sin(-120°)≈6.928؛ إذن النقطة (4.000,6.928)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1B",
+      "physicalPage": 175,
+      "printedPage": 502,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (6,(1/3)π) إلى ديكارتية.",
+      "answer": "(6cos(60°),6sin(60°))≈(3.000,5.196)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=6 والزاوية (1/3)π تكافئ 60°.",
+        "x=6cos(60°)≈3.000.",
+        "y=6sin(60°)≈5.196؛ إذن النقطة (3.000,5.196)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G1C",
+      "physicalPage": 175,
+      "printedPage": 502,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (-5,45°) إلى ديكارتية.",
+      "answer": "(-5cos(45°),-5sin(45°))≈(-3.536,-3.536)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=-5 والزاوية 45° تكافئ 45°.",
+        "x=-5cos(45°)≈-3.536.",
+        "y=-5sin(45°)≈-3.536؛ إذن النقطة (-3.536,-3.536)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2a",
+      "physicalPage": 176,
+      "printedPage": 503,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (2,-3.4641016151377544) حيث 0≤θ<2π.",
+      "answer": "(4.000,5.236) و(-4.000,2.094) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((2)²+(-3.4641016151377544)²)≈4.000.",
+        "نحدد الزاوية بالراديان من atan2(-3.4641016151377544,2)، ونعدلها إلى [0,2π): θ≈5.236.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (4.000,5.236) و(-4,2.094) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E2b",
+      "physicalPage": 176,
+      "printedPage": 503,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-4,8) حيث 0≤θ<2π.",
+      "answer": "(8.944,2.034) و(-8.944,5.176) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((-4)²+(8)²)≈8.944.",
+        "نحدد الزاوية بالراديان من atan2(8,-4)، ونعدلها إلى [0,2π): θ≈2.034.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (8.944,2.034) و(-8.944,5.176) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2A",
+      "physicalPage": 176,
+      "printedPage": 503,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (7,9) حيث 0≤θ<2π.",
+      "answer": "(11.402,0.910) و(-11.402,4.051) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((7)²+(9)²)≈11.402.",
+        "نحدد الزاوية بالراديان من atan2(9,7)، ونعدلها إلى [0,2π): θ≈0.910.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (11.402,0.910) و(-11.402,4.051) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G2B",
+      "physicalPage": 176,
+      "printedPage": 503,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-8,-3) حيث 0≤θ<2π.",
+      "answer": "(8.544,3.500) و(-8.544,0.359) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((-8)²+(-3)²)≈8.544.",
+        "نحدد الزاوية بالراديان من atan2(-3,-8)، ونعدلها إلى [0,2π): θ≈3.500.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (8.544,3.500) و(-8.544,0.359) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3a",
+      "physicalPage": 177,
+      "printedPage": 504,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (6,300°) إلى ديكارتية.",
+      "answer": "(6cos(300°),6sin(300°))≈(3.000,-5.196)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=6 والزاوية 300° تكافئ 300°.",
+        "x=6cos(300°)≈3.000.",
+        "y=6sin(300°)≈-5.196؛ إذن النقطة (3.000,-5.196)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E3b",
+      "physicalPage": 177,
+      "printedPage": 504,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (4,9) حيث 0≤θ<2π.",
+      "answer": "(9.849,1.153) و(-9.849,4.294) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((4)²+(9)²)≈9.849.",
+        "نحدد الزاوية بالراديان من atan2(9,4)، ونعدلها إلى [0,2π): θ≈1.153.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (9.849,1.153) و(-9.849,4.294) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3A",
+      "physicalPage": 177,
+      "printedPage": 504,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (7,130°) إلى ديكارتية.",
+      "answer": "(7cos(130°),7sin(130°))≈(-4.500,5.362)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=7 والزاوية 130° تكافئ 130°.",
+        "x=7cos(130°)≈-4.500.",
+        "y=7sin(130°)≈5.362؛ إذن النقطة (-4.500,5.362)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G3B",
+      "physicalPage": 177,
+      "printedPage": 504,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-3,7) حيث 0≤θ<2π.",
+      "answer": "(7.616,1.976) و(-7.616,5.117) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((-3)²+(7)²)≈7.616.",
+        "نحدد الزاوية بالراديان من atan2(7,-3)، ونعدلها إلى [0,2π): θ≈1.976.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (7.616,1.976) و(-7.616,5.117) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4a",
+      "physicalPage": 178,
+      "printedPage": 505,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (x−(3))²+(y−(0))²=9 إلى قطبية وحدد المنحنى.",
+      "answer": "r=6cosθ+(0)sinθ؛ دائرة مركزها (3,0) ونصف قطرها 3.",
+      "steps": [
+        "نوسع معادلة الدائرة ذات المركز (3,0) ونصف القطر 3: x²+y²−(6)x−(0)y=0.",
+        "بالتعويض x=r cosθ وy=r sinθ وx²+y²=r²: r²−r(6cosθ+(0)sinθ)=0.",
+        "عندما r≠0 نختصر r فنجد r=6cosθ+(0)sinθ. وبما أن الدائرة تمر بالقطب، يبقى القطب ضمن المحل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E4b",
+      "physicalPage": 178,
+      "printedPage": 505,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل y=2x² إلى قطبية.",
+      "answer": "r sinθ=2r²cos²θ؛ أو r=sinθ/(2cos²θ) حيث cosθ≠0 مع تمثيل القطب.",
+      "steps": [
+        "نعوض y=r sinθ وx=r cosθ في y=2x².",
+        "نحصل على r sinθ=2r²cos²θ، وهي صيغة تحفظ القطب أيضاً.",
+        "عند r≠0 وcosθ≠0 نقسم فنجد r=sinθ/(2cos²θ)؛ القطب يمثل أيضاً عند r=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4A",
+      "physicalPage": 178,
+      "printedPage": 505,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (x−(0))²+(y−(4))²=16 إلى قطبية وحدد المنحنى.",
+      "answer": "r=0cosθ+(8)sinθ؛ دائرة مركزها (0,4) ونصف قطرها 4.",
+      "steps": [
+        "نوسع معادلة الدائرة ذات المركز (0,4) ونصف القطر 4: x²+y²−(0)x−(8)y=0.",
+        "بالتعويض x=r cosθ وy=r sinθ وx²+y²=r²: r²−r(0cosθ+(8)sinθ)=0.",
+        "عندما r≠0 نختصر r فنجد r=0cosθ+(8)sinθ. وبما أن الدائرة تمر بالقطب، يبقى القطب ضمن المحل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G4B",
+      "physicalPage": 178,
+      "printedPage": 505,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل x²−y²=4 إلى قطبية.",
+      "answer": "r²cos2θ=4",
+      "steps": [
+        "نعوض x=r cosθ وy=r sinθ.",
+        "فتصبح المعادلة r²cos²θ−r²sin²θ=4.",
+        "من cos2θ=cos²θ−sin²θ نحصل على r²cos2θ=4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5a",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل θ=30° إلى ديكارتية مع r∈ℝ.",
+      "answer": "y=(√3/3)x",
+      "steps": [
+        "من x=r cos30° وy=r sin30°، وبما أن cos30°≠0 يمكن حذف r.",
+        "الميل y/x=tan30° للنقاط غير القطبية، وبذلك y=(√3/3)x.",
+        "بما أن r حقيقي يشمل الصفر والسالب، فالمحل المستقيم الكامل المار بالأصل، وليس شعاعاً فقط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5b",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=6 إلى ديكارتية وحدد المنحنى.",
+      "answer": "(x−(0))²+(y−(0))²=36؛ دائرة مركزها (0,0) ونصف قطرها 6.",
+      "steps": [
+        "المعادلة تثبت البعد عن القطب عند 6.",
+        "بالتربيع r²=36 ونعوض x²+y²=r².",
+        "إذن x²+y²=36؛ دائرة مركزها الأصل ونصف قطرها 6."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "E5c",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=0cosθ+(-6)sinθ إلى ديكارتية وحدد المنحنى.",
+      "answer": "(x−(0))²+(y−(-3))²=9؛ دائرة مركزها (0,-3) ونصف قطرها 3.",
+      "steps": [
+        "نضرب المعادلة في r: r²=0r cosθ+(-6)r sinθ.",
+        "بالتعويض تصبح x²+y²=0x+(-6)y.",
+        "نكمل المربع: (x−(0))²+(y−(-3))²=9؛ دائرة مركزها (0,-3) ونصف قطرها 3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5A",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=4 إلى ديكارتية وحدد المنحنى.",
+      "answer": "(x−(0))²+(y−(0))²=16؛ دائرة مركزها (0,0) ونصف قطرها 4.",
+      "steps": [
+        "المعادلة تثبت البعد عن القطب عند 4.",
+        "بالتربيع r²=16 ونعوض x²+y²=r².",
+        "إذن x²+y²=16؛ دائرة مركزها الأصل ونصف قطرها 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5B",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل θ=60° إلى ديكارتية مع r∈ℝ.",
+      "answer": "y=√3x",
+      "steps": [
+        "من x=r cos60° وy=r sin60°، وبما أن cos60°≠0 يمكن حذف r.",
+        "الميل y/x=tan60° للنقاط غير القطبية، وبذلك y=√3x.",
+        "بما أن r حقيقي يشمل الصفر والسالب، فالمحل المستقيم الكامل المار بالأصل، وليس شعاعاً فقط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "G5C",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=4cosθ+(0)sinθ إلى ديكارتية وحدد المنحنى.",
+      "answer": "(x−(2))²+(y−(0))²=4؛ دائرة مركزها (2,0) ونصف قطرها 2.",
+      "steps": [
+        "نضرب المعادلة في r: r²=4r cosθ+(0)r sinθ.",
+        "بالتعويض تصبح x²+y²=4x+(0)y.",
+        "نكمل المربع: (x−(2))²+(y−(0))²=4؛ دائرة مركزها (2,0) ونصف قطرها 2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q1",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (4,(1/4)π) إلى ديكارتية.",
+      "answer": "(4cos(45°),4sin(45°))≈(2.828,2.828)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=4 والزاوية (1/4)π تكافئ 45°.",
+        "x=4cos(45°)≈2.828.",
+        "y=4sin(45°)≈2.828؛ إذن النقطة (2.828,2.828)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (0.5,(1/2)π) إلى ديكارتية.",
+      "answer": "(0.5cos(90°),0.5sin(90°))≈(0.000,0.500)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=0.5 والزاوية (1/2)π تكافئ 90°.",
+        "x=0.5cos(90°)≈0.000.",
+        "y=0.5sin(90°)≈0.500؛ إذن النقطة (0.000,0.500)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.axis_cartesian_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q3",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (6,240°) إلى ديكارتية.",
+      "answer": "(6cos(240°),6sin(240°))≈(-3.000,-5.196)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=6 والزاوية 240° تكافئ 240°.",
+        "x=6cos(240°)≈-3.000.",
+        "y=6sin(240°)≈-5.196؛ إذن النقطة (-3.000,-5.196)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q4",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (3.5,250°) إلى ديكارتية.",
+      "answer": "(3.5cos(250°),3.5sin(250°))≈(-1.197,-3.289)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=3.5 والزاوية 250° تكافئ 250°.",
+        "x=3.5cos(250°)≈-1.197.",
+        "y=3.5sin(250°)≈-3.289؛ إذن النقطة (-1.197,-3.289)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q5",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (-3,(4/3)π) إلى ديكارتية.",
+      "answer": "(-3cos(240°),-3sin(240°))≈(1.500,2.598)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=-3 والزاوية (4/3)π تكافئ 240°.",
+        "x=-3cos(240°)≈1.500.",
+        "y=-3sin(240°)≈2.598؛ إذن النقطة (1.500,2.598)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q6",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (-12,-70°) إلى ديكارتية.",
+      "answer": "(-12cos(-70°),-12sin(-70°))≈(-4.104,11.276)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=-12 والزاوية -70° تكافئ -70°.",
+        "x=-12cos(-70°)≈-4.104.",
+        "y=-12sin(-70°)≈11.276؛ إذن النقطة (-4.104,11.276)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q7",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (4,(1/2)π) إلى ديكارتية.",
+      "answer": "(4cos(90°),4sin(90°))≈(0.000,4.000)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=4 والزاوية (1/2)π تكافئ 90°.",
+        "x=4cos(90°)≈0.000.",
+        "y=4sin(90°)≈4.000؛ إذن النقطة (0.000,4.000)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.axis_cartesian_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q8",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (0.75,(3/4)π) إلى ديكارتية.",
+      "answer": "(0.75cos(135°),0.75sin(135°))≈(-0.530,0.530)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=0.75 والزاوية (3/4)π تكافئ 135°.",
+        "x=0.75cos(135°)≈-0.530.",
+        "y=0.75sin(135°)≈0.530؛ إذن النقطة (-0.530,0.530)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q9",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (-3,270°) إلى ديكارتية.",
+      "answer": "(-3cos(270°),-3sin(270°))≈(0.000,3.000)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=-3 والزاوية 270° تكافئ 270°.",
+        "x=-3cos(270°)≈0.000.",
+        "y=-3sin(270°)≈3.000؛ إذن النقطة (0.000,3.000)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.axis_cartesian_exact"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q10",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (5,210°) إلى ديكارتية.",
+      "answer": "(5cos(210°),5sin(210°))≈(-4.330,-2.500)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=5 والزاوية 210° تكافئ 210°.",
+        "x=5cos(210°)≈-4.330.",
+        "y=5sin(210°)≈-2.500؛ إذن النقطة (-4.330,-2.500)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q11",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (-2,(-1/6)π) إلى ديكارتية.",
+      "answer": "(-2cos(-30°),-2sin(-30°))≈(-1.732,1.000)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=-2 والزاوية (-1/6)π تكافئ -30°.",
+        "x=-2cos(-30°)≈-1.732.",
+        "y=-2sin(-30°)≈1.000؛ إذن النقطة (-1.732,1.000)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q12",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (6,(1/3)π) إلى ديكارتية.",
+      "answer": "(6cos(60°),6sin(60°))≈(3.000,5.196)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=6 والزاوية (1/3)π تكافئ 60°.",
+        "x=6cos(60°)≈3.000.",
+        "y=6sin(60°)≈5.196؛ إذن النقطة (3.000,5.196)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q13",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (8,11) حيث 0≤θ<2π.",
+      "answer": "(13.601,0.942) و(-13.601,4.084) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((8)²+(11)²)≈13.601.",
+        "نحدد الزاوية بالراديان من atan2(11,8)، ونعدلها إلى [0,2π): θ≈0.942.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (13.601,0.942) و(-13.601,4.084) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q14",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-12,5) حيث 0≤θ<2π.",
+      "answer": "(13.000,2.747) و(-13.000,5.888) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((-12)²+(5)²)≈13.000.",
+        "نحدد الزاوية بالراديان من atan2(5,-12)، ونعدلها إلى [0,2π): θ≈2.747.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (13.000,2.747) و(-13,5.888) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q15",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-5,-11) حيث 0≤θ<2π.",
+      "answer": "(12.083,4.286) و(-12.083,1.144) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((-5)²+(-11)²)≈12.083.",
+        "نحدد الزاوية بالراديان من atan2(-11,-5)، ونعدلها إلى [0,2π): θ≈4.286.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (12.083,4.286) و(-12.083,1.144) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q16",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (5,-12) حيث 0≤θ<2π.",
+      "answer": "(13.000,5.107) و(-13.000,1.966) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((5)²+(-12)²)≈13.000.",
+        "نحدد الزاوية بالراديان من atan2(-12,5)، ونعدلها إلى [0,2π): θ≈5.107.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (13.000,5.107) و(-13,1.966) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q17",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (3,-4) حيث 0≤θ<2π.",
+      "answer": "(5.000,5.356) و(-5.000,2.214) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((3)²+(-4)²)≈5.000.",
+        "نحدد الزاوية بالراديان من atan2(-4,3)، ونعدلها إلى [0,2π): θ≈5.356.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (5.000,5.356) و(-5,2.214) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q18",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (0,-150) حيث 0≤θ<2π.",
+      "answer": "(150.000,4.712) و(-150.000,1.571) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((0)²+(-150)²)≈150.000.",
+        "نحدد الزاوية بالراديان من atan2(-150,0)، ونعدلها إلى [0,2π): θ≈4.712.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (150.000,4.712) و(-150,1.571) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q20",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-12,12) حيث 0≤θ<2π.",
+      "answer": "(16.971,2.356) و(-16.971,5.498) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((-12)²+(12)²)≈16.971.",
+        "نحدد الزاوية بالراديان من atan2(12,-12)، ونعدلها إلى [0,2π): θ≈2.356.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (16.971,2.356) و(-16.971,5.498) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q21",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (50,-30) حيث 0≤θ<2π.",
+      "answer": "(58.310,5.743) و(-58.310,2.601) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((50)²+(-30)²)≈58.310.",
+        "نحدد الزاوية بالراديان من atan2(-30,50)، ونعدلها إلى [0,2π): θ≈5.743.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (58.310,5.743) و(-58.31,2.601) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q23",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (2,-2) حيث 0≤θ<2π.",
+      "answer": "(2.828,5.498) و(-2.828,2.356) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((2)²+(-2)²)≈2.828.",
+        "نحدد الزاوية بالراديان من atan2(-2,2)، ونعدلها إلى [0,2π): θ≈5.498.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (2.828,5.498) و(-2.828,2.356) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q24",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (3,1.7320508075688772) حيث 0≤θ<2π.",
+      "answer": "(3.464,0.524) و(-3.464,3.665) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((3)²+(1.7320508075688772)²)≈3.464.",
+        "نحدد الزاوية بالراديان من atan2(1.7320508075688772,3)، ونعدلها إلى [0,2π): θ≈0.524.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (3.464,0.524) و(-3.464,3.665) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q19",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (a,3a)، a>0 إلى قطبية؛ أعط تمثيلين ضمن دورة.",
+      "answer": "(a√10,arctan3)، (−a√10,π+arctan3)",
+      "steps": [
+        "لأن a>0، تكون النقطة (a,3a) في الربع الأول.",
+        "نحسب r=√(a²+9a²)=a√10، وtanθ=3 فيكون θ=arctan3.",
+        "التمثيل الثاني بعكس إشارة r وإضافة π: (−a√10,π+arctan3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q22",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (3b,−4b)، b>0 إلى قطبية؛ أعط تمثيلين.",
+      "answer": "(5b,2π−arctan(4/3))، (−5b,π−arctan(4/3))",
+      "steps": [
+        "لأن b>0، النقطة (3b,−4b) في الربع الرابع.",
+        "المقدار r=√(9b²+16b²)=5b، والزاوية في دورة موجبة 2π−arctan(4/3).",
+        "بالتكافؤ مع نصف قطر سالب نحصل على (−5b,π−arctan(4/3))."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25a",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "من مرجع محلي، موقع يقع على بعد 2 km باتجاه N53°E. ما مسافتا الشرق والشمال؟",
+      "answer": "1.597 km شرقاً؛ 1.204 km شمالاً.",
+      "steps": [
+        "الاتجاه N53°E يعني زاوية 53° من الشمال نحو الشرق.",
+        "المركبة الشرقية =2sin53°≈1.597 km.",
+        "المركبة الشمالية =2cos53°≈1.204 km."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q25b",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-2.5,-0.6) حيث 0≤θ<2π.",
+      "answer": "(2.571,3.377) و(-2.571,0.236) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((-2.5)²+(-0.6)²)≈2.571.",
+        "نحدد الزاوية بالراديان من atan2(-0.6,-2.5)، ونعدلها إلى [0,2π): θ≈3.377.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (2.571,3.377) و(-2.571,0.236) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q26",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (1)x+(0)y=-3 إلى قطبية.",
+      "answer": "r=-3/(1cosθ+(0)sinθ)",
+      "steps": [
+        "نعوض x=r cosθ وy=r sinθ في 1x+(0)y=-3.",
+        "نستخرج r عاملاً مشتركاً: r(1cosθ+(0)sinθ)=-3.",
+        "لأن الطرف الأيمن غير صفري، المقام لا يساوي صفراً على المحل؛ بالقسمة نحصل على r=-3/(1cosθ+(0)sinθ)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q27",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (x−(-4))²+(y−(0))²=16 إلى قطبية وحدد المنحنى.",
+      "answer": "r=-8cosθ+(0)sinθ؛ دائرة مركزها (-4,0) ونصف قطرها 4.",
+      "steps": [
+        "نوسع معادلة الدائرة ذات المركز (-4,0) ونصف القطر 4: x²+y²−(-8)x−(0)y=0.",
+        "بالتعويض x=r cosθ وy=r sinθ وx²+y²=r²: r²−r(-8cosθ+(0)sinθ)=0.",
+        "عندما r≠0 نختصر r فنجد r=-8cosθ+(0)sinθ. وبما أن الدائرة تمر بالقطب، يبقى القطب ضمن المحل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q28",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (0)x+(1)y=-4 إلى قطبية.",
+      "answer": "r=-4/(0cosθ+(1)sinθ)",
+      "steps": [
+        "نعوض x=r cosθ وy=r sinθ في 0x+(1)y=-4.",
+        "نستخرج r عاملاً مشتركاً: r(0cosθ+(1)sinθ)=-4.",
+        "لأن الطرف الأيمن غير صفري، المقام لا يساوي صفراً على المحل؛ بالقسمة نحصل على r=-4/(0cosθ+(1)sinθ)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q29",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل x=2y² إلى قطبية.",
+      "answer": "r cosθ=2r²sin²θ؛ أو r=cosθ/(2sin²θ) ضمن المجال المناسب.",
+      "steps": [
+        "نعوض x=r cosθ وy=r sinθ في x=2y².",
+        "نحصل على r cosθ=2r²sin²θ، وهي صيغة تشمل القطب.",
+        "للنقاط غير القطبية ومع sinθ≠0 نقسم فنجد r=cosθ/(2sin²θ)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q30",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (x−(3))²+(y−(0))²=9 إلى قطبية وحدد المنحنى.",
+      "answer": "r=6cosθ+(0)sinθ؛ دائرة مركزها (3,0) ونصف قطرها 3.",
+      "steps": [
+        "نوسع معادلة الدائرة ذات المركز (3,0) ونصف القطر 3: x²+y²−(6)x−(0)y=0.",
+        "بالتعويض x=r cosθ وy=r sinθ وx²+y²=r²: r²−r(6cosθ+(0)sinθ)=0.",
+        "عندما r≠0 نختصر r فنجد r=6cosθ+(0)sinθ. وبما أن الدائرة تمر بالقطب، يبقى القطب ضمن المحل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q31",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (x−2)²−y²=4 إلى قطبية.",
+      "answer": "r²cos2θ−4r cosθ=0",
+      "steps": [
+        "نوسع (x−2)²−y²=4 فتصبح x²−y²−4x=0.",
+        "نعوض x=r cosθ وy=r sinθ فنجد r²(cos²θ−sin²θ)−4r cosθ=0.",
+        "بهوية cos2θ تكون r²cos2θ−4r cosθ=0، دون قسمة قد تستبعد القطب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q32",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (x−(0))²+(y−(-4))²=16 إلى قطبية وحدد المنحنى.",
+      "answer": "r=0cosθ+(-8)sinθ؛ دائرة مركزها (0,-4) ونصف قطرها 4.",
+      "steps": [
+        "نوسع معادلة الدائرة ذات المركز (0,-4) ونصف القطر 4: x²+y²−(0)x−(-8)y=0.",
+        "بالتعويض x=r cosθ وy=r sinθ وx²+y²=r²: r²−r(0cosθ+(-8)sinθ)=0.",
+        "عندما r≠0 نختصر r فنجد r=0cosθ+(-8)sinθ. وبما أن الدائرة تمر بالقطب، يبقى القطب ضمن المحل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q33",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل y=√3x إلى قطبية مع r حقيقي.",
+      "answer": "θ=π/3",
+      "steps": [
+        "نعوض y=r sinθ وx=r cosθ في y=√3x.",
+        "للنقاط غير القطبية نحصل على tanθ=√3، أي θ=π/3 بتكرار π.",
+        "نختار θ=π/3 مع r حقيقي؛ القيم السالبة ترسم الشعاع المعاكس، وr=0 يمثل الأصل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q34",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (x−(0))²+(y−(-2))²=4 إلى قطبية وحدد المنحنى.",
+      "answer": "r=0cosθ+(-4)sinθ؛ دائرة مركزها (0,-2) ونصف قطرها 2.",
+      "steps": [
+        "نوسع معادلة الدائرة ذات المركز (0,-2) ونصف القطر 2: x²+y²−(0)x−(-4)y=0.",
+        "بالتعويض x=r cosθ وy=r sinθ وx²+y²=r²: r²−r(0cosθ+(-4)sinθ)=0.",
+        "عندما r≠0 نختصر r فنجد r=0cosθ+(-4)sinθ. وبما أن الدائرة تمر بالقطب، يبقى القطب ضمن المحل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q35",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (x−(0))²+(y−(6))²=36 إلى قطبية وحدد المنحنى.",
+      "answer": "r=0cosθ+(12)sinθ؛ دائرة مركزها (0,6) ونصف قطرها 6.",
+      "steps": [
+        "نوسع معادلة الدائرة ذات المركز (0,6) ونصف القطر 6: x²+y²−(0)x−(12)y=0.",
+        "بالتعويض x=r cosθ وy=r sinθ وx²+y²=r²: r²−r(0cosθ+(12)sinθ)=0.",
+        "عندما r≠0 نختصر r فنجد r=0cosθ+(12)sinθ. وبما أن الدائرة تمر بالقطب، يبقى القطب ضمن المحل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q36",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=0cosθ+(4)sinθ إلى ديكارتية وحدد المنحنى.",
+      "answer": "(x−(0))²+(y−(2))²=4؛ دائرة مركزها (0,2) ونصف قطرها 2.",
+      "steps": [
+        "نضرب المعادلة في r: r²=0r cosθ+(4)r sinθ.",
+        "بالتعويض تصبح x²+y²=0x+(4)y.",
+        "نكمل المربع: (x−(0))²+(y−(2))²=4؛ دائرة مركزها (0,2) ونصف قطرها 2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q37",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل θ=-60° إلى ديكارتية مع r∈ℝ.",
+      "answer": "y=−√3x",
+      "steps": [
+        "من x=r cos-60° وy=r sin-60°، وبما أن cos-60°≠0 يمكن حذف r.",
+        "الميل y/x=tan-60° للنقاط غير القطبية، وبذلك y=−√3x.",
+        "بما أن r حقيقي يشمل الصفر والسالب، فالمحل المستقيم الكامل المار بالأصل، وليس شعاعاً فقط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q38",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=8 إلى ديكارتية وحدد المنحنى.",
+      "answer": "(x−(0))²+(y−(0))²=64؛ دائرة مركزها (0,0) ونصف قطرها 8.",
+      "steps": [
+        "المعادلة تثبت البعد عن القطب عند 8.",
+        "بالتربيع r²=64 ونعوض x²+y²=r².",
+        "إذن x²+y²=64؛ دائرة مركزها الأصل ونصف قطرها 8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q39",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=6cosθ+(0)sinθ إلى ديكارتية وحدد المنحنى.",
+      "answer": "(x−(3))²+(y−(0))²=9؛ دائرة مركزها (3,0) ونصف قطرها 3.",
+      "steps": [
+        "نضرب المعادلة في r: r²=6r cosθ+(0)r sinθ.",
+        "بالتعويض تصبح x²+y²=6x+(0)y.",
+        "نكمل المربع: (x−(3))²+(y−(0))²=9؛ دائرة مركزها (3,0) ونصف قطرها 3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q40",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل tanθ=3 إلى ديكارتية.",
+      "answer": "y=3x",
+      "steps": [
+        "من tanθ=sinθ/cosθ نحصل على sinθ=3cosθ حيث cosθ≠0.",
+        "نضرب في r ثم نعوض r sinθ=y وr cosθ=x.",
+        "فتكون y=3x، والمستقيم يضم الأصل عند r=0."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q41",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=6/(0cosθ+(1)sinθ) إلى ديكارتية.",
+      "answer": "(0)x+(1)y=6",
+      "steps": [
+        "نضرب في المقام غير الصفري 0cosθ+(1)sinθ.",
+        "نجد 0r cosθ+(1)r sinθ=6.",
+        "نعوض x,y فنحصل على 0x+(1)y=6؛ هذا مستقيم لا يمر بالقطب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q42",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=−5 إلى ديكارتية.",
+      "answer": "x²+y²=25",
+      "steps": [
+        "المعادلة r=−5 تعني أن البعد الهندسي عن القطب |r|=5.",
+        "بتربيعها r²=25، ونعوض r²=x²+y².",
+        "إذن x²+y²=25؛ دائرة مركزها الأصل ونصف قطرها 5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q43",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل cotθ=−5 إلى ديكارتية.",
+      "answer": "x=−5y",
+      "steps": [
+        "نكتب cotθ=cosθ/sinθ=−5 حيث sinθ≠0.",
+        "نضرب في sinθ ثم في r فنجد r cosθ=−5r sinθ.",
+        "بالتعويض x=−5y، ويشمل الأصل أيضاً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q44",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل θ=135° إلى ديكارتية مع r∈ℝ.",
+      "answer": "y=−x",
+      "steps": [
+        "من x=r cos135° وy=r sin135°، وبما أن cos135°≠0 يمكن حذف r.",
+        "الميل y/x=tan135° للنقاط غير القطبية، وبذلك y=−x.",
+        "بما أن r حقيقي يشمل الصفر والسالب، فالمحل المستقيم الكامل المار بالأصل، وليس شعاعاً فقط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q45",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=2/(1cosθ+(0)sinθ) إلى ديكارتية.",
+      "answer": "(1)x+(0)y=2",
+      "steps": [
+        "نضرب في المقام غير الصفري 1cosθ+(0)sinθ.",
+        "نجد 1r cosθ+(0)r sinθ=2.",
+        "نعوض x,y فنحصل على 1x+(0)y=2؛ هذا مستقيم لا يمر بالقطب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46a",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=0cosθ+(10)sinθ إلى ديكارتية وحدد المنحنى.",
+      "answer": "(x−(0))²+(y−(5))²=25؛ دائرة مركزها (0,5) ونصف قطرها 5.",
+      "steps": [
+        "نضرب المعادلة في r: r²=0r cosθ+(10)r sinθ.",
+        "بالتعويض تصبح x²+y²=0x+(10)y.",
+        "نكمل المربع: (x−(0))²+(y−(5))²=25؛ دائرة مركزها (0,5) ونصف قطرها 5."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46b",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل نموذج موجة دائرية r=10sinθ إلى ديكارتية.",
+      "answer": "x²+(y−5)²=25",
+      "steps": [
+        "نضرب r=10sinθ في r فنحصل على r²=10r sinθ.",
+        "نعوض r²=x²+y² وr sinθ=y فنجد x²+y²=10y.",
+        "بإكمال المربع: x²+(y−5)²=25."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q46c",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حدد مركز الموجة السابقة ومساحة القرص الذي يحده الرسم.",
+      "answer": "المركز (0,5)، المساحة 25π وحدة²",
+      "steps": [
+        "المعادلة السابقة x²+(y−5)²=25 على صورة دائرة قياسية.",
+        "المركز (0,5) ونصف القطر √25=5.",
+        "مساحة القرص πR²=25π وحدة²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47a",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "مثل النموذج الاتجاهي r=3+3cosθ.",
+      "answer": "منحنى قلبي متجه نحو محور x الموجب؛ أقصى بعد 6.",
+      "steps": [
+        "المعادلة r=3+3cosθ من النوع القلبي لأن الحد الثابت يساوي سعة جيب التمام.",
+        "عند θ=0،π/2،π،3π/2 تكون r=6،3،0،3؛ نرسم هذه النقاط ونصلها عبر دورة.",
+        "التماثل حول المحور القطبي، وأقصى بعد 6 في اتجاه x الموجب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q47b",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "هل تقع (−3,0) داخل النموذج الاتجاهي السابق؟",
+      "answer": "لا؛ عند θ=π يكون المدى صفراً.",
+      "steps": [
+        "النقطة (−3,0) تمثل قطبياً بـr=3 وθ=π.",
+        "عند θ=π يعطي النموذج r=3+3cosπ=0.",
+        "لأن النموذج غير سالب في جميع الاتجاهات فلا يوجد امتداد داخل القرص الاتجاهي إلى مسافة 3 جهة الغرب؛ النقطة خارجه."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q48",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=2/(cosθ+sinθ) إلى ديكارتية.",
+      "answer": "x+y=2",
+      "steps": [
+        "نضرب في cosθ+sinθ غير الصفري: r(cosθ+sinθ)=2.",
+        "نوزع الطرف الأيسر إلى r cosθ+r sinθ.",
+        "نعوض x,y فنجد x+y=2؛ لا يقع الأصل على هذا المستقيم."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q49",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=8csc(θ+7π/4) إلى ديكارتية.",
+      "answer": "y−x=8√2",
+      "steps": [
+        "المعادلة تكافئ r sin(θ+7π/4)=8.",
+        "نوسع الجيب: sin(θ+7π/4)=(√2/2)(sinθ−cosθ).",
+        "بالتعويض (√2/2)(y−x)=8، ومنه y−x=8√2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q50",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=4csc(θ−π/2) إلى ديكارتية.",
+      "answer": "x=−4",
+      "steps": [
+        "نضرب في sin(θ−π/2) غير الصفري فنجد r sin(θ−π/2)=4.",
+        "من هوية فرق الزاويتين sin(θ−π/2)=−cosθ.",
+        "إذن −r cosθ=4، أي x=−4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q51",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=−4sec(θ−11π/6) إلى ديكارتية.",
+      "answer": "√3x−y=−8",
+      "steps": [
+        "نضرب في cos(θ−11π/6): r cos(θ−11π/6)=−4.",
+        "نوسع جيب التمام باستخدام cos(11π/6)=√3/2 وsin(11π/6)=−1/2.",
+        "نحصل على (√3/2)x−y/2=−4، أي √3x−y=−8."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q52",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=6sec(θ−4π/3) إلى ديكارتية.",
+      "answer": "x+√3y=−12",
+      "steps": [
+        "نضرب في cos(θ−4π/3): r cos(θ−4π/3)=6.",
+        "بالتوسيع cos(θ−4π/3)=−cosθ/2−√3sinθ/2.",
+        "إذن −x/2−√3y/2=6، أو x+√3y=−12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q53",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=(4cosθ+4sinθ)/(cos²θ−sin²θ) إلى ديكارتية.",
+      "answer": "x−y=4 مع استثناء (2,−2)",
+      "steps": [
+        "نفكك cos²θ−sin²θ=(cosθ−sinθ)(cosθ+sinθ).",
+        "ضمن المجال الأصلي كلا العاملين غير صفريين؛ نختصر cosθ+sinθ فينتج r(cosθ−sinθ)=4، أي x−y=4.",
+        "النقاط التي تحقق cosθ+sinθ=0 تقع على x+y=0؛ تقاطعه مع x−y=4 هو (2,−2) المستبعد. إذن المستقيم عدا تلك النقطة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q54",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=4sin(θ+π/3) إلى ديكارتية.",
+      "answer": "x²+y²=2√3x+2y؛ دائرة",
+      "steps": [
+        "نضرب المعادلة في r: r²=4r sin(θ+π/3).",
+        "نوسع الجيب إلى sinθ/2+√3cosθ/2.",
+        "نعوض x,y فنجد x²+y²=2√3x+2y؛ وبإكمال المربع (x−√3)²+(y−1)²=4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q55",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=6cos(θ+π/2) إلى ديكارتية.",
+      "answer": "x²+y²=−6y؛ دائرة",
+      "steps": [
+        "من cos(θ+π/2)=−sinθ تصبح r=−6sinθ.",
+        "نضرب في r: r²=−6r sinθ.",
+        "بالتعويض x²+y²=−6y، أي x²+(y+3)²=9."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q56a",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "مثل نموذج المسار القطبي r=6/(5+3sinθ).",
+      "answer": "مسار مغلق؛ r موجب لجميع الزوايا.",
+      "steps": [
+        "المقام 5+3sinθ يتراوح بين 2 و8، لذا r موجب ومحدود دائماً.",
+        "عند θ=0،π/2،π،3π/2 نحصل على r=6/5،3/4،6/5،3.",
+        "نرسم هذه النقاط وما بينها على دورة 0≤θ≤2π؛ الرسم مغلق ومتماثل حول محور y."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q56b",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "في المسار السابق، جد أدنى وأقصى مسافة عن القطب.",
+      "answer": "3/4 و3",
+      "steps": [
+        "بما أن −1≤sinθ≤1 فإن 2≤5+3sinθ≤8.",
+        "أصغر r=6/8=3/4 عند sinθ=1، وأكبر r=6/2=3 عند sinθ=−1.",
+        "لأن r موجب دائماً فإن أدنى وأقصى مسافة هندسية عن القطب هما 3/4 و3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q56c",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "هل تقع النقطة (0,−3) على المسار السابق؟",
+      "answer": "نعم؛ θ=3π/2 وr=3.",
+      "steps": [
+        "النقطة (0,−3) تبعد 3 عن القطب وتقع على اتجاه θ=3π/2.",
+        "نعوض في المعادلة r=6/(5+3sin(3π/2))=6/(5−3)=3.",
+        "تطابق القيمة الشعاعية المطلوبة، لذا تقع النقطة على المسار."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q57",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (4)x+(-3)y=5 إلى قطبية.",
+      "answer": "r=5/(4cosθ+(-3)sinθ)",
+      "steps": [
+        "نعوض x=r cosθ وy=r sinθ في 4x+(-3)y=5.",
+        "نستخرج r عاملاً مشتركاً: r(4cosθ+(-3)sinθ)=5.",
+        "لأن الطرف الأيمن غير صفري، المقام لا يساوي صفراً على المحل؛ بالقسمة نحصل على r=5/(4cosθ+(-3)sinθ)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q58",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (3)x+(4)y=10 إلى قطبية.",
+      "answer": "r=10/(3cosθ+(4)sinθ)",
+      "steps": [
+        "نعوض x=r cosθ وy=r sinθ في 3x+(4)y=10.",
+        "نستخرج r عاملاً مشتركاً: r(3cosθ+(4)sinθ)=10.",
+        "لأن الطرف الأيمن غير صفري، المقام لا يساوي صفراً على المحل؛ بالقسمة نحصل على r=10/(3cosθ+(4)sinθ)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q59",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (x−(3))²+(y−(4))²=25 إلى قطبية وحدد المنحنى.",
+      "answer": "r=6cosθ+(8)sinθ؛ دائرة مركزها (3,4) ونصف قطرها 5.",
+      "steps": [
+        "نوسع معادلة الدائرة ذات المركز (3,4) ونصف القطر 5: x²+y²−(6)x−(8)y=0.",
+        "بالتعويض x=r cosθ وy=r sinθ وx²+y²=r²: r²−r(6cosθ+(8)sinθ)=0.",
+        "عندما r≠0 نختصر r فنجد r=6cosθ+(8)sinθ. وبما أن الدائرة تمر بالقطب، يبقى القطب ضمن المحل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q60",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (x−(-2))²+(y−(3))²=16 إلى قطبية وحدد المنحنى.",
+      "answer": "r²−(-4cosθ+6sinθ)r=3؛ دائرة مركزها (-2,3) ونصف قطرها 4.",
+      "steps": [
+        "نوسع معادلة الدائرة ذات المركز (-2,3) ونصف القطر 4: x²+y²−(-4)x−(6)y=3.",
+        "بالتعويض x=r cosθ وy=r sinθ وx²+y²=r²: r²−r(-4cosθ+(6)sinθ)=3.",
+        "الحد الأيمن 3≠0، فلا يجوز حذف عامل r؛ الصورة القطبية التربيعية تمثل الدائرة المطلوبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q61",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "اكتب معادلتين للرسم المستقيم الموضح.",
+      "answer": "(0)x+(1)y=-5؛ r=-5/(0cosθ+(1)sinθ)",
+      "steps": [
+        "الرسم المستقيم Q61 أفقي عند y=−5، أي إن الإحداثي الرأسي ثابت.",
+        "صورته الديكارتية y=−5.",
+        "نعوض y=r sinθ فنجد r=−5/sinθ حيث sinθ≠0؛ هذه صورته القطبية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q62",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل θ=120° إلى ديكارتية مع r∈ℝ.",
+      "answer": "y=−√3x",
+      "steps": [
+        "من x=r cos120° وy=r sin120°، وبما أن cos120°≠0 يمكن حذف r.",
+        "الميل y/x=tan120° للنقاط غير القطبية، وبذلك y=−√3x.",
+        "بما أن r حقيقي يشمل الصفر والسالب، فالمحل المستقيم الكامل المار بالأصل، وليس شعاعاً فقط."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q63",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "اكتب الصورتين القطبية والديكارتية للرسم.",
+      "answer": "(x−(0))²+(y−(2))²=4 ؛ r=0cosθ+(4)sinθ؛ دائرة مركزها (0,2) ونصف قطرها 2.",
+      "steps": [
+        "الرسم Q63 دائرة مركزها (0,2) ونصف قطرها 2، فتكون x²+(y−2)²=4.",
+        "نوسعها إلى x²+y²=4y.",
+        "بالتعويض r²=4r sinθ؛ ويمكن كتابة المحل r=4sinθ بما في ذلك القطب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q64",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "اكتب الصورتين القطبية والديكارتية للرسم.",
+      "answer": "(x−(2))²+(y−(-3))²=25 ؛ r²−(4cosθ+-6sinθ)r=12؛ دائرة مركزها (2,-3) ونصف قطرها 5.",
+      "steps": [
+        "الرسم Q64 دائرة مركزها (2,−3) ونصف قطرها 5، أي (x−2)²+(y+3)²=25.",
+        "بالتوسيع x²+y²−4x+6y=12.",
+        "نعوض الإحداثيات القطبية فنجد r²−(4cosθ−6sinθ)r=12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q65",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "قرص داخلي r=4cosθ+2sinθ، وحد خارجي x²+y²−4x−2y=20. جد مساحة الحلقة بينهما.",
+      "answer": "20π",
+      "steps": [
+        "الحد الداخلي r=4cosθ+2sinθ يعطي x²+y²−4x−2y=0، أي (x−2)²+(y−1)²=5.",
+        "الحد الخارجي x²+y²−4x−2y=20 يعطي (x−2)²+(y−1)²=25؛ لهما المركز نفسه.",
+        "مساحة الحلقة π(25−5)=20π وحدة²."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q66",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "في الإحداثيات الكروية (r,θ,φ) حيث θ سمت من x الموجب في xy وφ زاوية من z الموجب، اكتب الإحداثيات الديكارتية.",
+      "answer": "x=r sinφ cosθ، y=r sinφ sinθ، z=r cosφ",
+      "steps": [
+        "في الاتفاقية المعطاة φ هي الزاوية من محور z، لذا المركبة الرأسية z=r cosφ.",
+        "طول إسقاط المتجه على مستوى xy هو ρ=r sinφ.",
+        "نفكك ρ وفق سمت θ: x=r sinφ cosθ، y=r sinφ sinθ، z=r cosφ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67a",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "مثل العدد المركب 8+(6)i في المستوى المركب.",
+      "answer": "(8,6)",
+      "steps": [
+        "الجزء الحقيقي من 8+6i هو 8، والتخيلي هو 6.",
+        "نمثل الجزء الحقيقي أفقياً والجزء التخيلي رأسياً.",
+        "إذن النقطة (8,6) في الربع الأول."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67c",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "مثل العدد المركب -4+(4)i في المستوى المركب.",
+      "answer": "(-4,4)",
+      "steps": [
+        "الجزء الحقيقي −4، والجزء التخيلي 4.",
+        "نمثل −4 على المحور الحقيقي و4 على المحور التخيلي.",
+        "فتقع النقطة (−4,4) في الربع الثاني."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67b",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (8,6) حيث 0≤θ<2π.",
+      "answer": "(10.000,0.644) و(-10.000,3.785) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((8)²+(6)²)≈10.000.",
+        "نحدد الزاوية بالراديان من atan2(6,8)، ونعدلها إلى [0,2π): θ≈0.644.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (10.000,0.644) و(-10,3.785) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67d",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-4,4) حيث 0≤θ<2π.",
+      "answer": "(5.657,2.356) و(-5.657,5.498) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((-4)²+(4)²)≈5.657.",
+        "نحدد الزاوية بالراديان من atan2(4,-4)، ونعدلها إلى [0,2π): θ≈2.356.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (5.657,2.356) و(-5.657,5.498) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q67e",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "اكتب صيغة قطبية للعدد المركب a+bi.",
+      "answer": "r(cosθ+i sinθ)، r=√(a²+b²)، θ=atan2(b,a) عندما r>0",
+      "steps": [
+        "للعدد z=a+bi نحسب المقدار r=√(a²+b²).",
+        "إذا r>0 نحدد θ=atan2(b,a)، فيكون a=r cosθ وb=r sinθ.",
+        "بالتعويض z=r(cosθ+i sinθ)؛ عند z=0 يكون r=0 والزاوية اختيارية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q68",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "هل r=2sinθ تكافئ y=2sinx؟",
+      "answer": "لا؛ تكافئ x²+(y−1)²=1.",
+      "steps": [
+        "نعوض y=r sinθ في r=2sinθ بعد ضربها في r فنجد r²=2y.",
+        "إذن x²+y²=2y، وبإكمال المربع x²+(y−1)²=1.",
+        "هذه دائرة، بينما y=2sinx منحنى جيبي دوري؛ فلا تتكافآن."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q69",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=2a cosθ إلى ديكارتية واذكر المركز ونصف القطر.",
+      "answer": "(x−a)²+y²=a²؛ المركز (a,0)، نصف القطر |a|.",
+      "steps": [
+        "نضرب r=2a cosθ في r فنحصل على r²=2a r cosθ.",
+        "نعوض x²+y²=2ax، ثم نكمل المربع.",
+        "تصبح (x−a)²+y²=a²، والمركز (a,0) ونصف القطر |a| (وعند a=0 المحل القطب)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q70",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "اكتب cosθ وsinθ بدلالة (x,y) وr الموجه؛ واكتب cotθ حيث معرف.",
+      "answer": "cosθ=x/r، sinθ=y/r عندما r≠0؛ cotθ=x/y عندما y≠0.",
+      "steps": [
+        "من x=r cosθ وy=r sinθ نقسم على r≠0.",
+        "فنجد cosθ=x/r وsinθ=y/r.",
+        "وحيث sinθ≠0 أي y≠0 نحسب cotθ=cosθ/sinθ=x/y."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q71",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "متى تكون الصيغة القطبية أبسط من الديكارتية؟",
+      "answer": "في المنحنيات الشعاعية والدوائر المتمركزة في القطب والورود؛ أما كثير من المستقيمات والمنحنيات الجبرية فالصيغة الديكارتية أبسط.",
+      "steps": [
+        "في دائرة مركزها القطب يكون البعد ثابتاً، لذا r=R أبسط من x²+y²=R².",
+        "في المنحنيات الاتجاهية مثل الوردة يرتبط البعد بالزاوية مباشرةً، فتظهر البتلات والتماثلات في الصيغة القطبية.",
+        "أما المستقيم x=c مثلاً فهو أبسط ديكارتياً من r=c secθ؛ نختار الصيغة وفق البنية الهندسية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q72",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أثبت r=x secθ وr=y cscθ ضمن المجال المناسب.",
+      "answer": "من x=r cosθ وy=r sinθ نقسم على cosθ أو sinθ غير الصفريين.",
+      "steps": [
+        "من x=r cosθ، إذا cosθ≠0 نقسم الطرفين عليه: r=x/cosθ.",
+        "بما أن secθ=1/cosθ، ينتج r=x secθ.",
+        "وبالمثل y=r sinθ ومع sinθ≠0 نجد r=y/sinθ=y cscθ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q73",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r²(4cos²θ+3sin²θ)+r(−8a cosθ+6b sinθ)=12−4a²−3b².",
+      "answer": "4(x−a)²+3(y+b)²=12",
+      "steps": [
+        "نعوض r cosθ=x وr sinθ=y، فنحصل على 4x²+3y²−8ax+6by=12−4a²−3b².",
+        "ننقل −4a²−3b² إلى اليسار ونجمع الحدود المتناظرة.",
+        "نجد 4(x²−2ax+a²)+3(y²+2by+b²)=12، أي 4(x−a)²+3(y+b)²=12."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q74",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "لماذا يجب تحديد الاتجاه المرجعي عند تحويل بيانات مستشعر محلي إلى خريطة؟",
+      "answer": "لأن زاوية المستشعر تقاس من مرجعه الخاص؛ يجب تدوير الإطار أو توحيد اتجاه الصفر قبل التحويل.",
+      "steps": [
+        "زاوية القياس المحلية θ تتحدد نسبة إلى محور الصفر في جهاز الاستشعار.",
+        "إذا كان اتجاه مرجع المستشعر مدوراً بزاوية δ عن محور الخريطة، فالزاوية العالمية θ+δ وفق اتفاقية الاتجاه.",
+        "نطبق التحويل x=r cos(θ+δ)، y=r sin(θ+δ) مع إزاحة الأصل عند الحاجة؛ تجاهل δ يدور الموقع خطأ."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "Q75",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "صف الرسم أو أعط تمثيلات أخرى لـ r=2−3sinθ.",
+      "answer": "حلزون باسكال بحلقة داخلية",
+      "steps": [
+        "قارن الحد الثابت 2 بسعة الجيب 3.",
+        "النسبة 2/3<1؛ المدى الشعاعي [−1,5] يشمل القيم السالبة.",
+        "لذا يرسم المنحنى حلزون باسكال ذا حلقة داخلية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q76",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "صف الرسم أو أعط تمثيلات أخرى لـ r=−3−3sinθ.",
+      "answer": "منحنى قلبي",
+      "steps": [
+        "المعادلة r=−3−3sinθ تكافئ r=3−3sinθ باستخدام (−r,θ+π).",
+        "في الصورة المكافئة الحد الثابت 3 يساوي سعة الجيب 3.",
+        "إذن المنحنى قلبي، ويصل إلى القطب عندما sinθ=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q77",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "صف الرسم أو أعط تمثيلات أخرى لـ r=3sin3θ.",
+      "answer": "وردة ثلاث بتلات",
+      "steps": [
+        "المعادلة من نوع r=a sin(nθ) حيث a=3 وn=3.",
+        "لأن n فردي يكون عدد البتلات n=3.",
+        "أقصى |r|=3، فتكون وردة من ثلاث بتلات طول كل منها 3."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q78",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "صف الرسم أو أعط تمثيلات أخرى لـ (2,180°).",
+      "answer": "(2,−180°)، (−2,0°)، (−2,360°)",
+      "steps": [
+        "نحافظ على نصف القطر 2 ونضيف أو نطرح 360° من θ=180° للحصول على تمثيل مكافئ.",
+        "لعكس نصف القطر نستخدم -2 مع الزاوية 360° أو أي زاوية تختلف عنها بدورة كاملة.",
+        "كل التمثيلات تعطي x,y نفسيهما؛ أمثلة: (2,−180°)، (−2,0°)، (−2,360°)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q79",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "صف الرسم أو أعط تمثيلات أخرى لـ (−2,60°).",
+      "answer": "(−2,−300°)، (2,240°)، (2,−120°)",
+      "steps": [
+        "نحافظ على نصف القطر -2 ونضيف أو نطرح 360° من θ=60° للحصول على تمثيل مكافئ.",
+        "لعكس نصف القطر نستخدم 2 مع الزاوية 240° أو أي زاوية تختلف عنها بدورة كاملة.",
+        "كل التمثيلات تعطي x,y نفسيهما؛ أمثلة: (−2,−300°)، (2,240°)، (2,−120°)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q80",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "صف الرسم أو أعط تمثيلات أخرى لـ (5,315°).",
+      "answer": "(5,−45°)، (−5,135°)، (−5,−225°)",
+      "steps": [
+        "نحافظ على نصف القطر 5 ونضيف أو نطرح 360° من θ=315° للحصول على تمثيل مكافئ.",
+        "لعكس نصف القطر نستخدم -5 مع الزاوية 495° أو أي زاوية تختلف عنها بدورة كاملة.",
+        "كل التمثيلات تعطي x,y نفسيهما؛ أمثلة: (5,−45°)، (−5,135°)، (−5,−225°)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q81",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "جد الزاوية بين (5, -4) و(-4, -6).",
+      "answer": "85.0°",
+      "steps": [
+        "نحسب a·b=(5)×(-4)+(-4)×(-6)=4.",
+        "طولا المتجهين √41 و√52، لذا cosθ=4/√2132.",
+        "باستخدام arccos بالدرجات نجد θ≈85.0°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q82",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "جد الزاوية بين (2, 4) و(-8, 4).",
+      "answer": "90.0°",
+      "steps": [
+        "نحسب a·b=(2)×(-8)+(4)×(4)=0.",
+        "طولا المتجهين √20 و√80، لذا cosθ=0/√1600.",
+        "باستخدام arccos بالدرجات نجد θ≈90.0°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q83",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "جد الزاوية بين (1, 8) و(6, -2).",
+      "answer": "101.3°",
+      "steps": [
+        "نحسب a·b=(1)×(6)+(8)×(-2)=-10.",
+        "طولا المتجهين √65 و√40، لذا cosθ=-10/√2600.",
+        "باستخدام arccos بالدرجات نجد θ≈101.3°."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q84",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "x=√t، y=t+4",
+      "answer": "y=x²+4، x≥0",
+      "steps": [
+        "من x=√t يلزم t≥0 وx≥0.",
+        "بتربيع المعادلة t=x²؛ نعوض في y=t+4.",
+        "نجد y=x²+4 مع القيد x≥0، وهو الفرع الموافق للمعادلتين الوسيطتين."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q85",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "x=t²/9، y=t/3+2",
+      "answer": "x=(y−2)²",
+      "steps": [
+        "من y=t/3+2 نحصل على t=3(y−2).",
+        "نعوض في x=t²/9.",
+        "فنجد x=9(y−2)²/9=(y−2)²؛ وبما أن t حقيقي يمكن أن يأخذ y كل القيم الحقيقية."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q86",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "x=4cos t، y=−4sin t",
+      "answer": "x²+y²=16",
+      "steps": [
+        "من x=4cos t وy=−4sin t نحصل على cos t=x/4 وsin t=−y/4.",
+        "نجمع مربعيهما باستخدام cos²t+sin²t=1.",
+        "إذن x²+y²=16، دائرة مركزها الأصل ونصف قطرها 4."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q87",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "بؤرتا قطع زائد عند (±100,0)، فرق المسافتين 80. اكتب المعادلة.",
+      "answer": "x²/1600−y²/8400=1",
+      "steps": [
+        "من البؤرتين c=100 والمركز الأصل؛ فرق المسافتين الثابت يساوي 2a=80، إذن a=40.",
+        "للقطع الزائد b²=c²−a²=10000−1600=8400.",
+        "المحور العرضي أفقي، فالمعادلة x²/1600−y²/8400=1."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q88",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "عظم 300x+200y تحت x+y≤100 و2x+y≤150، x,y≥0.",
+      "answer": "25000 عند (50,50)",
+      "steps": [
+        "رؤوس منطقة القيود في الربع الأول هي (0,0)،(75,0)،(0,100)، وتقاطع x+y=100 مع 2x+y=150 وهو (50,50).",
+        "نحسب 300x+200y عندها: 0،22500،20000،25000 بالترتيب.",
+        "لأن الدالة الهدف خطية، تتحقق القيمة العظمى عند رأس؛ الأكبر 25000 عند (50,50)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q89",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حل x+y+z=6، x−y=−1، z=3.",
+      "answer": "(1,2,3)",
+      "steps": [
+        "من z=3 والمعادلة الأولى نحصل على x+y=3.",
+        "نجمع x+y=3 وx−y=−1 فنجد 2x=2 أي x=1.",
+        "نعوض فنجد y=2 وz=3؛ الحل (1,2,3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q90",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حل x+y=4، y+z=6، x+z=8.",
+      "answer": "(3,1,5)",
+      "steps": [
+        "نجمع المعادلات الثلاث فنجد 2(x+y+z)=4+6+8=18، أي x+y+z=9.",
+        "بطرح y+z=6 نجد x=3، وبطرح x+z=8 نجد y=1.",
+        "وبطرح x+y=4 نجد z=5؛ الحل (3,1,5)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q91",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حل x+y+z=9، x−y=2، z=3.",
+      "answer": "(4,2,3)",
+      "steps": [
+        "من z=3 والمعادلة الأولى نحصل على x+y=6.",
+        "بجمعها مع x−y=2 نجد 2x=8 أي x=4.",
+        "نعوض فنجد y=2 وz=3؛ الحل (4,2,3)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q92",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "دائرة محيطها 40π تحتوي مربعاً مرسوماً داخلها. جد قطر المربع.",
+      "answer": "40",
+      "steps": [
+        "محيط الدائرة 2πR=40π، فنحصل على R=20.",
+        "قطر المربع المحاط بالدائرة يربط رأسين متقابلين ويمر بمركز الدائرة.",
+        "طوله يساوي قطر الدائرة 2R=40."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q93",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "اختر معادلة وردة بثلاث بتلات.",
+      "answer": "r=2cos3θ",
+      "steps": [
+        "في وردة r=a cos(nθ)، عدد البتلات n إذا كان n فردياً.",
+        "نختار n=3 للحصول على ثلاث بتلات، وسعة غير صفرية مثل a=2.",
+        "إذن r=2cos3θ معادلة مناسبة."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q95",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "اكتب معادلة حلزون أرخميدس يمر عند (r,θ)=(π/2,π).",
+      "answer": "r=θ/2",
+      "steps": [
+        "صيغة حلزون أرخميدس العامة r=aθ+b؛ توجد عدة حلول تمر بالنقطة المعطاة.",
+        "نختار أبسط حالة b=0، ثم نعوض r=π/2 وθ=π فنجد a=1/2.",
+        "إذن r=θ/2 معادلة ممكنة؛ وهي تحقق (π/2,π)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "CUMULATIVE_REVIEW",
+      "options": null
+    },
+    {
+      "id": "Q94",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (x−(0))²+(y−(3))²=9 إلى قطبية وحدد المنحنى.",
+      "answer": "r=0cosθ+(6)sinθ؛ دائرة مركزها (0,3) ونصف قطرها 3.",
+      "steps": [
+        "نوسع معادلة الدائرة ذات المركز (0,3) ونصف القطر 3: x²+y²−(0)x−(6)y=0.",
+        "بالتعويض x=r cosθ وy=r sinθ وx²+y²=r²: r²−r(0cosθ+(6)sinθ)=0.",
+        "عندما r≠0 نختصر r فنجد r=0cosθ+(6)sinθ. وبما أن الدائرة تمر بالقطب، يبقى القطب ضمن المحل."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "M19",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل y²=x/2 إلى قطبية ثم صف الشكل.",
+      "answer": "r²sin²θ=r cosθ/2؛ قطع مكافئ نحو اليمين ورأسه القطب.",
+      "steps": [
+        "نعوض y=r sinθ وx=r cosθ في y²=x/2.",
+        "نحصل على r²sin²θ=r cosθ/2؛ نحفظ هذه الصورة لتشمل القطب.",
+        "الصورة الديكارتية y²=x/2 قطع مكافئ يفتح نحو اليمين ورأسه (0,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "M20",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (5,(2/3)π) إلى ديكارتية.",
+      "answer": "(5cos(120°),5sin(120°))≈(-2.500,4.330)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=5 والزاوية (2/3)π تكافئ 120°.",
+        "x=5cos(120°)≈-2.500.",
+        "y=5sin(120°)≈4.330؛ إذن النقطة (-2.500,4.330)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "M21",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (-3,(-1/4)π) إلى ديكارتية.",
+      "answer": "(-3cos(-45°),-3sin(-45°))≈(-2.121,2.121)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=-3 والزاوية (-1/4)π تكافئ -45°.",
+        "x=-3cos(-45°)≈-2.121.",
+        "y=-3sin(-45°)≈2.121؛ إذن النقطة (-2.121,2.121)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "M22",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (-2,210°) إلى ديكارتية.",
+      "answer": "(-2cos(210°),-2sin(210°))≈(1.732,1.000)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=-2 والزاوية 210° تكافئ 210°.",
+        "x=-2cos(210°)≈1.732.",
+        "y=-2sin(210°)≈1.000؛ إذن النقطة (1.732,1.000)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "M23",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل النقطة القطبية (4,30°) إلى ديكارتية.",
+      "answer": "(4cos(30°),4sin(30°))≈(3.464,2.000)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ؛ هنا r=4 والزاوية 30° تكافئ 30°.",
+        "x=4cos(30°)≈3.464.",
+        "y=4sin(30°)≈2.000؛ إذن النقطة (3.464,2.000)."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "M24",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-4,6) حيث 0≤θ<2π.",
+      "answer": "(7.211,2.159) و(-7.211,5.300) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((-4)²+(6)²)≈7.211.",
+        "نحدد الزاوية بالراديان من atan2(6,-4)، ونعدلها إلى [0,2π): θ≈2.159.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (7.211,2.159) و(-7.211,5.300) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "M25",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (7,2) حيث 0≤θ<2π.",
+      "answer": "(7.280,0.278) و(-7.280,3.420) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((7)²+(2)²)≈7.280.",
+        "نحدد الزاوية بالراديان من atan2(2,7)، ونعدلها إلى [0,2π): θ≈0.278.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (7.280,0.278) و(-7.28,3.420) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "M26",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (8,-5) حيث 0≤θ<2π.",
+      "answer": "(9.434,5.725) و(-9.434,2.583) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((8)²+(-5)²)≈9.434.",
+        "نحدد الزاوية بالراديان من atan2(-5,8)، ونعدلها إلى [0,2π): θ≈5.725.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (9.434,5.725) و(-9.434,2.583) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "M27",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "أعط تمثيلين قطبيين للنقطة (-3,-9) حيث 0≤θ<2π.",
+      "answer": "(9.487,4.391) و(-9.487,1.249) بالراديان",
+      "steps": [
+        "نحسب نصف القطر الموجب r=√((-3)²+(-9)²)≈9.487.",
+        "نحدد الزاوية بالراديان من atan2(-9,-3)، ونعدلها إلى [0,2π): θ≈4.391.",
+        "نستخدم التكافؤ (−r,θ+π) بترديد 2π؛ التمثيلان (9.487,4.391) و(-9.487,1.249) بالراديان تقريباً."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "M28",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=0cosθ+(4)sinθ إلى ديكارتية وحدد المنحنى.",
+      "answer": "(x−(0))²+(y−(2))²=4؛ دائرة مركزها (0,2) ونصف قطرها 2.",
+      "steps": [
+        "نضرب المعادلة في r: r²=0r cosθ+(4)r sinθ.",
+        "بالتعويض تصبح x²+y²=0x+(4)y.",
+        "نكمل المربع: (x−(0))²+(y−(2))²=4؛ دائرة مركزها (0,2) ونصف قطرها 2."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "M29",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل r=5/(1cosθ+(0)sinθ) إلى ديكارتية.",
+      "answer": "(1)x+(0)y=5",
+      "steps": [
+        "نضرب في المقام غير الصفري 1cosθ+(0)sinθ.",
+        "نجد 1r cosθ+(0)r sinθ=5.",
+        "نعوض x,y فنحصل على 1x+(0)y=5؛ هذا مستقيم لا يمر بالقطب."
+      ],
+      "printedParts": [],
+      "teacherReview": true,
+      "families": [],
+      "scope": "LESSON",
+      "options": null
+    },
+    {
+      "id": "CD1",
+      "physicalPage": 174,
+      "printedPage": 501,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "حوّل (4,180°) إلى ديكارتية.",
+      "answer": "(−4,0)",
+      "steps": [
+        "نستخدم x=r cosθ وy=r sinθ.",
+        "بالتعويض r=4 وθ=180° نجد x=4×(−1)=−4، y=4×0=0.",
+        "إذن النقطة الديكارتية (−4,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_cartesian_context",
+        "uae.g11.unified.u15.l03.axis_cartesian_exact"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "(4,0)",
+        "(0,−4)"
+      ]
+    },
+    {
+      "id": "CD2",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "ما مركز دائرة r=6cosθ؟",
+      "answer": "(3,0)",
+      "steps": [
+        "نضرب r=6cosθ في r: r²=6r cosθ.",
+        "نعوض x²+y²=6x ونكمل المربع إلى (x−3)²+y²=9.",
+        "مركز الدائرة (3,0)."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_cartesian_context",
+        "uae.g11.unified.u15.l03.polar_circle_center"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "(6,0)",
+        "(0,3)"
+      ]
+    },
+    {
+      "id": "CD3",
+      "physicalPage": 176,
+      "printedPage": 503,
+      "topic": "الصور القطبية والديكارتية",
+      "prompt": "ما قيمة r الموجبة للنقطة (3,4)؟",
+      "answer": "5",
+      "steps": [
+        "المسافة الموجبة من الأصل r=√(x²+y²).",
+        "بالتعويض (3,4) نحصل على √(9+16)=√25.",
+        "إذن r=5."
+      ],
+      "printedParts": [],
+      "teacherReview": false,
+      "families": [
+        "uae.g11.unified.u15.l03.polar_cartesian_context"
+      ],
+      "scope": "ORIGINAL_COOLDOWN",
+      "options": [
+        "7",
+        "1"
+      ]
+    }
+  ],
+  "sourceLocationDraft": [
+    {
+      "book": "M2",
+      "physicalPage": 174,
+      "printedPage": 501,
+      "item": "E1a",
+      "group": "E1a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 175,
+      "printedPage": 502,
+      "item": "E1b",
+      "group": "E1b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 175,
+      "printedPage": 502,
+      "item": "E1c",
+      "group": "E1c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 175,
+      "printedPage": 502,
+      "item": "G1A",
+      "group": "G1A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 175,
+      "printedPage": 502,
+      "item": "G1B",
+      "group": "G1B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 175,
+      "printedPage": 502,
+      "item": "G1C",
+      "group": "G1C",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 176,
+      "printedPage": 503,
+      "item": "E2a",
+      "group": "E2a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 176,
+      "printedPage": 503,
+      "item": "E2b",
+      "group": "E2b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 176,
+      "printedPage": 503,
+      "item": "G2A",
+      "group": "G2A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 176,
+      "printedPage": 503,
+      "item": "G2B",
+      "group": "G2B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 177,
+      "printedPage": 504,
+      "item": "E3a",
+      "group": "E3a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 177,
+      "printedPage": 504,
+      "item": "E3b",
+      "group": "E3b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 177,
+      "printedPage": 504,
+      "item": "G3A",
+      "group": "G3A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 177,
+      "printedPage": 504,
+      "item": "G3B",
+      "group": "G3B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 178,
+      "printedPage": 505,
+      "item": "E4a",
+      "group": "E4a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 178,
+      "printedPage": 505,
+      "item": "E4b",
+      "group": "E4b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 178,
+      "printedPage": 505,
+      "item": "G4A",
+      "group": "G4A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 178,
+      "printedPage": 505,
+      "item": "G4B",
+      "group": "G4B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "item": "E5a",
+      "group": "E5a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "item": "E5b",
+      "group": "E5b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "item": "E5c",
+      "group": "E5c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "item": "G5A",
+      "group": "G5A",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "item": "G5B",
+      "group": "G5B",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 179,
+      "printedPage": 506,
+      "item": "G5C",
+      "group": "G5C",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q1",
+      "group": "Q1",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q2",
+      "group": "Q2",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q3",
+      "group": "Q3",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q4",
+      "group": "Q4",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q5",
+      "group": "Q5",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q6",
+      "group": "Q6",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q7",
+      "group": "Q7",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q8",
+      "group": "Q8",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q9",
+      "group": "Q9",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q10",
+      "group": "Q10",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q11",
+      "group": "Q11",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q12",
+      "group": "Q12",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q13",
+      "group": "Q13",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q14",
+      "group": "Q14",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q15",
+      "group": "Q15",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q16",
+      "group": "Q16",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q17",
+      "group": "Q17",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q18",
+      "group": "Q18",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q20",
+      "group": "Q20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q21",
+      "group": "Q21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q23",
+      "group": "Q23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q24",
+      "group": "Q24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q19",
+      "group": "Q19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q22",
+      "group": "Q22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q25a",
+      "group": "Q25a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q25b",
+      "group": "Q25b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q26",
+      "group": "Q26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q27",
+      "group": "Q27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q28",
+      "group": "Q28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q29",
+      "group": "Q29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q30",
+      "group": "Q30",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q31",
+      "group": "Q31",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q32",
+      "group": "Q32",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q33",
+      "group": "Q33",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q34",
+      "group": "Q34",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q35",
+      "group": "Q35",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q36",
+      "group": "Q36",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q37",
+      "group": "Q37",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q38",
+      "group": "Q38",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q39",
+      "group": "Q39",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q40",
+      "group": "Q40",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q41",
+      "group": "Q41",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q42",
+      "group": "Q42",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q43",
+      "group": "Q43",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q44",
+      "group": "Q44",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q45",
+      "group": "Q45",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q46a",
+      "group": "Q46a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q46b",
+      "group": "Q46b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q46c",
+      "group": "Q46c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q47a",
+      "group": "Q47a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q47b",
+      "group": "Q47b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q48",
+      "group": "Q48",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q49",
+      "group": "Q49",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q50",
+      "group": "Q50",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q51",
+      "group": "Q51",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q52",
+      "group": "Q52",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q53",
+      "group": "Q53",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q54",
+      "group": "Q54",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q55",
+      "group": "Q55",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q56a",
+      "group": "Q56a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q56b",
+      "group": "Q56b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 180,
+      "printedPage": 507,
+      "item": "Q56c",
+      "group": "Q56c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q57",
+      "group": "Q57",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q58",
+      "group": "Q58",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q59",
+      "group": "Q59",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q60",
+      "group": "Q60",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q61",
+      "group": "Q61",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q62",
+      "group": "Q62",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q63",
+      "group": "Q63",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q64",
+      "group": "Q64",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q65",
+      "group": "Q65",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q66",
+      "group": "Q66",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q67a",
+      "group": "Q67a",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q67c",
+      "group": "Q67c",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q67b",
+      "group": "Q67b",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q67d",
+      "group": "Q67d",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q67e",
+      "group": "Q67e",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q68",
+      "group": "Q68",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q69",
+      "group": "Q69",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q70",
+      "group": "Q70",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q71",
+      "group": "Q71",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q72",
+      "group": "Q72",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q73",
+      "group": "Q73",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 181,
+      "printedPage": 508,
+      "item": "Q74",
+      "group": "Q74",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q75",
+      "group": "Q75",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q76",
+      "group": "Q76",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q77",
+      "group": "Q77",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q78",
+      "group": "Q78",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q79",
+      "group": "Q79",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q80",
+      "group": "Q80",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q81",
+      "group": "Q81",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q82",
+      "group": "Q82",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q83",
+      "group": "Q83",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q84",
+      "group": "Q84",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q85",
+      "group": "Q85",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q86",
+      "group": "Q86",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q87",
+      "group": "Q87",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q88",
+      "group": "Q88",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q89",
+      "group": "Q89",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q90",
+      "group": "Q90",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q91",
+      "group": "Q91",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q92",
+      "group": "Q92",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q93",
+      "group": "Q93",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q95",
+      "group": "Q95",
+      "printedParts": [],
+      "scope": "CUMULATIVE_REVIEW"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 182,
+      "printedPage": 509,
+      "item": "Q94",
+      "group": "Q94",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "item": "M19",
+      "group": "M19",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "item": "M20",
+      "group": "M20",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "item": "M21",
+      "group": "M21",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "item": "M22",
+      "group": "M22",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "item": "M23",
+      "group": "M23",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "item": "M24",
+      "group": "M24",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "item": "M25",
+      "group": "M25",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "item": "M26",
+      "group": "M26",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "item": "M27",
+      "group": "M27",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "item": "M28",
+      "group": "M28",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": "M2",
+      "physicalPage": 183,
+      "printedPage": 510,
+      "item": "M29",
+      "group": "M29",
+      "printedParts": [],
+      "scope": "LESSON"
+    },
+    {
+      "book": null,
+      "physicalPage": 174,
+      "printedPage": 501,
+      "item": "CD1",
+      "group": "CD1",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 179,
+      "printedPage": 506,
+      "item": "CD2",
+      "group": "CD2",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    },
+    {
+      "book": null,
+      "physicalPage": 176,
+      "printedPage": 503,
+      "item": "CD3",
+      "group": "CD3",
+      "printedParts": [],
+      "scope": "ORIGINAL_COOLDOWN"
+    }
+  ],
+  "sourceVisualDraft": [
+    {
+      "group": "E1a — التحويل",
+      "expected": "الشعاع من القطب وإسقاطه على المحورين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/0"
+      ]
+    },
+    {
+      "group": "E1b — التحويل",
+      "expected": "الشعاع من القطب وإسقاطه على المحورين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/1"
+      ]
+    },
+    {
+      "group": "E2a — التحويل",
+      "expected": "الشعاع من القطب وإسقاطه على المحورين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/2"
+      ]
+    },
+    {
+      "group": "E2b — التحويل",
+      "expected": "الشعاع من القطب وإسقاطه على المحورين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/3"
+      ]
+    },
+    {
+      "group": "E3a — التحويل",
+      "expected": "الشعاع من القطب وإسقاطه على المحورين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/4"
+      ]
+    },
+    {
+      "group": "E4a — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/5"
+      ]
+    },
+    {
+      "group": "E4b — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/6"
+      ]
+    },
+    {
+      "group": "G4A — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/7"
+      ]
+    },
+    {
+      "group": "E5a — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/8"
+      ]
+    },
+    {
+      "group": "E5b — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/9"
+      ]
+    },
+    {
+      "group": "E5c — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/10"
+      ]
+    },
+    {
+      "group": "G5A — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/11"
+      ]
+    },
+    {
+      "group": "G5B — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/12"
+      ]
+    },
+    {
+      "group": "G5C — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/13"
+      ]
+    },
+    {
+      "group": "Q1 — التحويل",
+      "expected": "الشعاع من القطب وإسقاطه على المحورين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/14"
+      ]
+    },
+    {
+      "group": "Q5 — التحويل",
+      "expected": "الشعاع من القطب وإسقاطه على المحورين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/15"
+      ]
+    },
+    {
+      "group": "Q9 — التحويل",
+      "expected": "الشعاع من القطب وإسقاطه على المحورين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/16"
+      ]
+    },
+    {
+      "group": "Q14 — التحويل",
+      "expected": "الشعاع من القطب وإسقاطه على المحورين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/17"
+      ]
+    },
+    {
+      "group": "Q18 — التحويل",
+      "expected": "الشعاع من القطب وإسقاطه على المحورين.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/18"
+      ]
+    },
+    {
+      "group": "Q26 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/19"
+      ]
+    },
+    {
+      "group": "Q27 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/20"
+      ]
+    },
+    {
+      "group": "Q28 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/21"
+      ]
+    },
+    {
+      "group": "Q30 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/22"
+      ]
+    },
+    {
+      "group": "Q32 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/23"
+      ]
+    },
+    {
+      "group": "Q34 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/24"
+      ]
+    },
+    {
+      "group": "Q35 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/25"
+      ]
+    },
+    {
+      "group": "Q36 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/26"
+      ]
+    },
+    {
+      "group": "Q37 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/27"
+      ]
+    },
+    {
+      "group": "Q38 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/28"
+      ]
+    },
+    {
+      "group": "Q39 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/29"
+      ]
+    },
+    {
+      "group": "Q41 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/30"
+      ]
+    },
+    {
+      "group": "Q42 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/31"
+      ]
+    },
+    {
+      "group": "Q44 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/32"
+      ]
+    },
+    {
+      "group": "Q45 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/33"
+      ]
+    },
+    {
+      "group": "Q46a — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/34"
+      ]
+    },
+    {
+      "group": "Q47a — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/35"
+      ]
+    },
+    {
+      "group": "Q56a — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/36"
+      ]
+    },
+    {
+      "group": "Q57 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/37"
+      ]
+    },
+    {
+      "group": "Q58 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/38"
+      ]
+    },
+    {
+      "group": "Q59 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/39"
+      ]
+    },
+    {
+      "group": "Q60 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/40"
+      ]
+    },
+    {
+      "group": "Q61 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/41"
+      ]
+    },
+    {
+      "group": "Q62 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/42"
+      ]
+    },
+    {
+      "group": "Q63 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/43"
+      ]
+    },
+    {
+      "group": "Q64 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/44"
+      ]
+    },
+    {
+      "group": "Q67a — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/45"
+      ]
+    },
+    {
+      "group": "Q67c — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/46"
+      ]
+    },
+    {
+      "group": "Q94 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/47"
+      ]
+    },
+    {
+      "group": "M28 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/48"
+      ]
+    },
+    {
+      "group": "M29 — الرسم",
+      "expected": "تمثيل ديكارتي للمجموعة نفسها من النقاط القطبية.",
+      "supportingVisualArtifacts": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/Visuals/49"
+      ]
+    }
+  ],
+  "externalEquivalentGroups": {},
+  "instructionalConceptCrosswalk": [
+    {
+      "sourceElementId": "G11-098-M2-174-CONCEPT-C1",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 174,
+        "printedPage": 501
+      },
+      "expectedMathematics": "من القطبية إلى الديكارتية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/0"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-098-M2-176-CONCEPT-C2",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 176,
+        "printedPage": 503
+      },
+      "expectedMathematics": "من الديكارتية إلى القطبية",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/1"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-098-M2-178-CONCEPT-C3",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 178,
+        "printedPage": 505
+      },
+      "expectedMathematics": "المعادلات والتحويل",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/2"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-098-M2-179-CONCEPT-C4",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 179,
+        "printedPage": 506
+      },
+      "expectedMathematics": "الدوائر",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/3"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-098-M2-180-CONCEPT-C5",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 180,
+        "printedPage": 507
+      },
+      "expectedMathematics": "المستقيمات والقطوع",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/4"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-098-M2-180-CONCEPT-C6",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 180,
+        "printedPage": 507
+      },
+      "expectedMathematics": "المجال والقيود",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/5"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    },
+    {
+      "sourceElementId": "G11-098-M2-181-CONCEPT-C7",
+      "sourceLocation": {
+        "book": "M2",
+        "sourcePdfSha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
+        "sourcePdfPath": "Grade_11/01_Student_Books/New folder/متقدم 02 .pdf",
+        "selectedSourceEdition": "UNKNOWN",
+        "physicalPage": 181,
+        "printedPage": 508
+      },
+      "expectedMathematics": "التطبيقات والتحويلات المتقدمة",
+      "artifactPaths": [
+        "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json#Lessons/0/KeyConcepts/6"
+      ],
+      "sourceLanguage": "ar",
+      "sourceStatus": "ORIGINAL_CONCEPT_EQUIVALENT_STATIC_CANDIDATE"
+    }
+  ],
+  "sourceSelectionAudit": {
+    "primaryDirectory": "C:\\Users\\khali\\Downloads\\New folder (2)\\emirates\\Grade_11\\01_Student_Books\\New folder",
+    "primaryDirectoryPdfCount": 9,
+    "primaryBooksListed": [
+      "G1",
+      "G2",
+      "G3",
+      "M1",
+      "M2",
+      "M3",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "indexRow": {
+      "general": "—",
+      "advanced": "M2:8-3 (ص PDF 174)",
+      "applied": "—"
+    },
+    "bookApplicability": [
+      {
+        "book": "G1",
+        "file": "العام01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G2",
+        "file": "02-1.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G3",
+        "file": "03 عام.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M1",
+        "file": "01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M2",
+        "file": "متقدم 02 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": true,
+        "reason": "Owner-approved index M2 PDF174, direct visual review PDF174–182."
+      },
+      {
+        "book": "M3",
+        "file": "رياضيات كتاب الطالب متقدم03 .pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T1",
+        "file": "التطبيقي 01.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T2",
+        "file": "02.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "T3",
+        "file": "03.pdf",
+        "sourceTier": "OWNER_LOCAL_PRIMARY_NINE",
+        "primaryDirectoryPresent": true,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "M4",
+        "file": "01-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G4",
+        "file": "03-1.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G5",
+        "file": "الوحده 10 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      },
+      {
+        "book": "G6",
+        "file": "الوحده 11 عام.pdf",
+        "sourceTier": "VERIFIED_SUPPLEMENTARY_EDITION",
+        "primaryDirectoryPresent": null,
+        "indexedLessonStart": false,
+        "reason": "No separate indexed body for this lesson."
+      }
+    ],
+    "primaryBookBodySources": [
+      "M2"
+    ],
+    "supplementaryBodySources": [],
+    "scopeNote": "Nine core PDF inventory retained; selected indexed sources and supplementary editions directly reviewed."
+  },
+  "sourceLimitations": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ],
+  "nativeRichV2Path": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u15-l03-ar.rich-lesson-v2.json",
+  "canonicalBodySha256": "44e57305cb43f79c82d03d8fed064c289145c1c2232c958e0f61688ad89e76a5",
+  "cooldown": {
+    "origin": "ORIGINAL_SKILL_ALIGNED_TEACHER_ONLY_ORIGINAL_UNAVAILABLE",
+    "items": [
+      "CD1",
+      "CD2",
+      "CD3"
+    ]
+  }
+}

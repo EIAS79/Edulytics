@@ -1,0 +1,48 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:01",
+  "status": "WRITTEN_NOT_RUN",
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalProductTests.cs"
+  ],
+  "fixtures": [
+    {
+      "id": "three-family-contracts",
+      "testReference": "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11UnifiedRationalProductTests.cs",
+      "detail": "21 modes, correct/wrong values, slot length, malformed responses, invalid parameter and Arabic digits."
+    },
+    {
+      "id": "goldens",
+      "cases": [
+        {
+          "group": "EX3",
+          "expected": "−w(w+y)/(4w+y)"
+        },
+        {
+          "group": "Q12",
+          "expected": "2:7:8 at x=2"
+        },
+        {
+          "group": "Q41",
+          "expected": "0.006 mm at x=96"
+        },
+        {
+          "group": "Q52",
+          "expected": "1152/x"
+        },
+        {
+          "group": "Q58",
+          "expected": "hole (5,4)"
+        },
+        {
+          "group": "COOLDOWN",
+          "expected": "preserve all original exclusions"
+        }
+      ]
+    },
+    {
+      "id": "native-visual-and-practice",
+      "detail": "Check domain exclusions, complex fraction rendering, factor cancellation, hole and Arabic RTL; Stage D pending."
+    }
+  ],
+  "remaining": []
+}

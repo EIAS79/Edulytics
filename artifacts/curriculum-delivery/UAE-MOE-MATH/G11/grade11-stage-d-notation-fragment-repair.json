@@ -1,0 +1,596 @@
+{
+  "baselineSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
+  "capturedAtUtc": "2026-12-14T21:18:18.963267+00:00",
+  "scope": "D.4 shared delimiter fragmentation in five lessons, with source-edition metadata consistency on nineteen lessons. No shared production engine modified, no source denominator altered.",
+  "status": "STATIC_REPAIR_VERIFIED_TARGETED_CI_PENDING",
+  "nativeExamplesRepaired": 18,
+  "affectedContentLessons": [
+    50,
+    82,
+    103,
+    105,
+    106
+  ],
+  "otherCanonicalLessonsUnchanged": 125,
+  "digestSerialization": "Preserve per-lesson recorded definition: lesson 050 compact UTF-8 translation JSON; lessons 082/103/105/106 exact native RichV2 UTF-8 LF bytes. Original digest independently reproduced for every affected lesson.",
+  "repairs": [
+    {
+      "lessonOrdinal": 50,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:02",
+      "oldBodySha256": "ab24b5cc694cae4d219c5be6e7a6bb93bc72e3d9afc996685f69b8d55b9a14d9",
+      "newBodySha256": "18e0f586b4fb466974cab049a8de8748c4b3275a80574e98ffd6ded9e227f88a",
+      "oldDigestReproducedWithCompactTranslationJson": true,
+      "repairs": [
+        {
+          "nativeIndex": 113,
+          "draftGroupId": "LAB-3D-Q20",
+          "title": "LAB-3D-Q20 — برهان قانون المسافة",
+          "unchangedQuestion": "اشتق قانون المسافة بين نقطتين في الفضاء من فيثاغورس.",
+          "unchangedAnswer": "d²=(Δx)²+(Δy)²+(Δz)².",
+          "oldSteps": [
+            "إسقاط القطعة على المستوى xy يعطي مثلثًا قائمًا ساقاه Δx وΔy؛ مربع طول الإسقاط (Δx)²+(Δy)².",
+            "القطعة الأصلية وتر مثلث قائم ساقاه طول الإسقاط و",
+            "Δz",
+            ".",
+            "بتطبيق فيثاغورس مرة ثانية نحصل على d²=(Δx)²+(Δy)²+(Δz)²."
+          ],
+          "newSteps": [
+            "أسقط القطعة على المستوى xy؛ طول ساقي المثلث القائم هما |Δx| و|Δy|، ومنه d₁²=(Δx)²+(Δy)².",
+            "القطعة الأصلية وتر مثلث قائم ساقاه d₁ و|Δz|؛ بتطبيق فيثاغورس نحصل على d²=d₁²+(Δz)².",
+            "بالتعويض عن d₁²: d²=(Δx)²+(Δy)²+(Δz)²."
+          ]
+        }
+      ],
+      "digestDefinition": "compact UTF-8 translation JSON"
+    },
+    {
+      "lessonOrdinal": 82,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:01",
+      "oldBodySha256": "209471a6f7caf982f8f4f1e0a8b34ea318a51e91f1e201b16087ddcb5f038d7e",
+      "newBodySha256": "c469f302a75a758b6b0d676593094ab484ffbb80d0de48b31b8cb93f0a003800",
+      "oldDigestReproducedWithCompactTranslationJson": false,
+      "repairs": [
+        {
+          "nativeIndex": 75,
+          "draftGroupId": "Q54",
+          "title": "Q54 — القطع المكافئ",
+          "unchangedQuestion": "بسط سالب الجذر السادس لـ x⁶.",
+          "unchangedAnswer": "−|x|",
+          "oldSteps": [
+            "الجذر السادس الرئيسي لـ x⁶ يساوي القيمة المطلقة لـ x لأن الأس زوجي.",
+            "الإشارة السالبة خارج الجذر وليست جزءاً من المقدار تحت الجذر.",
+            "إذن سالب الجذر السادس يساوي −",
+            "x",
+            "."
+          ],
+          "newSteps": [
+            "الجذر السادس الرئيسي لـ x⁶ يساوي |x|؛ لأن |x| غير سالب و(|x|)⁶=x⁶.",
+            "الإشارة السالبة خارج الجذر، فلا تدخل في الأس السادس.",
+            "إذن −⁶√(x⁶)=−|x|؛ وهو غير موجب لكل x حقيقي."
+          ]
+        }
+      ],
+      "digestDefinition": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+      "oldDigestReproducedWithRecordedDefinition": true
+    },
+    {
+      "lessonOrdinal": 103,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:03",
+      "oldBodySha256": "d3bf63c0a02004b79c4028a4768218be94c1142530729ba89df8ae6655330e6c",
+      "newBodySha256": "cc7b220e3d73211a865796edca6fd096e022ad8ddcdb349ea5f7db64a8021db6",
+      "oldDigestReproducedWithCompactTranslationJson": false,
+      "repairs": [
+        {
+          "nativeIndex": 118,
+          "draftGroupId": "Q91",
+          "title": "Q91 — المتتاليات والمتسلسلات الحسابية",
+          "unchangedQuestion": "صف حل x+y≤3 وx²−y²≥1.",
+          "unchangedAnswer": "تقاطع نصف المستوى المغلق y≤3−x مع منطقتي |x|≥√(1+y²).",
+          "oldSteps": [
+            "x+y≤3 ⇔ y≤3−x، شاملاً المستقيم.",
+            "x²−y²≥1 ⇔ x²≥1+y² ⇔ ",
+            "x",
+            "≥√(1+y²).",
+            "الحل تقاطع نصف المستوى مع فرعي المنطقة الخارجية للقطع الزائد، شاملاً الحدين."
+          ],
+          "newSteps": [
+            "x+y≤3 ⇔ y≤3−x، شاملاً المستقيم.",
+            "x²−y²≥1 ⇔ x²≥1+y² ⇔ |x|≥√(1+y²)، لأن 1+y² موجب.",
+            "الحل تقاطع نصف المستوى مع فرعي المنطقة الخارجية للقطع الزائد، شاملاً الحدين."
+          ]
+        }
+      ],
+      "digestDefinition": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+      "oldDigestReproducedWithRecordedDefinition": true
+    },
+    {
+      "lessonOrdinal": 105,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:05",
+      "oldBodySha256": "8e4bc22904095c8a52f5a37376ba1f35cf13219a4aff90075fa70f51fd757eb7",
+      "newBodySha256": "af5a605d55c993c1288a3b6aa0661871519538d99ac38c2bdd452e567065ff39",
+      "oldDigestReproducedWithCompactTranslationJson": false,
+      "repairs": [
+        {
+          "nativeIndex": 39,
+          "draftGroupId": "Q28",
+          "title": "Q28 — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "أرجوحة تقطع 3 m في الحركة الأولى ثم 80% من السابقة؛ ما مجموع المسافة النظرية حتى السكون؟",
+          "unchangedAnswer": "15 m",
+          "oldSteps": [
+            "المسافة الأولى 3 m والنسبة r=0.8.",
+            "بما أن ",
+            "r",
+            "<1 فإن مجموع المسافات اللانهائي S=3/(1−0.8).",
+            "المقام 0.2؛ إذن S=15 m."
+          ],
+          "newSteps": [
+            "المسافة الأولى 3 m والنسبة r=0.8.",
+            "بما أن |r|=0.8<1 فإن مجموع المسافات اللانهائي S=3/(1−0.8).",
+            "المقام 0.2؛ إذن S=15 m."
+          ]
+        },
+        {
+          "nativeIndex": 55,
+          "draftGroupId": "Q43",
+          "title": "Q43 — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "بطارية نموذجية تعمل 6 ساعات أولاً، وتحتفظ بـ99% من زمن التشغيل في كل دورة شحن. ما مجموع ساعات النموذج اللانهائي؟",
+          "unchangedAnswer": "600 ساعة",
+          "oldSteps": [
+            "مدة التشغيل الأولى 6 ساعات، والنسبة 0.99 لكل دورة.",
+            "لأن ",
+            "0.99",
+            "<1 نستعمل S∞=6/(1−0.99).",
+            "المقام 0.01؛ مجموع النموذج 600 ساعة."
+          ],
+          "newSteps": [
+            "مدة التشغيل الأولى 6 ساعات، والنسبة r=0.99 لكل دورة.",
+            "لأن |r|=0.99<1 نستعمل S∞=6/(1−0.99).",
+            "المقام 0.01؛ مجموع النموذج 600 ساعة."
+          ]
+        },
+        {
+          "nativeIndex": 63,
+          "draftGroupId": "Q50b",
+          "title": "Q50b — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "جد مجموع مساحات القطع إذا استمر التقسيم نظرياً بلا نهاية.",
+          "unchangedAnswer": "1 وحدة²",
+          "oldSteps": [
+            "القطع تشكل متسلسلة هندسية a₁=1/2 وr=1/2.",
+            "المجموع S∞=a₁/(1−r) لأن ",
+            "r",
+            "<1.",
+            "S∞=(1/2)/(1/2)=1 وحدة²."
+          ],
+          "newSteps": [
+            "القطع تشكل متسلسلة هندسية a₁=1/2 وr=1/2.",
+            "المجموع S∞=a₁/(1−r) لأن |r|=1/2<1.",
+            "S∞=(1/2)/(1/2)=1 وحدة²."
+          ]
+        },
+        {
+          "nativeIndex": 65,
+          "draftGroupId": "Q51",
+          "title": "Q51 — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "في نموذج مسافات كرة يبدأ المقدار 100 وتصبح كل قيمة 2/5 من السابقة؛ جد المجموع النظري.",
+          "unchangedAnswer": "500/3",
+          "oldSteps": [
+            "a₁=100 وr=2/5؛ ",
+            "r",
+            "<1.",
+            "S∞=100/(1−2/5)=100/(3/5).",
+            "بضرب 100 في 5/3 نحصل على 500/3."
+          ],
+          "newSteps": [
+            "a₁=100 وr=2/5؛ إذن |r|=2/5<1.",
+            "S∞=100/(1−2/5)=100/(3/5).",
+            "بضرب 100 في 5/3 نحصل على 500/3."
+          ]
+        },
+        {
+          "nativeIndex": 67,
+          "draftGroupId": "Q54",
+          "title": "Q54 — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "في نموذج دورات إطار يبدأ المقدار 24 وتصبح كل قيمة 49/50 من السابقة؛ جد المجموع النظري.",
+          "unchangedAnswer": "1200",
+          "oldSteps": [
+            "a₁=24 وr=49/50؛ ",
+            "r",
+            "<1.",
+            "S∞=24/(1−49/50)=24/(1/50).",
+            "إذن S∞=24×50=1200."
+          ],
+          "newSteps": [
+            "a₁=24 وr=49/50؛ إذن |r|=49/50<1.",
+            "S∞=24/(1−49/50)=24/(1/50).",
+            "إذن S∞=24×50=1200."
+          ]
+        },
+        {
+          "nativeIndex": 70,
+          "draftGroupId": "Q56",
+          "title": "Q56 — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "جسم على نابض يقطع 1.5 m أولاً، ثم 70% من السابق في كل تغيير اتجاه. ما مجموع طول المسار النظري؟",
+          "unchangedAnswer": "5 m",
+          "oldSteps": [
+            "أول طول مسار 1.5 m، وعامل التناقص 0.7.",
+            "لأن ",
+            "r",
+            "<1، S∞=1.5/(1−0.7).",
+            "S∞=1.5/0.3=5 m."
+          ],
+          "newSteps": [
+            "أول طول مسار 1.5 m، وعامل التناقص r=0.7.",
+            "لأن |r|=0.7<1، S∞=1.5/(1−0.7).",
+            "S∞=1.5/0.3=5 m."
+          ]
+        },
+        {
+          "nativeIndex": 71,
+          "draftGroupId": "Q57",
+          "title": "Q57 — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "حدد نوع النمط وسلوك السلسلة من الرسم والقاعدة المعطاة: a₁=1، r=2.",
+          "unchangedAnswer": "هندسية متباعدة",
+          "oldSteps": [
+            "القاعدة aₙ=1·2^(n−1)؛ نسبة ثابتة 2 تجعلها هندسية.",
+            "أوائل الحدود 1،2،4،8؛ لا تتجه إلى الصفر.",
+            "بما أن ",
+            "r",
+            "=2>1 لا يتقارب مجموعها."
+          ],
+          "newSteps": [
+            "القاعدة aₙ=1·2^(n−1)؛ نسبة ثابتة 2 تجعلها هندسية.",
+            "أوائل الحدود 1،2،4،8؛ لا تتجه إلى الصفر.",
+            "بما أن |r|=2>1 لا يتقارب مجموعها."
+          ]
+        },
+        {
+          "nativeIndex": 73,
+          "draftGroupId": "Q59",
+          "title": "Q59 — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "حدد نوع النمط وسلوك السلسلة من الرسم والقاعدة المعطاة: a₁=12، r=1/3.",
+          "unchangedAnswer": "هندسية متقاربة",
+          "oldSteps": [
+            "aₙ=12(1/3)^(n−1)؛ أوائل الحدود 12،4،4/3.",
+            "النسبة ثابتة و",
+            "r",
+            "=1/3<1؛ الحدود تؤول إلى صفر.",
+            "المجاميع تتقارب إلى 12/(1−1/3)=18؛ متسلسلة هندسية متقاربة."
+          ],
+          "newSteps": [
+            "aₙ=12(1/3)^(n−1)؛ أوائل الحدود 12،4،4/3.",
+            "النسبة ثابتة و|r|=1/3<1؛ الحدود تؤول إلى صفر.",
+            "المجاميع تتقارب إلى 12/(1−1/3)=18؛ متسلسلة هندسية متقاربة."
+          ]
+        },
+        {
+          "nativeIndex": 75,
+          "draftGroupId": "Q61",
+          "title": "Q61 — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "اشتق مجموع متسلسلة هندسية لا نهائية متقاربة.",
+          "unchangedAnswer": "S=a₁/(1−r) عندما |r|<1",
+          "oldSteps": [
+            "للمجموع الجزئي Sₙ=a₁+a₁r+…+a₁r^(n−1)، نطرح rSₙ فنجد (1−r)Sₙ=a₁(1−rⁿ).",
+            "إذا ",
+            "r",
+            "<1 فإن r≠1 وrⁿ→0.",
+            "بأخذ النهاية S∞=a₁/(1−r)."
+          ],
+          "newSteps": [
+            "للمجموع الجزئي Sₙ=a₁+a₁r+…+a₁r^(n−1)، نطرح rSₙ فنجد (1−r)Sₙ=a₁(1−rⁿ).",
+            "إذا |r|<1 فإن r≠1 وrⁿ→0؛ إذن Sₙ=a₁(1−rⁿ)/(1−r).",
+            "بأخذ النهاية S∞=a₁/(1−r)."
+          ]
+        },
+        {
+          "nativeIndex": 76,
+          "draftGroupId": "Q62",
+          "title": "Q62 — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "لأي قيم b تتقارب 4+8b+16b²+32b³+…؟",
+          "unchangedAnswer": "−1/2<b<1/2",
+          "oldSteps": [
+            "نكتب الحد العام aₖ=4(2b)^(k−1)، والنسبة r=2b حتى إذا b=0.",
+            "لأن الحد الأول 4 غير صفري، التقارب يكافئ ",
+            "2b",
+            "<1.",
+            "بقسمة المتباينة −1<2b<1 على 2 نحصل على −1/2<b<1/2."
+          ],
+          "newSteps": [
+            "نكتب الحد العام aₖ=4(2b)^(k−1)، والنسبة r=2b حتى إذا b=0.",
+            "لأن الحد الأول 4 غير صفري، التقارب يكافئ |2b|<1، أي −1<2b<1.",
+            "بقسمة طرفي المتباينة على 2 نحصل على −1/2<b<1/2."
+          ]
+        },
+        {
+          "nativeIndex": 77,
+          "draftGroupId": "Q63",
+          "title": "Q63 — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "متى يوجد مجموع هندسي لا نهائي غير صفري الأول؟",
+          "unchangedAnswer": "إذا وفقط إذا |r|<1.",
+          "oldSteps": [
+            "عندما a₁≠0 و",
+            "r",
+            "≥1، فإن ",
+            "aₙ",
+            "=",
+            "a₁",
+            "",
+            "r",
+            "^(n−1) لا يتجه إلى صفر.",
+            "أما ",
+            "r",
+            "<1 فيعطي rⁿ→0، والمجموع الجزئي Sₙ=a₁(1−rⁿ)/(1−r).",
+            "لذلك يتقارب المجموع الهندسي إذا وفقط إذا ",
+            "r",
+            "<1."
+          ],
+          "newSteps": [
+            "عندما a₁≠0 و|r|≥1، فإن |aₙ|=|a₁||r|^(n−1)≥|a₁|>0؛ لذا لا تتجه الحدود إلى الصفر وتتباعد المتسلسلة.",
+            "أما |r|<1 فيعطي rⁿ→0، والمجموع الجزئي Sₙ=a₁(1−rⁿ)/(1−r).",
+            "لذلك يتقارب المجموع الهندسي عندما a₁≠0 إذا وفقط إذا |r|<1، وعندها S∞=a₁/(1−r)."
+          ]
+        },
+        {
+          "nativeIndex": 78,
+          "draftGroupId": "Q64",
+          "title": "Q64 — المتسلسلة الهندسية اللانهائية",
+          "unchangedQuestion": "إذا زادت القيمة المطلقة لكل حد هندسي غير صفري عن سابقتها، هل تتباعد السلسلة؟",
+          "unchangedAnswer": "نعم؛ |r|>1.",
+          "oldSteps": [
+            "نسبة مقادير الحدين المتعاقبين ",
+            "aₙ₊₁",
+            "/",
+            "aₙ",
+            "=",
+            "r",
+            ".",
+            "إذا زادت المقادير بصرامة فإن ",
+            "r",
+            ">1 وبالتالي لا تتجه الحدود إلى صفر.",
+            "بفشل الشرط اللازم aₙ→0 تتباعد السلسلة."
+          ],
+          "newSteps": [
+            "لأن الحدود غير صفرية، فإن |aₙ₊₁|/|aₙ|=|r|.",
+            "إذا زادت المقادير بصرامة فإن |r|>1 وبالتالي لا تتجه الحدود إلى صفر.",
+            "بفشل الشرط اللازم aₙ→0 تتباعد السلسلة."
+          ]
+        },
+        {
+          "nativeIndex": 109,
+          "draftGroupId": "CD1",
+          "title": "COOLDOWN-1",
+          "unchangedQuestion": "هل 7+7/2+7/4+… متقاربة؟",
+          "unchangedAnswer": "نعم؛ r=1/2.",
+          "oldSteps": [
+            "الحد الأول 7 والنسبة (7/2)/7=1/2.",
+            "بما أن ",
+            "1/2",
+            "<1 تتحقق قاعدة التقارب الهندسي.",
+            "المجموع موجود ويساوي 7/(1−1/2)=14."
+          ],
+          "newSteps": [
+            "الحد الأول 7 والنسبة (7/2)/7=1/2.",
+            "بما أن |r|=1/2<1 تتحقق قاعدة التقارب الهندسي.",
+            "المجموع موجود ويساوي 7/(1−1/2)=14."
+          ]
+        },
+        {
+          "nativeIndex": 110,
+          "draftGroupId": "CD2",
+          "title": "COOLDOWN-2",
+          "unchangedQuestion": "جد مجموع 9−3+1−…",
+          "unchangedAnswer": "27/4",
+          "oldSteps": [
+            "a₁=9 والنسبة r=−3/9=−1/3.",
+            "لأن ",
+            "r",
+            "<1 نستعمل S∞=9/(1−(−1/3)).",
+            "S∞=9/(4/3)=27/4."
+          ],
+          "newSteps": [
+            "a₁=9 والنسبة r=−3/9=−1/3.",
+            "لأن |r|=1/3<1 نستعمل S∞=9/(1−(−1/3)).",
+            "S∞=9/(4/3)=27/4."
+          ]
+        }
+      ],
+      "digestDefinition": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+      "oldDigestReproducedWithRecordedDefinition": true
+    },
+    {
+      "lessonOrdinal": 106,
+      "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:06",
+      "oldBodySha256": "5c826395bfa2a8760eecc06c4b132195b2d4912cc71d0f7a789f2421c0ee6960",
+      "newBodySha256": "6352e22399b8eb00aad2d58cc03357dab4a8a17ede5eb9d5bfb9021315df864f",
+      "oldDigestReproducedWithCompactTranslationJson": false,
+      "repairs": [
+        {
+          "nativeIndex": 85,
+          "draftGroupId": "Q62",
+          "title": "Q62 — التكرار والإعادة",
+          "unchangedQuestion": "هل رمي عملة عادلة ومكعب مستقل حدثان مستقلان؟",
+          "unchangedAnswer": "نعم",
+          "oldSteps": [
+            "نرمز لنتيجة العملة بحدث A ولنتيجة المكعب بحدث B.",
+            "في تجربة مستقلة، معرفة A لا تغير احتمال B؛ مثلاً P(B)=1/6=P(B",
+            "A).",
+            "إذن P(A∩B)=P(A)P(B)، والحدثان مستقلان."
+          ],
+          "newSteps": [
+            "نرمز لنتيجة محددة للعملة بحدث A ولنتيجة وجه محدد للمكعب بحدث B.",
+            "في تجربة مستقلة، معرفة A لا تغير احتمال B؛ مثلاً P(B|A)=P(B)=1/6.",
+            "إذن P(A∩B)=P(A)P(B)، والحدثان مستقلان."
+          ]
+        }
+      ],
+      "digestDefinition": "SHA256 of exact native RichV2 UTF-8 file bytes (LF)",
+      "oldDigestReproducedWithRecordedDefinition": true
+    }
+  ],
+  "sourceEditionMetadataReconciliation": {
+    "sourceInventory": "source-inventory.json",
+    "exactHashes": [
+      "30a948083421d70c057c7bc56f302b67b310b11dc705662efc3c51420b96da7e",
+      "b62abc8efb2cc00309e29b92ce4600aa8910f2ba6b7eee6dc89d6d0a536aa717"
+    ],
+    "lessons": [
+      {
+        "lessonOrdinal": 101,
+        "editionFieldsCorrected": {
+          "G2": 213
+        }
+      },
+      {
+        "lessonOrdinal": 103,
+        "editionFieldsCorrected": {
+          "G2": 258
+        }
+      },
+      {
+        "lessonOrdinal": 104,
+        "editionFieldsCorrected": {
+          "G2": 224
+        }
+      },
+      {
+        "lessonOrdinal": 107,
+        "editionFieldsCorrected": {
+          "G2": 252
+        }
+      },
+      {
+        "lessonOrdinal": 108,
+        "editionFieldsCorrected": {
+          "G2": 66
+        }
+      },
+      {
+        "lessonOrdinal": 117,
+        "editionFieldsCorrected": {
+          "M3": 224,
+          "G2": 224
+        }
+      },
+      {
+        "lessonOrdinal": 118,
+        "editionFieldsCorrected": {
+          "M3": 134,
+          "G2": 134
+        }
+      },
+      {
+        "lessonOrdinal": 119,
+        "editionFieldsCorrected": {
+          "M3": 156,
+          "G2": 156
+        }
+      },
+      {
+        "lessonOrdinal": 120,
+        "editionFieldsCorrected": {
+          "M3": 207,
+          "G2": 207
+        }
+      },
+      {
+        "lessonOrdinal": 121,
+        "editionFieldsCorrected": {
+          "M3": 213
+        }
+      },
+      {
+        "lessonOrdinal": 122,
+        "editionFieldsCorrected": {
+          "M3": 169
+        }
+      },
+      {
+        "lessonOrdinal": 123,
+        "editionFieldsCorrected": {
+          "M3": 228
+        }
+      },
+      {
+        "lessonOrdinal": 124,
+        "editionFieldsCorrected": {
+          "M3": 258
+        }
+      },
+      {
+        "lessonOrdinal": 125,
+        "editionFieldsCorrected": {
+          "M3": 230
+        }
+      },
+      {
+        "lessonOrdinal": 126,
+        "editionFieldsCorrected": {
+          "M3": 228
+        }
+      },
+      {
+        "lessonOrdinal": 127,
+        "editionFieldsCorrected": {
+          "M3": 258
+        }
+      },
+      {
+        "lessonOrdinal": 128,
+        "editionFieldsCorrected": {
+          "M3": 254
+        }
+      },
+      {
+        "lessonOrdinal": 129,
+        "editionFieldsCorrected": {
+          "M3": 166
+        }
+      },
+      {
+        "lessonOrdinal": 130,
+        "editionFieldsCorrected": {
+          "M3": 192
+        }
+      }
+    ],
+    "correctedFields": 4651,
+    "M2Edition": "UNKNOWN_UNCHANGED"
+  },
+  "priorTechnicalRun": {
+    "candidateSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
+    "runId": 49389957066,
+    "structural": "PASS",
+    "sourceGate": "FAIL",
+    "build": "PASS",
+    "grade11Contracts": {
+      "passed": 1985,
+      "failed": 0,
+      "total": 1985
+    },
+    "relatedRegressions": {
+      "passed": 15212,
+      "failed": 0,
+      "total": 15212
+    },
+    "runtimeDiagnostic": "DRAFT_ISOLATION_PASS_POSITIVE_D3_NOT_RUN",
+    "authenticatedE2E": "NOT_RUN",
+    "jobs": [
+      152011158270,
+      152011158416,
+      152011158502
+    ]
+  },
+  "sourceParity": "UNKNOWN",
+  "runtimeVerified": false,
+  "releaseAccepted": false,
+  "digestCorrection": {
+    "supersedesCommit": "eb5249c48637780a722034221be3229deebda99b",
+    "priorTargetedRunId": 49395798599,
+    "reason": "Initial grouped repair used compact translation serialization for four lessons whose recorded definition was native file bytes. Corrected metadata only; pedagogical changes unchanged.",
+    "correctedLessonOrdinals": [
+      82,
+      103,
+      105,
+      106
+    ]
+  }
+}

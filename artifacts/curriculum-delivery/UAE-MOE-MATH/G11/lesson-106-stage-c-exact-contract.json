@@ -1,0 +1,133 @@
+{
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:06",
+  "status": "READY_FOR_STAGE_D",
+  "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
+  "newFamilies": [
+    "uae.g11.unified.u16.l06.affine_iteration",
+    "uae.g11.unified.u16.l06.second_order_integer"
+  ],
+  "implementedFamilies": [
+    {
+      "family": "uae.g11.unified.u16.l06.affine_iteration",
+      "skillId": "supporting.sequences.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-106-M2-259-E1-ACTION-1",
+        "G11-106-M2-259-G1-ACTION-1",
+        "G11-106-M2-261-E4-ACTION-1",
+        "G11-106-M2-261-G4-ACTION-1",
+        "G11-106-M2-262-Q1-ACTION-1",
+        "G11-106-M2-262-Q2-ACTION-1",
+        "G11-106-M2-262-Q3-ACTION-1",
+        "G11-106-M2-262-Q8-ACTION-1",
+        "G11-106-M2-262-Q9-ACTION-1",
+        "G11-106-M2-262-Q10-ACTION-1",
+        "G11-106-M2-262-Q11-ACTION-1",
+        "G11-106-M2-262-Q12-ACTION-1",
+        "G11-106-M2-262-Q13-ACTION-1",
+        "G11-106-M2-262-Q33-ACTION-1",
+        "G11-106-M2-262-Q34-ACTION-1",
+        "G11-106-M2-262-Q35-ACTION-1",
+        "G11-106-M2-262-Q36-ACTION-1",
+        "G11-106-M2-263-Q49-ACTION-1",
+        "G11-106-M2-263-Q52-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    },
+    {
+      "family": "uae.g11.unified.u16.l06.second_order_integer",
+      "skillId": "supporting.sequences.core",
+      "answerType": "contract_defined",
+      "renderer": "StructuredEntry",
+      "grader": "ExactSkillContractQuestionEngine.Verify",
+      "ranges": {
+        "a": [
+          2,
+          20
+        ],
+        "b": [
+          2,
+          20
+        ],
+        "m": [
+          0,
+          5
+        ],
+        "t": [
+          16,
+          74
+        ]
+      },
+      "sourceActionIds": [
+        "G11-106-M2-262-Q18-ACTION-1",
+        "G11-106-M2-262-Q19-ACTION-1"
+      ],
+      "independentVerifier": "Deterministic exact reconstruction or unique original skill-aligned bounded choices; open solutions are teacher reviewed.",
+      "teacherReview": "Open construction, proof and full multi-step responses remain teacher reviewed."
+    }
+  ],
+  "reusedFamilies": [
+    "uae.g10.general.u17.l03.geometric_nth_term",
+    "uae.g11.unified.u16.l02.recursive_integer_term"
+  ],
+  "reusedFamilySourceActions": [
+    {
+      "family": "uae.g10.general.u17.l03.geometric_nth_term",
+      "sourceActionIds": [
+        "G11-106-M2-263-Q43a-ACTION-1",
+        "G11-106-M2-263-Q43b-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    },
+    {
+      "family": "uae.g11.unified.u16.l02.recursive_integer_term",
+      "sourceActionIds": [
+        "G11-106-M2-262-Q4-ACTION-1"
+      ],
+      "scope": "Supporting exact source skill and source-specific rubric."
+    }
+  ],
+  "allowedQuestionFamilies": [
+    "uae.g10.general.u17.l03.geometric_nth_term",
+    "uae.g11.unified.u16.l02.recursive_integer_term",
+    "uae.g11.unified.u16.l06.affine_iteration",
+    "uae.g11.unified.u16.l06.second_order_integer"
+  ],
+  "forbiddenQuestionFamilies": [],
+  "testsWritten": [
+    "tests/Edulytics.Tests/MathematicsIntelligence/UaeG11Lesson106SourceContractsTests.cs"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN",
+  "stageD": "NOT_STARTED",
+  "productionRouting": false,
+  "teacherReview": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-106-teacher-rubric.json",
+  "sourceLedger": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-106-source-elements.json",
+  "nativeRichV2": "src/Edulytics.Core/Curriculum/LessonContent/RichV2/uae-g11-unified-u16-l06-ar.rich-lesson-v2.json",
+  "remaining": [],
+  "stageDOutstanding": [
+    "B_RUNTIME_UNVERIFIED: run Stage D written tests; verify exact Arabic identity, English fallback rejection, no answer leakage, visual alignment, grading and learner flow.",
+    "Independent audit of source-level denominator and mathematical equivalence; no independently certified coverage percentage.",
+    "No teacher guide PDF located in Grade_11; three original skill-aligned cooldowns. No tests/CI, merge, production routing or deployment in A–B–C."
+  ]
+}

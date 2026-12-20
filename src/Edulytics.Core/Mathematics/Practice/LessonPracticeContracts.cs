@@ -16,11 +16,16 @@ public sealed record LessonPracticeContract(
     string ContractVersion)
 {
     public IReadOnlyList<string> SkillIds { get; init; } = [SkillId];
+    // Optional source-specific per-family binding; existing single-skill and
+    // other curriculum contracts retain their established behavior.
+    public IReadOnlyDictionary<string, string> FamilySkillIds { get; init; } =
+        new Dictionary<string, string>(StringComparer.Ordinal);
 
     public Stage18PracticeSkillContract ToLegacyStage18Contract() =>
         new(LessonCode, SkillId, Mechanic, AllowedQuestionFamilies)
         {
-            SkillIds = SkillIds
+            SkillIds = SkillIds,
+            FamilySkillIds = FamilySkillIds
         };
 }
 

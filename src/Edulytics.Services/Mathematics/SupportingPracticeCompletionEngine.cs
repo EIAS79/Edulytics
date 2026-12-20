@@ -693,6 +693,12 @@ internal static partial class SupportingPracticeCompletionEngine
 
     public static bool Verify(string family, IReadOnlyDictionary<string, int> p, string answer)
     {
+        try { return VerifyCore(family, p, answer); }
+        catch (KeyNotFoundException) { return false; }
+    }
+
+    private static bool VerifyCore(string family, IReadOnlyDictionary<string, int> p, string answer)
+    {
         if (FoundationPracticeEngine.Supports(family))
             return FoundationPracticeEngine.Verify(family, p, answer);
 

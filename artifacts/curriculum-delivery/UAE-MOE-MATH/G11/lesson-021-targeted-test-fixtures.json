@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "indexCode": "G11-021",
+  "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:05",
+  "parameters": {
+    "rows": 2,
+    "cols": 3,
+    "i": 2,
+    "j": 3,
+    "mode": 0,
+    "seed": 7,
+    "a": 2,
+    "b": 3,
+    "c": 4,
+    "x": 2,
+    "y": -1,
+    "z": 3
+  },
+  "goldens": [
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_dimensions",
+      "answer": "2,3",
+      "reject": "3,2"
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_entry",
+      "answer": "−١٢",
+      "reject": "6"
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_type",
+      "parameters": {
+        "rows": 1,
+        "cols": 1,
+        "i": 1,
+        "j": 1,
+        "mode": 1
+      },
+      "answer": "1,1,1,1"
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_equality",
+      "modeAnswers": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_equality_variables",
+      "modeAnswers": [
+        "2,-1",
+        "2,-1,3",
+        "2,-1",
+        "2,-1,3"
+      ]
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_data_order",
+      "answer": "17,22,27,28,33,38",
+      "sorted": "28,33,38,17,22,27",
+      "reject": "28,22,38,17,33,27"
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_totals",
+      "answer": "66,99,45,55,65,165"
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_weighted_revenue",
+      "answer": "178,277,376,831"
+    },
+    {
+      "family": "uae.g11.unified.u03.l05.matrix_table_comparison",
+      "modeAnswers": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  ],
+  "visualAlignment": [
+    {
+      "sourceItem": "INTRO",
+      "a21": -6,
+      "a32": -2,
+      "dimensions": [
+        3,
+        4
+      ]
+    },
+    {
+      "sourceItem": "Q16",
+      "dimensions": [
+        4,
+        5
+      ],
+      "a23": 512
+    },
+    {
+      "sourceItem": "Q24-ACTIVITY",
+      "rowTotals": [
+        56,
+        84,
+        47,
+        58,
+        47,
+        74,
+        38,
+        47
+      ],
+      "columnTotals": [
+        100,
+        105,
+        123,
+        123
+      ],
+      "grandTotal": 451
+    },
+    {
+      "sourceItem": "Q11",
+      "dailyRevenue": [
+        725,
+        1140,
+        1595
+      ],
+      "total": 3460
+    }
+  ],
+  "fixedSeed": [
+    20261130,
+    20261201,
+    20261202
+  ],
+  "negativeCases": [
+    "reversed dimensions",
+    "out-of-range row index",
+    "same entry count with unequal dimensions",
+    "wrong corresponding value",
+    "sort one column independently",
+    "wrong grand total",
+    "Arabic digits",
+    "wrong lesson identity",
+    "English fallback"
+  ],
+  "testsRun": "WRITTEN_NOT_RUN"
+}

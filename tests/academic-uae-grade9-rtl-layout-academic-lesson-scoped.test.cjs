@@ -8,6 +8,8 @@ test('G9 authentic Arabic lesson forces RTL from academic scope even when portal
  assert.ok(view.includes(exact));
  assert.ok(view.includes('ViewData["ForceUaeG9AcademicArabicDirection"] = isUaeGrade9Arabic;'));
  assert.ok(layout.includes('ViewData["ForceUaeG9AcademicArabicDirection"] is true'));
+ assert.ok(view.includes('ViewData["ForceUaeG11AcademicArabicDirection"] = isUaeGrade11Arabic;'));
+ assert.ok(layout.includes('ViewData["ForceUaeG11AcademicArabicDirection"] is true'));
  assert.ok(layout.includes('CultureInfo.CurrentUICulture.TwoLetterISOLanguageName'));
  assert.ok(layout.includes('dir="@(pageLanguage == "ar" ? "rtl" : "ltr")"'));
  assert.ok(layout.includes('<html lang="@pageLanguage"'));
@@ -15,7 +17,7 @@ test('G9 authentic Arabic lesson forces RTL from academic scope even when portal
  assert.ok(grade7Path,'existing Grade7/8 academic content handling must remain');
  assert.ok(view.includes('uae-g9-arabic-reader'),'exact G9 main reader class required');
  const css=read('src/Edulytics.Web/wwwroot/css/arabic-rtl.css');
- assert.ok(css.includes('.uae-g9-arabic-reader .rich-lesson-visual') || css.includes(':is(.uae-g9-arabic-reader,.uae-g10-arabic-reader) .rich-lesson-visual'));
+ assert.ok(css.includes('.uae-g9-arabic-reader .rich-lesson-visual') || css.includes(':is(.uae-g9-arabic-reader,.uae-g10-arabic-reader,.uae-g11-arabic-reader) .rich-lesson-visual'));
  assert.ok(css.includes('overflow-x: auto;'));
  assert.ok(css.includes('grid-template-columns: minmax(0, 1fr);'));
  assert.ok(!css.includes('.lesson-learning-section { overflow-x: hidden'),'never mask lesson overflow');
