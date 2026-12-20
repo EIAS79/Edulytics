@@ -247,13 +247,19 @@ def audit() -> dict[str, Any]:
             and all(skill_id in skills for skill_id in primary_skills)
             and not semantic_row.get("studentFacingDefects")
         )
+        secondary_skills = clean_list(row.get("approvedSecondarySkills"))
+        if secondary_skills and (not code.startswith("PED:UAE-MOE-MATH:L11:UNIFIED:")
+                or not primary_skills or not row.get("approvedMapping")
+                or not set(secondary_skills).issubset(skills)):
+            internal_blockers.append(f"{code}: invalid Unified secondary skill scope")
+            secondary_skills = []
         for family_id in question_families:
             family = families.get(family_id)
             if family is None:
                 internal_blockers.append(f"{code}: approved family {family_id} missing from registry")
                 continue
             original_skill = str(family.get("skillId") or "")
-            if original_skill not in primary_skills:
+            if original_skill not in primary_skills and original_skill not in secondary_skills:
                 # First-party G6 explicitly reuses an older, already registered
                 # exact mathematical generator under a new instructional SkillId.
                 # Preserve BOTH original SkillIds; record the adapter evidence
@@ -466,6 +472,7 @@ def audit() -> dict[str, Any]:
             "semanticContentStatus": semantic_status,
             "approvedMapping": approved_mapping,
             "primarySkills": primary_skills,
+            "secondarySkills": secondary_skills,
             "domains": sorted(domains),
             "questionFamilies": question_families,
             "representations": sorted(representations),

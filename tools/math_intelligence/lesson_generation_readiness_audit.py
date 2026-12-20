@@ -287,6 +287,16 @@ def has_shadow_verified_v2_family(
     return False, diagnostics
 
 
+def declared_g11_secondary(mapping: dict[str, Any] | None) -> list[str]:
+    """Mirror LessonPracticeContractProjection's Unified-only skill scope."""
+    if (mapping and str(mapping.get("lessonCode") or "").startswith("PED:UAE-MOE-MATH:L11:UNIFIED:")
+            and mapping.get("sourceType") == "UAEGrade11UnifiedLocalArabicFirstParty"
+            and mapping.get("practiceReadiness") == "READY_VERIFIED"
+            and isinstance(mapping.get("secondarySkills"), list)):
+        return clean_list(mapping["secondarySkills"])
+    return []
+
+
 def capability_for_mapping(
     mapping: dict[str, Any] | None,
     skills: dict[str, dict[str, Any]],
@@ -300,7 +310,8 @@ def capability_for_mapping(
     if not primary_skills:
         return False, False, False, False, ["Approved mapping has no primary skills."]
 
-    missing = [skill_id for skill_id in primary_skills if skill_id not in skills]
+    declared_skills = primary_skills + declared_g11_secondary(mapping)
+    missing = [skill_id for skill_id in declared_skills if skill_id not in skills]
     if missing:
         return False, False, False, False, [
             "Mapped SkillIds are absent from the registry: " + ", ".join(sorted(missing))
@@ -315,9 +326,9 @@ def capability_for_mapping(
                 family_errors.append(f"Mapped family {family_id} is missing from the registry.")
                 continue
             family_skill = str(family.get("skillId") or "").strip()
-            if family_skill not in primary_skills:
+            if family_skill not in declared_skills:
                 family_errors.append(
-                    f"Mapped family {family_id} belongs to {family_skill!r}, not an approved primary SkillId."
+                    f"Mapped family {family_id} belongs to {family_skill!r}, not a declared Practice SkillId."
                 )
             if family.get("lessonPracticeRouting") is not True:
                 family_errors.append(
@@ -331,6 +342,9 @@ def capability_for_mapping(
             return True, True, True, False, [
                 "Approved mapping declares exact lesson Practice families with valid routing and verification policies."
             ]
+
+        if str(mapping.get("lessonCode") or "").startswith("PED:UAE-MOE-MATH:L11:"):
+            return False, False, False, False, family_errors
 
     question_family_flags: list[bool] = []
     verified_flags: list[bool] = []
@@ -735,6 +749,7 @@ def audit() -> dict[str, Any]:
             "semanticContentStatus": semantic_status,
             "approvedMapping": mapping is not None,
             "reviewedOfficialMapping": reviewed_official_mapping,
+            "approvedSecondarySkills": declared_g11_secondary(mapping),
             "approvedPrimarySkills": [] if mapping is None else clean_list(mapping.get("primarySkills")),
             "approvedQuestionFamilies": [] if mapping is None else clean_list(mapping.get("allowedQuestionFamilies")),
             "hasQuestionFamily": has_family,
