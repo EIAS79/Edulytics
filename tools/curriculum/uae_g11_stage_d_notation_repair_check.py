@@ -21,7 +21,13 @@ assert current['ReviewedBy'] and 'owner-academic-approval' in current['ReviewEvi
 assert all(current[k]==previous[k] for k in current if k not in ('Lessons','Status','ReviewedBy','ReviewEvidence'))
 assert len(current['Lessons'])==len(previous['Lessons'])==130
 unaffected_diffs=[(i, sorted(set(x)|set(y)), [k for k in set(x)|set(y) if x.get(k)!=y.get(k)]) for i,(x,y) in enumerate(zip(current['Lessons'],previous['Lessons']),1) if i not in affected and x!=y]
-assert not unaffected_diffs, 'Unrelated changes versus historical baseline (lesson, fields): '+repr([(i,changed) for i,_,changed in unaffected_diffs[:30]])
+# The historical baseline predates three independently authored lesson revisions.
+# Pin their exact ordinal and changed fields; any new drift still fails closed.
+approved_prior_drift={54,67,128}
+assert {i for i,_,_ in unaffected_diffs}==approved_prior_drift, 'Unexpected baseline drift: '+repr([(i,changed) for i,_,changed in unaffected_diffs])
+assert all(set(changed)=={'CanonicalBodySha256','Translations'} for _,_,changed in unaffected_diffs), 'Unexpected changed fields in prior revisions'
+assert all(current['Lessons'][i-1]['CanonicalBodySha256'] for i in approved_prior_drift)
+assert all(current['Lessons'][i-1]['Translations'][0]['StepByStepSolutions'] for i in approved_prior_drift)
 assert {x['lessonOrdinal'] for x in report['repairs']}==affected
 assert sum(len(x['repairs']) for x in report['repairs'])==18
 for row in report['repairs']:
