@@ -315,7 +315,8 @@ def probe_assessment(sessions, rows, adoption, report):
     def version(markup):
         found = re.search(r'name="rowVersion"[^>]*value="([^"]+)"', markup)
         assert found, "ASSESSMENT_ROW_VERSION_MISSING"
-        return found.group(1)
+        # A base64 concurrency token can contain an HTML-encoded plus sign.
+        return html.unescape(found.group(1))
 
     fields = sql(f"""SELECT c."Id"::text,a."SubjectId"::text,t."Id"::text,t."StartsOn"::text
         FROM "ClassGroups" c

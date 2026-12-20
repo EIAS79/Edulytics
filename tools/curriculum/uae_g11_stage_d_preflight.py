@@ -32,6 +32,10 @@ for x in source:
  loc=rich/f"uae-g11-unified-u{x['unitOrdinal']:02}-l{x['lessonOrdinalWithinUnit']:02}-ar.rich-lesson-v2.json"
  try:
   rr=read(loc); ls=rr['Lessons']; check(len(ls)==1 and ls[0].get('LessonCode')==code and ls[0].get('CultureCode')=='ar' and ls[0].get('Title')==x['titleAr'] and bool(ls[0].get('ExplanationParagraphs')),prefix+' native Rich V2 identity/body')
+  examples=ls[0].get('WorkedExamples',[]) if ls else []
+  check(bool(examples) and all(isinstance(item.get('Steps'),list) and
+        len([step for step in item['Steps'] if isinstance(step,str) and step.strip()])>=3
+        for item in examples),prefix+' missing worked example or fewer than three explicit steps')
  except (OSError,ValueError,KeyError) as e: errors.append(prefix+' missing/invalid native Rich V2')
  if pr.get('sourceDenominatorVerified') is not True: gaps.append(prefix+' DENOMINATOR_INCOMPLETE')
  # Owner decision PR #657 comment 7717106119: edition year is provenance, not a standalone gate.
