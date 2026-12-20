@@ -297,6 +297,112 @@ def owner_approved_g7_declared_practice() -> dict[str, str]:
         return {}
 
 
+
+def owner_approved_g11_declared_practice() -> dict[str, str]:
+    """Exact 130-lesson Unified Arabic first-party scope, not publisher parity.
+
+    Like G7, verify real source provenance, owner permission and each exact
+    Practice declaration. G11 uses the multi-skill JSON projection rather
+    than G7's hand-written C# contracts; mirror its actual fail-closed checks.
+    """
+    folder = ROOT / "artifacts/curriculum-delivery/UAE-MOE-MATH/G11"
+    prefix = "PED:UAE-MOE-MATH:L11:UNIFIED:"
+    try:
+        index = read_json(folder / "source-index.json")
+        progress = read_json(folder / "full-grade-progress.json")
+        inventory = read_json(folder / "source-inventory.json")
+        approval = read_json(folder / "grade11-owner-academic-approval.json")
+        content = read_json(CONTENT_DIR / "uae-g11-unified-ar-v2.lesson-content-pack.json")
+        blueprint = read_json(ROOT / "src/Edulytics.Core/Curriculum/LessonBlueprints/Packs/uae-g11-unified-ar-v2.lesson-blueprint.json")
+        registry = read_json(G4_FAMILIES)["families"]
+        families = {row["id"]: row for row in registry}
+        skills = {row["id"] for row in read_json(SKILL_REGISTRY)["skills"]}
+        all_mappings = read_json(LESSON_MAPPINGS)["mappings"]
+        mappings = [row for row in all_mappings if row.get("lessonCode", "").startswith("PED:UAE-MOE-MATH:L11:")]
+        sources = index["lessons"]
+        progress_rows = progress["lessons"]
+        lessons = content["Lessons"]
+        blue = blueprint["Lessons"]
+        expected = [row["lessonCode"] for row in sources]
+        snapshot = index["sourceSnapshotId"]
+        source_hashes = {b["sha256"].lower() for b in inventory["books"]
+                         if b.get("language") == "ar" and re.fullmatch(r"[a-fA-F0-9]{64}", b["sha256"])}
+        unit_sizes = [6,10,9,7,5,4,7,7,7,5,6,8,8,6,5,9,7,6,8]
+        expected_ids = [f"{prefix}{unit:02}:{lesson:02}"
+                        for unit, count in enumerate(unit_sizes, 1)
+                        for lesson in range(1, count+1)]
+        if not (
+            expected == expected_ids
+            and [row["ordinal"] for row in sources] == list(range(1,131))
+            and index["canonicalLessons"] == progress["canonicalLessons"] == 130
+            and index["canonicalUnits"] == progress["canonicalUnits"] == len(blueprint["Units"]) == 19
+            and progress["readyForStageD"] == 130
+            and isinstance(snapshot, str) and bool(snapshot)
+            and snapshot == progress["sourceSnapshotId"] == inventory["sourceSnapshotId"]
+            and len(source_hashes) == 13
+            and [row["lessonCode"] for row in progress_rows] == expected
+            and [row["LessonCode"] for row in blue] == expected
+            and [row["LessonCode"] for row in lessons] == expected
+            and len(mappings) == 130
+            and {row["lessonCode"] for row in mappings} == set(expected)
+            and content.get("PackCode") == blueprint.get("PackCode") == "UAE-MOE-MATH"
+            and content.get("AcademicLanguage") == "ar"
+            and content.get("Status") == "Published"
+            and content.get("VersionCode") == blueprint.get("VersionCode")
+            and blueprint.get("LogicalLevel") == 11 and blueprint.get("Pathway") == "Unified"
+            and approval.get("grade") == 11 and approval.get("pathway") == "Unified"
+            and approval.get("academicLanguage") == "ar"
+            and approval.get("ownerAcademicApproval") is True
+            and approval.get("ownerPermissionToProceedToReleaseGates") is True
+            and approval.get("ownerFirstPartyAuthorshipRepresentation") is True
+            and approval.get("contentPublicationMetadataApproved") is True
+            and approval.get("sourceEditionIdentityClaim") == "NONE"
+            and approval.get("originalPublisherElementParity") == "NOT_INDEPENDENTLY_VERIFIED"
+            and approval.get("publisherArtworkOrVerbatimTextReuseLicensed") is False
+            and approval.get("publisherBookReferenceOnly") is True
+            and approval.get("internalSourceProvenanceRetained") is True
+        ):
+            return {}
+        for source, status, row, lesson in zip(sources, progress_rows, blue, lessons):
+            checkpoint = read_json(folder / f"lesson-{source['ordinal']:03}-stage-a-c-checkpoint.json")
+            translations = lesson["Translations"]
+            if not (
+                status.get("status") == checkpoint.get("status") == "READY_FOR_STAGE_D"
+                and checkpoint.get("lessonCode") == source["lessonCode"]
+                and row.get("Title") == source["titleAr"]
+                and len(translations) == 1 and translations[0].get("CultureCode") == "ar"
+                and translations[0].get("Title") == source["titleAr"]
+                and lesson.get("SourceSha256", "").lower() in source_hashes
+                and lesson.get("SourceLocator")
+                and not lesson.get("OutcomeCodes") and not lesson.get("OfficialReferenceCode")
+                and not row.get("OutcomeCodes") and not row.get("OfficialReferenceCode")
+            ):
+                return {}
+        mapped: dict[str, str] = {}
+        for row in mappings:
+            code = row["lessonCode"]
+            primary = row["primarySkills"]
+            declared = set(primary) | set(row.get("secondarySkills", []))
+            allowed = row["allowedQuestionFamilies"]
+            if not (
+                code not in mapped
+                and row.get("sourceType") == "UAEGrade11UnifiedLocalArabicFirstParty"
+                and row.get("practiceReadiness") == "READY_VERIFIED"
+                and primary and declared <= skills
+                and allowed and len(allowed) == len(set(allowed))
+                and not row.get("officialOutcomeMapped") and not row.get("officialOutcomeCodes")
+                and row.get("evidence")
+                and all(fid in families and families[fid].get("lessonPracticeRouting") is True
+                        and families[fid].get("verificationPolicy")
+                        and families[fid].get("skillId") in declared for fid in allowed)
+            ):
+                return {}
+            mapped[code] = primary[0]
+        return mapped if set(mapped) == set(expected) else {}
+    except (OSError, KeyError, TypeError, ValueError, AttributeError):
+        return {}
+
+
 def owner_approved_g8_declared_practice() -> dict[str, str]:
     """Check all G8 General owner-approved first-party C# Practice declarations.
 

@@ -346,10 +346,14 @@ def audit() -> dict[str, Any]:
         owner_approved_g6_declared_practice,
         owner_approved_g7_declared_practice,
         owner_approved_g8_declared_practice,
+        owner_approved_g11_declared_practice,
     )
     approved_g6 = owner_approved_g6_declared_practice()
     approved_g7 = owner_approved_g7_declared_practice()
     approved_g8 = owner_approved_g8_declared_practice()
+    approved_g11 = owner_approved_g11_declared_practice()
+    if len(approved_g11) != 130:
+        blockers.append("G11 owner-approved exact Unified Arabic source and Practice scope not fully bound")
     if len(approved_g6) != 128:
         blockers.append("G6 owner approved semantic source/skill evidence does not cover 128 verified Arabic lessons")
     if len(approved_g7) != 78:
@@ -614,6 +618,29 @@ def audit() -> dict[str, Any]:
                     "contracts verified; the generic English signature does not "
                     "classify the Arabic text. This is NOT independent textbook "
                     "edition or third-party publisher item-parity certification."
+                )
+
+            # Apply the same source-scoped first-party disposition as G7 to
+            # the exact G11 Unified Arabic catalogue. Preserve the underlying
+            # semantic-signature finding and all independent content defects.
+            g11_owner_reviewed = bool(
+                lesson_code in approved_g11
+                and academic_language == "ar"
+                and effective_row is not None
+                and not has_english_translation
+                and worked and explanation and key_concepts and solutions
+                and normalize_space(effective_row.get("documentStatus")) == "Published"
+                and normalize_space(effective_row.get("reviewedBy"))
+                and normalize_space(effective_row.get("reviewEvidence"))
+                and normalize_space(effective_row.get("reviewMethod"))
+            )
+            if g11_owner_reviewed and status == "UNCLASSIFIED":
+                status = "PASS_OWNER_APPROVED_G11_ARABIC_WITH_SIGNATURE_WARNING"
+                findings.append(
+                    "Exact owner-approved first-party Arabic Grade11 scope and "
+                    "130 registered multi-skill Practice mappings checked; "
+                    "generic semantic signature does not classify Arabic text. "
+                    "Not independent textbook element-parity, runtime or release certification."
                 )
 
             reviewed_correction_target = bool(
