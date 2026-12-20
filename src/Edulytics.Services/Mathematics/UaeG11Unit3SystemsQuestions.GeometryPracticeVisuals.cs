@@ -94,13 +94,14 @@ internal static partial class UaeG11Unit3SystemsQuestions
                 break;
             case SpPrefix+"successive_isosceles_hypotenuse":
             {
-                double x=65,y=45,dx=180,dy=180;
-                // Draw individual successive 45° triangles sharing the indicated leg.
+                double x=55,y=190,u=295,v=190;
+                // The first endpoint and right vertex define the next hypotenuse.
                 for(int i=0;i<=m;i++)
                 {
-                    double nx=x+dx,ny=y+dy;z.Polygon((x,y),(nx,y),(nx,ny));
-                    if(i==0)z.Label(x+dx/2+8,y+dy/2-5,"الوتر "+A);
-                    dx/=2;dy/=2;x=nx-dx;y=ny-dy;
+                    double cx=(x+u)/2+(v-y)/2,cy=(y+v)/2-(u-x)/2;
+                    z.Polygon((x,y),(u,v),(cx,cy));
+                    if(i==0)z.Label(150,211,"الوتر "+A);
+                    u=cx;v=cy;
                 }
                 z.Label(270,60,$"{m+1} مثلثات");break;
             }
@@ -188,18 +189,25 @@ internal static partial class UaeG11Unit3SystemsQuestions
             case G11CrPrefix+"review_conic_standard":
             {
                 int h=a-10,k=b-10;
-                if(m%3==0)return VisualGraph("منحنى المعادلة المعطاة",h-t-2,h+t+2,
-                    VisualCurve(x=>k+Math.Sqrt(t*t-(x-h)*(x-h))),VisualCurve(x=>k-Math.Sqrt(t*t-(x-h)*(x-h))));
+                if(m%3==0)return new("منحنى المعادلة المعطاة",Math.Min(0,h-t)-2,Math.Max(0,h+t)+2,[],[],new(h,k,2*t,false));
                 if(m%3==1)return VisualGraph("منحنى المعادلة المعطاة",h-12,h+12,
                     VisualCurve(x=>k+2*Math.Sqrt((x-h)*(x-h)/9-1)),VisualCurve(x=>k-2*Math.Sqrt((x-h)*(x-h)/9-1)));
                 return VisualGraph("منحنى المعادلة المعطاة",h-2,h+12,
                     VisualCurve(x=>k+2*Math.Sqrt(x-h)),VisualCurve(x=>k-2*Math.Sqrt(x-h)));
             }
+            case "uae.g11.unified.u09.l02.review_rational_sum_domain":
+            {
+                int h=a+b,scale=m>=4?3:1,sign=m%2==0?1:-1;
+                return VisualGraph("الكسران المعطيان مع احترام المجال الأصلي", -h-4,t+4,
+                    VisualCurve(x=>(m is 2 or 3?b*x:b)/(scale*(x+a)*(x+h))+
+                        sign*(m is 2 or 3?a:m>=4?2*x:x)/((x+h)*(x-t)),[-h,-a,t]));
+            }
             case "uae.g11.unified.u09.l02.review_circle_diameter":
             {
                 // Both given endpoints are labeled, not the derived center or squared radius.
                 double r=Math.Sqrt((double)a*a+(double)t*t),scale=Math.Min(150/r,190/(2*r));
-                double X(double x)=>205+scale*x,Y(double y)=>118-scale*(y-(b+t));
+                double X(double x)=>205+scale*x;
+                double Y(double y)=>118-scale*(y-(b+t));
                 z.Line(X(a),Y(b),X(-a),Y(b+2*t));
                 for(int i=0;i<96;i++)
                 {double u=i*2*Math.PI/96,v=(i+1)*2*Math.PI/96;z.Line(X(r*Math.Cos(u)),Y(b+t+r*Math.Sin(u)),X(r*Math.Cos(v)),Y(b+t+r*Math.Sin(v)));}
@@ -267,6 +275,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             case 4:return VisualGraph("النموذج المعطى",0,9,VisualCurve(x=>e.T+x*(x-e.X)*(x+e.A)),VisualCurve(_=>e.T));
             case 5:
                 z.Polygon((65,25),(205,25),(205,97),(325,97),(325,205),(65,205));
+                z.Polygon((82,42),(188,42),(188,114),(308,114),(308,188),(82,188));
                 z.Label(115,18,"14");z.Label(160,225,"26");z.Label(25,115,"30");z.Label(335,145,"18");z.Label(85,55,"x");
                 z.Label(82,185,$"المساحة الداخلية {e.T}");break;
             case 6:

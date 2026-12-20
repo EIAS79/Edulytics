@@ -4,7 +4,7 @@
   "failureJobId": 156108759935,
   "failedTest": "PracticeVisualFamilyCoverageTests.EveryLessonPracticeVisualFamily_GeneratesAndRendersDeterministically",
   "observedMissingFamilies": 132,
-  "disposition": "D4_REPAIR_AUTHORED_NOT_TESTED",
+  "disposition": "D4_REPAIR_AUTHORED_PENDING_AFFECTED_VISUAL_AND_SEMANTIC_CI",
   "scope": "Practice generation registry only, not learner content or source-element visual denominators. Source text contracts and existing shared visual test are unchanged.",
   "symbolicRepresentationCorrections": [
     {
@@ -886,6 +886,34 @@
       ],
       "reason": "Symbolic complex fraction simplification and original excluded-value slots.",
       "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u08.l02.radical_linear_equation",
+      "priorRepresentations": [
+        "right_triangle",
+        "diagram_metadata"
+      ],
+      "currentRepresentations": [
+        "symbolic"
+      ],
+      "reason": "All four generator modes are explicit scalar radical linear equations. No triangle lengths or diagram are given; contextual geometry skill and verifier retained.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u10.l01.symbolic_identity_choice",
+      "priorRepresentations": [
+        "symbolic",
+        "matrix",
+        "graph",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "matrix",
+        "contextual"
+      ],
+      "reason": "Exact symbolic trigonometric identity selection from the given expressions, without an angle or function to plot.",
+      "gradingAndRoutingUnchanged": true
     }
   ],
   "additionalImplementedGraphFamilies": [
@@ -897,5 +925,60 @@
     "uae.g11.unified.u05.l05.multiple_radical_equation",
     "uae.g11.unified.u05.l05.radical_interval_complete"
   ],
-  "notes": "Actual prompt methods reviewed in UaeG11Unit3SystemsQuestions.PartialFractions.cs, PolynomialOps.cs, PolynomialDivision.cs, PolynomialGraphs.cs, PolynomialEquations.cs, RemainderFactor.cs, RootsZeros.cs, PowerRadical.cs. No actual graphical task was reclassified merely because it lacked a renderer. Remaining contextual/geometry cases still require targeted rendering and testing. No D_VERIFIED or release claim."
+  "notes": "No source parity or final acceptance is inferred. Existing shared visual coverage remains unchanged. This batch targets all 132 originally reported missing family IDs; actual coverage must be established by the original test.",
+  "geometryRendererRepairs": {
+    "families": [
+      "uae.g11.unified.u08.l02.coordinate_triangle_classification",
+      "uae.g11.unified.u08.l02.shifted_leg_equation",
+      "uae.g11.unified.u08.l02.acute_triangle_interval",
+      "uae.g11.unified.u08.l02.fraction_radical_triangle_classification",
+      "uae.g11.unified.u08.l03.special_triangle_exact_lengths",
+      "uae.g11.unified.u08.l03.equilateral_square_exact",
+      "uae.g11.unified.u08.l03.special_triangle_coordinate",
+      "uae.g11.unified.u08.l03.regular_hexagon_exact_area",
+      "uae.g11.unified.u08.l03.successive_isosceles_hypotenuse",
+      "uae.g11.unified.u08.l04.six_ratios_exact",
+      "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded",
+      "uae.g11.unified.u08.l04.solve_right_triangle_rounded",
+      "uae.g11.unified.u08.l04.special_angle_six_exact",
+      "uae.g11.unified.u08.l04.inverse_angle_rounded",
+      "uae.g11.unified.u08.l04.right_triangle_area_perimeter_rounded",
+      "uae.g11.unified.u08.l04.two_angle_triples",
+      "uae.g11.unified.u08.l04.remaining_five_ratios",
+      "uae.g11.unified.u08.l04.six_ratios_rounded",
+      "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded",
+      "uae.g11.unified.u08.l04.special_angle_from_ratio",
+      "uae.g11.unified.u08.l04.special_ratio_comparison",
+      "uae.g11.unified.u08.l04.compound_right_triangle",
+      "uae.g11.unified.u08.l04.solve_from_varied_givens",
+      "uae.g11.unified.u08.l04.isosceles_area_perimeter",
+      "uae.g11.unified.u08.l04.symbolic_right_triangle_system",
+      "uae.g11.unified.u08.l04.midpoint_two_angles",
+      "uae.g11.unified.u08.l04.extreme_acute_ratio",
+      "uae.g11.unified.u08.l04.vertical_observation",
+      "uae.g11.unified.u08.l04.right_triangle_context_outputs",
+      "uae.g11.unified.u08.l04.special_triangle_algebra",
+      "uae.g11.unified.u08.l04.six_ratios_missing_side",
+      "uae.g11.unified.u08.l04.two_selected_ratios",
+      "uae.g11.unified.u08.l05.line_of_sight_context",
+      "uae.g11.unified.u08.l07.review_two_denominator_equation",
+      "uae.g11.unified.u08.l07.review_five_number_summary",
+      "uae.g11.unified.u08.l07.review_conic_standard",
+      "uae.g11.unified.u09.l01.review_reciprocal_trig",
+      "uae.g11.unified.u09.l02.review_circle_diameter",
+      "uae.g11.unified.u09.l02.review_rational_sum_domain",
+      "uae.g11.unified.u04.l04.physical_root"
+    ],
+    "count": 40,
+    "approach": "Exact generated givens; explicit geometry/context modes; no grader answers as labels; invalid metadata rejected."
+  },
+  "previousTargetedRun": {
+    "headSha": "5661262e776bbae564acf0344ab67769cc27fb79",
+    "runId": 50617287382,
+    "jobId": 156186825382,
+    "passed": 1794,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "Existing targeted D.4/declared family filter only; new visual projection tests and shared visual coverage not included."
+  }
 }

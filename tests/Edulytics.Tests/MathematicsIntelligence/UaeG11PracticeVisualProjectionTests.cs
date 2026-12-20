@@ -111,4 +111,86 @@ public sealed class UaeG11PracticeVisualProjectionTests
     [InlineData("{\"seed\":1,\"mode\":0,\"den\":1,\"answer\":5}")]
     public void InvalidSeedMetadataFailsClosed(string json)
         => Assert.Null(PracticeMathVisualRenderer.RenderSvg("uae.g11.unified.u03.l09.circle_standard",json));
+    public static IEnumerable<object[]> GeometryFamilies()
+    {
+        foreach(string family in new[]{
+            "uae.g11.unified.u08.l02.coordinate_triangle_classification",
+            "uae.g11.unified.u08.l02.shifted_leg_equation",
+            "uae.g11.unified.u08.l02.acute_triangle_interval",
+            "uae.g11.unified.u08.l02.fraction_radical_triangle_classification",
+            "uae.g11.unified.u08.l03.special_triangle_exact_lengths",
+            "uae.g11.unified.u08.l03.equilateral_square_exact",
+            "uae.g11.unified.u08.l03.special_triangle_coordinate",
+            "uae.g11.unified.u08.l03.regular_hexagon_exact_area",
+            "uae.g11.unified.u08.l03.successive_isosceles_hypotenuse",
+            "uae.g11.unified.u08.l04.six_ratios_exact",
+            "uae.g11.unified.u08.l04.arbitrary_angle_side_rounded",
+            "uae.g11.unified.u08.l04.solve_right_triangle_rounded",
+            "uae.g11.unified.u08.l04.special_angle_six_exact",
+            "uae.g11.unified.u08.l04.inverse_angle_rounded",
+            "uae.g11.unified.u08.l04.right_triangle_area_perimeter_rounded",
+            "uae.g11.unified.u08.l04.two_angle_triples",
+            "uae.g11.unified.u08.l04.remaining_five_ratios",
+            "uae.g11.unified.u08.l04.six_ratios_rounded",
+            "uae.g11.unified.u08.l04.single_ratio_exact_or_rounded",
+            "uae.g11.unified.u08.l04.special_angle_from_ratio",
+            "uae.g11.unified.u08.l04.special_ratio_comparison",
+            "uae.g11.unified.u08.l04.compound_right_triangle",
+            "uae.g11.unified.u08.l04.solve_from_varied_givens",
+            "uae.g11.unified.u08.l04.isosceles_area_perimeter",
+            "uae.g11.unified.u08.l04.symbolic_right_triangle_system",
+            "uae.g11.unified.u08.l04.midpoint_two_angles",
+            "uae.g11.unified.u08.l04.extreme_acute_ratio",
+            "uae.g11.unified.u08.l04.vertical_observation",
+            "uae.g11.unified.u08.l04.right_triangle_context_outputs",
+            "uae.g11.unified.u08.l04.special_triangle_algebra",
+            "uae.g11.unified.u08.l04.six_ratios_missing_side",
+            "uae.g11.unified.u08.l04.two_selected_ratios",
+            "uae.g11.unified.u08.l05.line_of_sight_context",
+            "uae.g11.unified.u08.l07.review_two_denominator_equation",
+            "uae.g11.unified.u08.l07.review_five_number_summary",
+            "uae.g11.unified.u08.l07.review_conic_standard",
+            "uae.g11.unified.u09.l01.review_reciprocal_trig",
+            "uae.g11.unified.u09.l02.review_circle_diameter",
+            "uae.g11.unified.u09.l02.review_rational_sum_domain"
+        })yield return new object[]{family};
+    }
+
+    [Theory]
+    [MemberData(nameof(GeometryFamilies))]
+    public void GivenGeometryRendersAllValidModes(string family)
+    {
+        int count=family.Contains(".u08.l02.",StringComparison.Ordinal)?4:6;
+        for(int mode=0;mode<count;mode++)
+        {
+            var p=family.Contains(".u08.l02.",StringComparison.Ordinal)||family.Contains(".u08.l03.",StringComparison.Ordinal)
+                ?new Dictionary<string,int>{{"a",5},{"b",7},{"s",2},{"m",mode}}
+                :new Dictionary<string,int>{{"a",5},{"b",7},{"t",38},{"m",mode}};
+            var json=JsonSerializer.Serialize(new{parameters=p});
+            var svg=PracticeMathVisualRenderer.RenderSvg(family,json);
+            Assert.False(string.IsNullOrWhiteSpace(svg),$"{family} mode {mode}");
+            Assert.True(svg!.Contains("<line",StringComparison.Ordinal)||svg.Contains("<path",StringComparison.Ordinal)||svg.Contains("<circle",StringComparison.Ordinal));
+            Assert.DoesNotContain("NaN",svg,StringComparison.Ordinal);
+            Assert.Equal(svg,PracticeMathVisualRenderer.RenderSvg(family,json));
+        }
+    }
+
+    [Theory]
+    [InlineData(0)]
+    [InlineData(1)]
+    [InlineData(2)]
+    [InlineData(3)]
+    [InlineData(4)]
+    [InlineData(5)]
+    [InlineData(6)]
+    [InlineData(7)]
+    public void PhysicalRootRendersItsGivenModel(int mode)
+    {
+        const string family="uae.g11.unified.u04.l04.physical_root";
+        var json=JsonSerializer.Serialize(new{parameters=Given(2230,mode)});
+        var svg=PracticeMathVisualRenderer.RenderSvg(family,json);
+        Assert.NotNull(svg);
+        Assert.Equal(svg,PracticeMathVisualRenderer.RenderSvg(family,json));
+        Assert.DoesNotContain("NaN",svg!,StringComparison.Ordinal);
+    }
 }

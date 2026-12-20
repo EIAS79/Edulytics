@@ -49,10 +49,25 @@ public static partial class PracticeMathVisualRenderer
         UaeG11Line(sb,X(0),22,X(0),212,"axis");
         Text(sb,389,Y(0)-4,"x","hint");Text(sb,X(0)+4,18,"y","hint");
         sb.Append($"<circle cx='{F(X(c.X))}' cy='{F(Y(c.Y))}' r='{F(scale*r)}' class='shape'/>");
-        UaeG11Line(sb,X(c.X-r),Y(c.Y),X(c.X+r),Y(c.Y),"shape dash");
-        sb.Append($"<circle cx='{F(X(c.X))}' cy='{F(Y(c.Y))}' r='3' class='point'/>");
-        Text(sb,30,232,$"المركز ({F(c.X)}, {F(c.Y)})","label");
-        Text(sb,245,232,$"القطر = {F(c.Diameter)}","label");
+        if(c.ShowGivenLabels)
+        {
+            UaeG11Line(sb,X(c.X-r),Y(c.Y),X(c.X+r),Y(c.Y),"shape dash");
+            sb.Append($"<circle cx='{F(X(c.X))}' cy='{F(Y(c.Y))}' r='3' class='point'/>");
+        }
+        if(c.ShowGivenLabels)
+        {
+            Text(sb,30,232,$"المركز ({F(c.X)}, {F(c.Y)})","label");
+            Text(sb,245,232,$"القطر = {F(c.Diameter)}","label");
+        }
+        else
+        {
+            for(int i=-4;i<=4;i++)
+            {
+                double val=i*Math.Ceiling(r/4);
+                if(val>=xmin&&val<=xmax){UaeG11Line(sb,X(val),Y(0)-3,X(val),Y(0)+3,"tick");Text(sb,X(val)-5,Y(0)+15,F(val),"hint");}
+                if(val>=ymin&&val<=ymax){UaeG11Line(sb,X(0)-3,Y(val),X(0)+3,Y(val),"tick");Text(sb,X(0)+5,Y(val),F(val),"hint");}
+            }
+        }
         return SvgEnd(sb);
     }
 

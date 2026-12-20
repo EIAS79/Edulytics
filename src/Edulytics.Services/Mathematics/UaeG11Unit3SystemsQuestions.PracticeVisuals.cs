@@ -4,7 +4,7 @@ namespace Edulytics.Services.Mathematics;
 // classifications, fitted models, or grader output are sent to the renderer.
 public sealed record UaeG11VisualCurve(Func<double, double> Evaluate, double[] ExcludedX, string Label = "");
 public sealed record UaeG11VisualPoint(double X, double Y);
-public sealed record UaeG11VisualCircle(double X, double Y, double Diameter);
+public sealed record UaeG11VisualCircle(double X, double Y, double Diameter, bool ShowGivenLabels=true);
 public sealed record UaeG11VisualSpec(
     string Label, double XMin, double XMax, UaeG11VisualCurve[] Curves,
     UaeG11VisualPoint[] Points, UaeG11VisualCircle? Circle = null, UaeG11VisualDiagram? Diagram = null);
