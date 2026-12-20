@@ -2499,11 +2499,8 @@ public sealed partial class ExactSkillContractQuestionEngine
             return UaeGrade2Term3Questions.Verify(family, parameters, answer);
 
         if (Grade12PrecalculusAdvancedNumericQuestions.Supports(family))
-        {
-            // An incomplete parameter payload is not a valid question attempt.
-            try { return Grade12PrecalculusAdvancedNumericQuestions.Verify(family, parameters, answer); }
-            catch (KeyNotFoundException) { return false; }
-        }
+            return Grade12PrecalculusAdvancedNumericQuestions.Verify(
+                family, parameters, answer);
         if (UsCcssG7Unit1Lesson1ScaledCopyQuestions.Supports(family))
             return UsCcssG7Unit1Lesson1ScaledCopyQuestions.Verify(family, parameters, answer);
         if (UsCcssG7Unit1Lesson2CorrespondenceQuestions.Supports(family))
@@ -3142,11 +3139,7 @@ public sealed partial class ExactSkillContractQuestionEngine
                 int.TryParse(answer, NumberStyles.Integer, CultureInfo.InvariantCulture, out var total) &&
                 total == left + right;
         if (SupportingPracticeCompletionEngine.Supports(family))
-        {
-            // Reused family verifiers must reject missing parameter keys, not throw.
-            try { return SupportingPracticeCompletionEngine.Verify(family, parameters, answer); }
-            catch (KeyNotFoundException) { return false; }
-        }
+            return SupportingPracticeCompletionEngine.Verify(family, parameters, answer);
 
         if (family == "fractions.compare.unlike.common_denominator")
             return string.Equals(

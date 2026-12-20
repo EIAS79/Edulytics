@@ -214,7 +214,8 @@
     49369443828,
     49370121628,
     49385711483,
-    49389957066
+    49389957066,
+    50577190743
   ],
   "lessons": [
     {
@@ -230,7 +231,7 @@
       "sourcePdfSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
       "sourceElementCount": 112,
       "verifiedEquivalentCount": 112,
-      "semanticParity": 100.0,
+      "semanticParity": 100,
       "candidateSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
       "sourceDenominatorRecordedVerified": true,
       "unitTests": "NOT_RUN",
@@ -273,7 +274,7 @@
         "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json",
         "staticEquivalentCount": 112,
         "sourceElementCount": 112,
-        "staticSemanticParityPercent": 100.0,
+        "staticSemanticParityPercent": 100,
         "runtime": "NOT_RUN",
         "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579",
         "verifiedByRunId": 49389957066,
@@ -299,7 +300,7 @@
       "sourcePdfSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
       "sourceElementCount": 160,
       "verifiedEquivalentCount": 160,
-      "semanticParity": 100.0,
+      "semanticParity": 100,
       "candidateSha": "d9868e843edf805c0d061e42d41b385bf36b8949",
       "sourceDenominatorRecordedVerified": true,
       "unitTests": "NOT_RUN",
@@ -327,7 +328,7 @@
         "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-002-stage-d-independent-source-review.json",
         "staticEquivalentCount": 160,
         "sourceElementCount": 160,
-        "staticSemanticParityPercent": 100.0,
+        "staticSemanticParityPercent": 100,
         "reviewedOnSha": "7d0c1a320c91fdea0ac2c9e88d5e005d0ad3d059",
         "runtime": "NOT_FINAL_CANDIDATE"
       }
@@ -5836,6 +5837,54 @@
         152011158416,
         152011158502
       ]
+    },
+    {
+      "candidateSha": "1a707c7ab3a1dc51a541261e3d837c6501dde230",
+      "testedMergeRefSha": "df822e2b4601870ba54094f7dd6d641d0f638cb6",
+      "runId": 50577190743,
+      "structural": "PASS",
+      "sourceGate": "PASS_OWNER_AUTHORED_FIRST_PARTY_SCOPE",
+      "build": "PASS",
+      "grade11Contracts": {
+        "passed": 3730,
+        "failed": 0,
+        "skipped": 0,
+        "total": 3730
+      },
+      "relatedRegressions": {
+        "passed": 16957,
+        "failed": 0,
+        "skipped": 0,
+        "total": 16957
+      },
+      "authenticatedE2E": "PASS_ON_TESTED_CANDIDATE",
+      "practiceCorrectWrongMalformedPersisted": {
+        "correct": 130,
+        "wrong": 130,
+        "malformed": 130
+      },
+      "assessmentCheckpoints": [
+        "DRAFT_CREATED",
+        "GENERATED_EXACT_SKILL_BINDINGS",
+        "SYNTHETIC_TEACHER_REVIEW_APPROVAL_AND_PUBLICATION",
+        "STUDENT_SUBMISSION_AND_GRADES_PERSISTED"
+      ],
+      "sourceDenominatorVerifiedCount": 49,
+      "sourceDenominatorUnverifiedCount": 81,
+      "sourceParity": "UNKNOWN",
+      "jobs": [
+        156062118011,
+        156062118215,
+        156062118305
+      ],
+      "artifactIds": [
+        17346810631,
+        17346242432,
+        17346131239,
+        17345869001
+      ],
+      "releaseAcceptance": false,
+      "evidenceUrl": "https://github.com/EIAS79/Edulytics/actions/runs/50577190743"
     }
   ],
   "latestRepair": {
@@ -6050,7 +6099,7 @@
     "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json",
     "staticEquivalentCount": 112,
     "sourceElementCount": 112,
-    "staticSemanticParityPercent": 100.0,
+    "staticSemanticParityPercent": 100,
     "status": "COMPILED_SHARDS_PASS_ON_PREVIOUS_REPAIR_SHA",
     "runtime": "NOT_RUN",
     "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579",
@@ -6437,5 +6486,65 @@
     "releaseAcceptance": false,
     "productionWritten": false,
     "evidenceUrl": "https://github.com/EIAS79/Edulytics/actions/runs/50547901276"
+  },
+  "latestFinalCi": {
+    "candidateSha": "1a707c7ab3a1dc51a541261e3d837c6501dde230",
+    "testedMergeRefSha": "df822e2b4601870ba54094f7dd6d641d0f638cb6",
+    "runId": 50577190743,
+    "structural": "PASS",
+    "sourceGate": "PASS_OWNER_AUTHORED_FIRST_PARTY_SCOPE",
+    "build": "PASS",
+    "grade11Contracts": {
+      "passed": 3730,
+      "failed": 0,
+      "skipped": 0,
+      "total": 3730
+    },
+    "relatedRegressions": {
+      "passed": 16957,
+      "failed": 0,
+      "skipped": 0,
+      "total": 16957
+    },
+    "authenticatedE2E": "PASS_ON_TESTED_CANDIDATE",
+    "practiceCorrectWrongMalformedPersisted": {
+      "correct": 130,
+      "wrong": 130,
+      "malformed": 130
+    },
+    "assessmentCheckpoints": [
+      "DRAFT_CREATED",
+      "GENERATED_EXACT_SKILL_BINDINGS",
+      "SYNTHETIC_TEACHER_REVIEW_APPROVAL_AND_PUBLICATION",
+      "STUDENT_SUBMISSION_AND_GRADES_PERSISTED"
+    ],
+    "sourceDenominatorVerifiedCount": 49,
+    "sourceDenominatorUnverifiedCount": 81,
+    "sourceParity": "UNKNOWN",
+    "jobs": [
+      156062118011,
+      156062118215,
+      156062118305
+    ],
+    "artifactIds": [
+      17346810631,
+      17346242432,
+      17346131239,
+      17345869001
+    ],
+    "releaseAcceptance": false,
+    "evidenceUrl": "https://github.com/EIAS79/Edulytics/actions/runs/50577190743"
+  },
+  "latestSharedRegressionRemediation": {
+    "status": "IN_PROGRESS_RETEST_REQUIRED",
+    "parentSha": "c3c9cb734d36adb74536ac222005466f5bbf08dc",
+    "firstRepairSha": "0b246660dae33e96b29c0ea3a69b44c0ea836823",
+    "secondRepairSha": "c3c9cb734d36adb74536ac222005466f5bbf08dc",
+    "firstRepairRunId": 50583681240,
+    "firstRepairRunResult": "BUILD_FAIL_XUNIT2031_CORRECTED_IN_SECOND_REPAIR",
+    "secondRepairRunId": 50584073512,
+    "secondRepairRunResult": "QUEUED_AT_CHECKPOINT",
+    "remaining": "Verify corrected candidate; diagnose actual visual renderer and other outstanding shared failures, preserve literal source diagnostics; no merge or production deployment until plan gates pass.",
+    "releaseAcceptance": false
   }
 }

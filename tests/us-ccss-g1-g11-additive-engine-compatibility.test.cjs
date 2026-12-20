@@ -254,6 +254,24 @@ test('UAE G10 additive engine preserves every pinned released line and routes on
   assert.equal(i,before.length,'Released engine source lines must survive in order');
   if(added.length===0)return; // historic released G9 snapshot
   const hash=git('rev-parse','HEAD:'+engine);
+  // Retain every released G10 line when admitting the reviewed Unified G11 addition.
+  if(hash==='f1f37a2d2b240e931ddfa70c16fbd4eb9d7979db'){
+    const releasedG10='1c3db842b210ac33ad3a5e309f4779d0c9734c6d';
+    assert.equal(git('rev-parse',releasedG10+':'+engine),'5e3291a7924a80a9c365e12b3343cdca3d84d046');
+    const g10=priorLines(releasedG10,engine);
+    let at=0;
+    const g11Added=[];
+    for(const line of after){
+      if(at<g10.length && line===g10[at]) at++;
+      else g11Added.push(line);
+    }
+    assert.equal(at,g10.length,'Every released Grade10 engine line must remain in order');
+    assert.equal(g11Added.length,117);
+    assert.ok(g11Added.some(line=>line.includes('UaeG11Unit3SystemsQuestions.Supports')));
+    assert.ok(g11Added.some(line=>line.includes('PED:UAE-MOE-MATH:L11:UNIFIED:')));
+    assert.ok(g11Added.every(line=>!(/USCCSS|UsCcss|usccss/.test(line))));
+    return;
+  }
   assert.ok(['05a9ad87b9674a60aa3063318aaf79d8ce64b4c6','bba658ea67ad9acaf7889b082d7ea359ae7776b4','5e3291a7924a80a9c365e12b3343cdca3d84d046'].includes(hash));
   assert.equal(added.length,hash==='5e3291a7924a80a9c365e12b3343cdca3d84d046'?1467:hash==='bba658ea67ad9acaf7889b082d7ea359ae7776b4'?1330:1309);
   // All historical lines and the exact prior G10 engine are still
