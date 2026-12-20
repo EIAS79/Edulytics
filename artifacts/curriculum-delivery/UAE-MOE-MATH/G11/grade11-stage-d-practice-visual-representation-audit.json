@@ -1,0 +1,901 @@
+{
+  "baselineSha": "9ab49475dfbf803f0591935e63ac230ee54a0a81",
+  "failureRunId": 50592324432,
+  "failureJobId": 156108759935,
+  "failedTest": "PracticeVisualFamilyCoverageTests.EveryLessonPracticeVisualFamily_GeneratesAndRendersDeterministically",
+  "observedMissingFamilies": 132,
+  "disposition": "D4_REPAIR_AUTHORED_NOT_TESTED",
+  "scope": "Practice generation registry only, not learner content or source-element visual denominators. Source text contracts and existing shared visual test are unchanged.",
+  "symbolicRepresentationCorrections": [
+    {
+      "family": "uae.g11.unified.u03.l09.parameter_coefficients",
+      "priorRepresentations": [
+        "symbolic",
+        "matrix",
+        "graph",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "matrix",
+        "contextual"
+      ],
+      "reason": "Unknown symbolic r,t parameter coefficients; three exact algebraic coefficient templates, no given numerical function to plot.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u03.l09.rectangular_system",
+      "priorRepresentations": [
+        "symbolic",
+        "matrix",
+        "graph",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "matrix",
+        "contextual"
+      ],
+      "reason": "Two equations in three unknowns, exact free-parameter solution using the given linear system; matrix/symbolic representation, no requested planar graph.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u03.l09.trig_simplify",
+      "priorRepresentations": [
+        "symbolic",
+        "matrix",
+        "graph",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "matrix",
+        "contextual"
+      ],
+      "reason": "Six symbolic trigonometric identity simplifications on the original domain; no specified angle or plotted function.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l01.monomial_exact",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Four-variable monomial simplification and signed exponent slots; no single-variable graph.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l01.degree_classification",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Algebraic classification and total degree of expressions in several variables; a two-dimensional graph would misrepresent them.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l01.sparse_operations",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Sparse multivariable polynomial operation and coefficient slots.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l01.context_linear",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Textual quantity-model coefficients in four contexts; symbolic model construction, not graph reading.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l01.scientific_time",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Scientific-notation division of a given distance by a given speed.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l01.power_reasoning",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Symbolic exponent equalities, monotonic reasoning with unspecified base, or definedness of a negative power.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l01.mean_median_ratio",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Symbolic three-value mean/median ratio with b and c not numerically specified.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l01.factor_grouping",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Exact coefficient-based factorization in symbolic variables.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l01.dimensional_analysis",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Unit conversion and numerical dimensional calculation, not graph interpretation.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l02.quotient_remainder",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Exact polynomial long-division coefficient slots; symbolic calculation, not graph reading.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l02.monomial_division",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Division of multivariable monomials with coefficient slots.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l02.synthetic_table",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Synthetic division row calculation; table representation is appropriate; no supplied graph.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l02.context_division",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Contextual algebraic quotient/remainder or unit calculation; no graph requested.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l02.difference_powers",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Identity (x^n-y^n)/(x-y) in two variables, exact coefficient expansion.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l02.successive_synthetic",
+      "priorRepresentations": [
+        "symbolic",
+        "contextual",
+        "table",
+        "graph"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "contextual",
+        "table"
+      ],
+      "reason": "Successive synthetic divisions using explicitly given roots; symbolic/table procedure.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l03.degree_leading",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Includes multivariable, rational, factored and univariate classification; no single graph valid across modes.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l03.ratio_end",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Only leading coefficients and degrees are given, so exact functions are underdetermined.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l04.cube_factor",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Exact multivariable sum/difference-of-cubes factorization.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l04.grouping_factor",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Multivariable polynomial grouping with given symbolic templates.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l04.quadratic_form",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Algebraic substitution shape and coefficient identification, not graphing.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l04.quadratic_substitution",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Exact complex roots after substituting u=x²; real graph cannot represent the required complex roots.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l04.cubic_complex",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Exact real and non-real cubic roots; two-dimensional real graph is not the answer representation.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l04.identity",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Multivariable polynomial identity comparison and coefficient difference.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l04.factorability",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Algebraic factorability over rationals, includes three-variable polynomials and justification.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l04.fraction_distance",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Numerical rational difference, not geometry or graph reading.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l04.combined_factor",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Multivariable complete factorization with exact symbolic factors.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l05.synthetic_evaluation",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Given polynomial and rational inputs, exact synthetic evaluation; symbolic/table procedure.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l05.candidate_factorization",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Candidate factors and quotient after division, including higher-power variable substitution.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l05.parameter_remainder",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Unknown symbolic parameter determined by remainder/factor theorem; no fully specified function across modes.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l05.synthetic_bounds",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Synthetic-division final row and sign-rule bound; table and symbolic representation, not a graph of actual roots.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l06.rational_candidate_set",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Rational-root theorem candidate fractions, not actual zeros; a graph cannot establish the candidate list.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l06.all_roots_exact",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Exact roots in complex numbers including multiplicities; real-plane graph is incomplete.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l06.polynomial_from_roots",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Given subset of complex roots; plotting constructed polynomial would encode the unknown required construction.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l06.descartes_counts",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "All possible sign-rule distributions rather than actual root count; graphing would confuse possibilities with the actual polynomial behavior.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u04.l07.review_ordered_places",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Counting permutations of the first three places among teams.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u05.l02.nth_root_symbolic",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Multivariable radical simplification with absolute-value conditions.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u05.l02.nth_root_approximation",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "A numerical radical approximation to three decimals, no function graph.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u05.l03.nth_radical_normal_form",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Multivariable nth-radical normal form and exponent slots.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u05.l03.radical_sum_product",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Exact arithmetic of numerical radicals and products.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u05.l03.rationalize_nth_denominator",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Numerical radical denominator rationalization.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u05.l03.rationalize_conjugate",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Exact conjugate rationalization into two rational coefficients.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u05.l04.rational_exponent_conversion",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Convert a symbolic radical to a rational exponent or vice versa, with x positive.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u05.l04.rational_exponent_laws",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Combine symbolic rational exponents, with x positive.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u05.l04.rational_power_exact",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Exact numerical real or principal complex power evaluation.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u05.l04.rational_exponent_normal_form",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Symbolic negative exponent normalization.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u06.l01.factor_normal_form",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Exact multivariable rational factor exponents and original-domain restrictions.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u06.l01.operation_normal_form",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Symbolic multiplication/division of rational factors, including multivariable forms.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u06.l01.monomial_normal_form",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Multivariable rational monomial normalization and domain flags.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u06.l02.lcd_factor",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Exact least common denominator factor exponents, not graph reading.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u06.l02.sum_polynomial",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Symbolic rational numerator expansion over the given common denominator.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u06.l02.sum_monomial",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Multivariable monomial denominators and coefficient slots.",
+      "gradingAndRoutingUnchanged": true
+    },
+    {
+      "family": "uae.g11.unified.u06.l02.complex_sum",
+      "priorRepresentations": [
+        "symbolic",
+        "graph",
+        "table",
+        "contextual"
+      ],
+      "currentRepresentations": [
+        "symbolic",
+        "table",
+        "contextual"
+      ],
+      "reason": "Symbolic complex fraction simplification and original excluded-value slots.",
+      "gradingAndRoutingUnchanged": true
+    }
+  ],
+  "additionalImplementedGraphFamilies": [
+    "uae.g11.unified.u04.l03.interval_comparison",
+    "uae.g11.unified.u04.l04.radical_substitution",
+    "uae.g11.unified.u04.l07.rational_actual_set",
+    "uae.g11.unified.u05.l02.nth_root_real_count",
+    "uae.g11.unified.u05.l05.affine_nth_root_equation",
+    "uae.g11.unified.u05.l05.multiple_radical_equation",
+    "uae.g11.unified.u05.l05.radical_interval_complete"
+  ],
+  "notes": "Actual prompt methods reviewed in UaeG11Unit3SystemsQuestions.PartialFractions.cs, PolynomialOps.cs, PolynomialDivision.cs, PolynomialGraphs.cs, PolynomialEquations.cs, RemainderFactor.cs, RootsZeros.cs, PowerRadical.cs. No actual graphical task was reclassified merely because it lacked a renderer. Remaining contextual/geometry cases still require targeted rendering and testing. No D_VERIFIED or release claim."
+}

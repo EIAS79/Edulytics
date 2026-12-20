@@ -82,7 +82,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
             {
                 var s=PfSine(d);
                 return VisualGraph("موجات جيبية بالترددات المعطاة",0,2d/s.F1,
-                    new[]{s.F1,s.F2,s.F3}.Select(f=>VisualCurve(x=>s.A/10d*Math.Sin(2*Math.PI*f*x), label: $"{f} Hz")).ToArray());
+                    new[]{s.F1,s.F2,s.F3}.Select(f=>VisualCurve(x=>s.A/10d*Math.Sin(2*Math.PI*f*x), label: $"{f} هرتز")).ToArray());
             }
             case PgPrefix + "graph_analysis":
             case PgPrefix + "root_multiplicity":
@@ -159,16 +159,16 @@ internal static partial class UaeG11Unit3SystemsQuestions
                 var(mode,h,k)=PrEq(d);
                 double xspan = mode==2?k*k*k+2:mode==0?k*k+2:6;
                 return VisualGraph("طرفا المعادلة الجذرية المعطاة",h-xspan,h+xspan,
-                    VisualCurve(x=>mode switch {0 or 1=>Math.Sqrt(x-h),2=>Math.Pow(Math.Abs(x-h),2d/3),3=>x-h,_=>Math.Abs(x-h)},label:"LHS"),
-                    VisualCurve(x=>mode switch {1=>-k,2=>k*k,3=>Math.Sqrt(2*k*(x-h)-k*k),_=>k},label:"RHS"));
+                    VisualCurve(x=>mode switch {0 or 1=>Math.Sqrt(x-h),2=>Math.Pow(Math.Abs(x-h),2d/3),3=>x-h,_=>Math.Abs(x-h)},label:"الطرف الأيسر"),
+                    VisualCurve(x=>mode switch {1=>-k,2=>k*k,3=>Math.Sqrt(2*k*(x-h)-k*k),_=>k},label:"الطرف الأيمن"));
             }
             case PrPrefix + "radical_interval":
             {
                 var(m,h,k)=PrInt(d);
                 double span=m>=4?k*k*k+2:k*k+2;
                 return VisualGraph("طرفا المتباينة دون تحديد مجموعة الحل",h-span,h+span,
-                    VisualCurve(x=>m switch {1=>Math.Sqrt(h-x),4=>Math.Cbrt(x-h),5=>Math.Pow(Math.Abs(x-h),2d/3),_=>Math.Sqrt(x-h)},label:"LHS"),
-                    VisualCurve(_=>m switch{1 or 3=>-k,5=>k*k,_=>k},label:"RHS"));
+                    VisualCurve(x=>m switch {1=>Math.Sqrt(h-x),4=>Math.Cbrt(x-h),5=>Math.Pow(Math.Abs(x-h),2d/3),_=>Math.Sqrt(x-h)},label:"الطرف الأيسر"),
+                    VisualCurve(_=>m switch{1 or 3=>-k,5=>k*k,_=>k},label:"الطرف الأيمن"));
             }
             case RgPrefix + "reciprocal_profile":
             {
@@ -188,7 +188,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
                 int[] roots=m==0?[r,s]:m==1?[h,r]:m==2?[h,h]:[r,r];
                 var numerator=RsAdd(RfPoly(roots,[1,1],1),[-(long)c*h,c]);
                 return VisualGraph("طرفا المعادلة النسبية المعطاة",h-6,h+6,
-                    VisualCurve(x=>VisualPolynomial(numerator,x)/(x-h),[h],"LHS"),VisualCurve(_=>c,label:"RHS"));
+                    VisualCurve(x=>VisualPolynomial(numerator,x)/(x-h),[h],"الطرف الأيسر"),VisualCurve(_=>c,label:"الطرف الأيمن"));
             }
             case RgPrefix + "polynomial_asymptote":
             {
@@ -203,6 +203,62 @@ internal static partial class UaeG11Unit3SystemsQuestions
                 var p=RfPoly(z.Roots,z.P,z.C);var q=RfPoly(z.Roots,z.Q,1);
                 return VisualGraph("الدالة المعطاة دون تظليل الحل",-9,9,
                     VisualCurve(x=>VisualPolynomial(p,x)/VisualPolynomial(q,x),z.Roots.Where((_,i)=>z.Q[i]>0).Select(v=>(double)v).ToArray()));
+            }
+
+            case PgPrefix + "interval_comparison":
+            {
+                int h=PfNum(d,710,1,6),u=PfNum(d,711,1,5),slot=d.Mode%4;
+                var curves=new List<UaeG11VisualCurve>{
+                    VisualCurve(x=>x*x+u),VisualCurve(x=>u*x),VisualCurve(x=>(x-u)/(x+1),[-1])};
+                curves.Insert(slot,VisualCurve(x=>(x+u)/(x-h),[h]));
+                return VisualGraph("الدوال الأربع على المجال المعطى",h,h+1,
+                    curves.Select((c,i)=>c with {Label=(i+1).ToString()}).ToArray());
+            }
+            case PePrefix + "radical_substitution":
+            {
+                var e=PeRad(d);
+                return VisualGraph("الدالة الجذرية المعطاة دون تحديد الجذور",0,Math.Max(12,Math.Max(e.R*e.R,e.S*e.S)/(double)e.K+2),
+                    VisualCurve(x=>e.K*x-(e.R+e.S)*Math.Sqrt(e.K*x)+e.R*e.S));
+            }
+            case ZrPrefix + "rational_actual_set":
+                return VisualPolynomialGraph(ZrActualPoly(d),-9,9);
+            case NrPrefix + "nth_root_real_count":
+            {
+                var(n,b)=NrCount(d);
+                return VisualGraph("طرفا المعادلة المعطاة",-5,5,
+                    VisualCurve(x=>Math.Pow(x,n),label:"الطرف الأيسر"),
+                    VisualCurve(_=>b,label:"الطرف الأيمن"));
+            }
+            case RqPrefix + "affine_nth_root_equation":
+            {
+                var(n,a,b,c,k,_)=RqAffine(d);
+                double Root(double x)
+                {
+                    double v=a*x+b;
+                    if(v<0 && n%2==0)return double.NaN;
+                    return c*Math.Sign(v)*Math.Pow(Math.Abs(v),1d/n);
+                }
+                double span=Math.Max(8,Math.Pow(Math.Abs((double)k/c),n)/a+3);
+                double center=-(double)b/a;
+                return VisualGraph("طرفا المعادلة الجذرية المعطاة",center-span,center+span,
+                    VisualCurve(Root,label:"الطرف الأيسر"),VisualCurve(_=>k,label:"الطرف الأيمن"));
+            }
+            case RqPrefix + "multiple_radical_equation":
+            {
+                var(h,p,q,m)=RqMulti(d);
+                double A(double x)=>Math.Sqrt(x-h+p*p);
+                double B(double x)=>Math.Sqrt(x-h+q*q);
+                return VisualGraph("طرفا المعادلة الجذرية المعطاة",h-18,h+18,
+                    VisualCurve(x=>m==0?A(x)+B(x):A(x),label:"الطرف الأيسر"),
+                    VisualCurve(x=>m switch{0=>p+q,1=>-p-q-B(x),2=>Math.Sqrt(2*x-2*h+p*p),_=>p+q-B(x)},label:"الطرف الأيمن"));
+            }
+            case RqPrefix + "radical_interval_complete":
+            {
+                var(a,h,k,_)=RqInterval(d);
+                double span=Math.Max(8,k*k/(double)Math.Abs(a)+2);
+                return VisualGraph("طرفا المتباينة دون تحديد مجموعة الحل",h-span,h+span,
+                    VisualCurve(x=>Math.Sqrt(a*(x-h)),label:"الطرف الأيسر"),
+                    VisualCurve(_=>k,label:"الطرف الأيمن"));
             }
             default: return null;
         }

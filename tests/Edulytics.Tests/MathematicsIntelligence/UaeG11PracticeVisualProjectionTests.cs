@@ -67,6 +67,13 @@ public sealed class UaeG11PracticeVisualProjectionTests
     [InlineData("uae.g11.unified.u06.l03.rational_equation_set")]
     [InlineData("uae.g11.unified.u06.l03.polynomial_asymptote")]
     [InlineData("uae.g11.unified.u06.l04.nonlinear_sign_chart")]
+    [InlineData("uae.g11.unified.u04.l03.interval_comparison")]
+    [InlineData("uae.g11.unified.u04.l04.radical_substitution")]
+    [InlineData("uae.g11.unified.u04.l07.rational_actual_set")]
+    [InlineData("uae.g11.unified.u05.l02.nth_root_real_count")]
+    [InlineData("uae.g11.unified.u05.l05.affine_nth_root_equation")]
+    [InlineData("uae.g11.unified.u05.l05.multiple_radical_equation")]
+    [InlineData("uae.g11.unified.u05.l05.radical_interval_complete")]
     public void GivenGraphOrRawDataRendersAllModes(string family)
     {
         for(int mode=0;mode<=20;mode++)
