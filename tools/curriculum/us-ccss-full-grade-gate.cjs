@@ -248,7 +248,7 @@ function sourceUnchangedSinceProof(proofSha,releaseSha,affectedPaths) {
     ["src/Edulytics.Services/Mathematics/ExactSkillContractQuestionEngine.cs", "f1f37a2d2b240e931ddfa70c16fbd4eb9d7979db"],
     ["src/Edulytics.Core/Mathematics/Practice/LessonPracticeContracts.cs", "38958f4e3a9bce4da5f8d2cffe838ac14883bf20"],
     ["src/Edulytics.Web/Presentation/PracticeMathVisualRenderer.cs", "18958f79a05cadd4c6666c13d77d9d788770e6f3"],
-    ["tools/phase29/b001_practice_attempt_probe.py", "ee0b42e010cbd9793b81b62cc2b73e6a044ff2c4"]
+    ["tools/phase29/b001_practice_attempt_probe.py", "8159ffbd38da66d46e06fd05a3a98d5aceb6b64c"]
   ]);
   const names=spawnSync('git',['diff','--name-only',proofSha,releaseSha,'--',...verifiedScope],{cwd:ROOT,encoding:'utf8'});
   if(names.status!==0)return false;

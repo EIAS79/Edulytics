@@ -226,6 +226,13 @@ def grade8_syntactically_valid_wrong_answer(correct, family=None):
 
 def grade11_syntactically_valid_wrong_answer(correct, family, parameter_json):
     """Use only the declared answer schema for the G11 negative control."""
+    if family == "calculus.polynomial.derivative.exact":
+        # A derivative such as 2x has no standalone numeric token.
+        # Add a constant without changing any exponent.
+        if not isinstance(correct, str) or not re.fullmatch(
+                r"[+-]?(?:[0-9]*x(?:\^2)?|[0-9]+)(?:[+-](?:[0-9]*x(?:\^2)?|[0-9]+))*", correct):
+            raise ValueError("Invalid G11 polynomial response")
+        return correct + "+1"
     if family == "uae.g11.unified.u04.l06.rational_candidate_set":
         # The complete sorted divisor list can exceed the generic G6 length limit.
         # Its least element is -abs(constant term). One less cannot divide it.
@@ -603,6 +610,13 @@ def summarize(rows):
 if __name__=="__main__":
     import unittest
     class ProbeTests(unittest.TestCase):
+        def test_derivative_negative_control_is_a_distinct_polynomial(self):
+            family = "calculus.polynomial.derivative.exact"
+            for value in ("0", "x", "-2x", "6x^2-2x+3", "-9x^2+2"):
+                self.assertEqual(grade11_syntactically_valid_wrong_answer(value, family, "{}"), value + "+1")
+            for bad in ("", "x^", "x/", "x+y"):
+                self.assertRaises(ValueError, grade11_syntactically_valid_wrong_answer, bad, family, "{}")
+
         def test_g11_rational_candidate_control_preserves_long_sorted_schema(self):
             family = "uae.g11.unified.u04.l06.rational_candidate_set"
             fields = [str(n) for n in range(-60, 61) if n and 60 % n == 0]
