@@ -2,7 +2,7 @@
   "scope": "US G1 existing source-proof compatibility; no new academic or runtime acceptance",
   "originalProof": "e702b36328ff90cbb01e7ac81a4a90c06e165989",
   "acceptedMain": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "candidateReviewed": "6c2b00f611c58705a955991b2b797a4d49e5d740",
+  "candidateReviewed": "0f1460c2fb5ab290897e79b1841fc0650da224a7",
   "baselineFullGradeGateRun": 46108803783,
   "priorG11CandidateAuthenticatedUSAcceptanceRun": 50592324615,
   "firstPartyG11ApprovalUnchanged": true,
@@ -31,8 +31,9 @@
     {
       "path": "tools/phase29/b001_practice_attempt_probe.py",
       "baseBlob": "aad8812d88c670218bb4f6e6c8a957db50d8099c",
-      "candidateBlob": "1713ad6d9c8a6e3060f2658afaba8ebae58f4466",
-      "review": "G11-specific negative control handler; optional expected_family default None; extra family field on error diagnostics; existing G1 answer paths unchanged."
+      "candidateBlob": "ee0b42e010cbd9793b81b62cc2b73e6a044ff2c4",
+      "review": "G11-specific negative control handler; optional expected_family default None; extra family field on error diagnostics; existing G1 answer paths unchanged. Compared all 11 top-level functions to the previous pin. Only grade11_syntactically_valid_wrong_answer changed, for the exact Unified rational candidate set. All 20 probe tests passed.",
+      "previousReviewedBlob": "1713ad6d9c8a6e3060f2658afaba8ebae58f4466"
     }
   ],
   "unchangedPriorPinnedPaths": 4,
