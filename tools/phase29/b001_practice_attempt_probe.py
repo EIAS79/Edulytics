@@ -228,10 +228,13 @@ def grade11_syntactically_valid_wrong_answer(correct, family, parameter_json):
     """Use only the declared answer schema for the G11 negative control."""
     if family == "uae.g11.unified.u02.l07.parent_classify":
         choices = ("\u062b\u0627\u0628\u062a\u0629", "\u062e\u0637\u064a\u0629", "\u062a\u0631\u0628\u064a\u0639\u064a\u0629", "\u062a\u0643\u0639\u064a\u0628\u064a\u0629", "\u062c\u0630\u0631\u064a\u0629", "\u0645\u0642\u0644\u0648\u0628", "\u0642\u064a\u0645\u0629 \u0645\u0637\u0644\u0642\u0629", "\u0623\u0643\u0628\u0631 \u0639\u062f\u062f \u0635\u062d\u064a\u062d")
-        value = correct.strip()
-        if value not in choices:
+        # The engine stores compound Arabic category names without spaces.
+        # Compare normalized labels but submit a different declared display label.
+        canonical_choices = tuple(re.sub(r"\s+", "", choice) for choice in choices)
+        value = re.sub(r"\s+", "", correct)
+        if value not in canonical_choices:
             raise ValueError("Unknown G11 parent function category")
-        return choices[(choices.index(value) + 1) % len(choices)]
+        return choices[(canonical_choices.index(value) + 1) % len(choices)]
     if family == "uae.g11.unified.u01.l06.compound_interval":
         value = re.sub(r"\s+", "", correct)
         # The exact engine accepts empty and all-real solution sets.
@@ -589,6 +592,16 @@ if __name__=="__main__":
             parent="uae.g11.unified.u02.l07.parent_classify"
             self.assertEqual(grade11_syntactically_valid_wrong_answer("\u062b\u0627\u0628\u062a\u0629",parent,"{}"),"\u062e\u0637\u064a\u0629")
             self.assertEqual(grade11_syntactically_valid_wrong_answer("\u0623\u0643\u0628\u0631 \u0639\u062f\u062f \u0635\u062d\u064a\u062d",parent,"{}"),"\u062b\u0627\u0628\u062a\u0629")
+            # All eight actual engine outputs, including compact compound names.
+            categories = ("ثابتة", "خطية", "تربيعية", "تكعيبية", "جذرية", "مقلوب", "قيمة مطلقة", "أكبر عدد صحيح")
+            for index, category in enumerate(categories):
+                for stored in (category, category.replace(" ", "")):
+                    with self.subTest(category=category, stored=stored):
+                        wrong = grade11_syntactically_valid_wrong_answer(stored, parent, "{}")
+                        self.assertEqual(wrong, categories[(index + 1) % len(categories)])
+                        self.assertNotEqual(wrong.replace(" ", ""), stored.replace(" ", ""))
+            with self.assertRaises(ValueError):
+                grade11_syntactically_valid_wrong_answer("invalid", parent, "{}")
             interval="uae.g11.unified.u01.l06.compound_interval"
             for value in ("(-1/2,7)", "(-\u221e,-7)\u222a(11/2,\u221e)", "[2,4)", "\u211d"):
                 self.assertEqual(grade11_syntactically_valid_wrong_answer(value,interval,"{}"),"\u2205")
