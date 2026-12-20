@@ -222,7 +222,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
                 return VisualGraph("الدالة الجذرية المعطاة دون تحديد الجذور",0,Math.Max(12,Math.Max(e.R*e.R,e.S*e.S)/(double)e.K+2),
                     VisualCurve(x=>e.K*x-(e.R+e.S)*Math.Sqrt(e.K*x)+e.R*e.S));
             }
-            case ZrPrefix + "rational_actual_set":
+            case ZrNextPrefix + "rational_actual_set":
                 return VisualPolynomialGraph(ZrActualPoly(d),-9,9);
             case NrPrefix + "nth_root_real_count":
             {
