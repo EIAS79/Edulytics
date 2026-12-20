@@ -7,7 +7,7 @@ public sealed record UaeG11VisualPoint(double X, double Y);
 public sealed record UaeG11VisualCircle(double X, double Y, double Diameter);
 public sealed record UaeG11VisualSpec(
     string Label, double XMin, double XMax, UaeG11VisualCurve[] Curves,
-    UaeG11VisualPoint[] Points, UaeG11VisualCircle? Circle = null);
+    UaeG11VisualPoint[] Points, UaeG11VisualCircle? Circle = null, UaeG11VisualDiagram? Diagram = null);
 
 public static class UaeG11PracticeVisualData
 {
@@ -43,6 +43,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
 
     internal static UaeG11VisualSpec? DescribePracticeVisual(string family, IReadOnlyDictionary<string, int> parameters)
     {
+        if (GeomValid(family, parameters)) return DescribeGeometryPracticeVisual(family,parameters);
         if (!PfRead(parameters, out var d)) return null;
 
         switch (family)
@@ -214,6 +215,7 @@ internal static partial class UaeG11Unit3SystemsQuestions
                 return VisualGraph("الدوال الأربع على المجال المعطى",h,h+1,
                     curves.Select((c,i)=>c with {Label=(i+1).ToString()}).ToArray());
             }
+            case PePrefix + "physical_root": return DescribePhysicalRootVisual(d);
             case PePrefix + "radical_substitution":
             {
                 var e=PeRad(d);

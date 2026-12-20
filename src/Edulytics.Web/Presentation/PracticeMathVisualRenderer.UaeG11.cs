@@ -17,12 +17,24 @@ public static partial class PracticeMathVisualRenderer
         }
         var spec=UaeG11PracticeVisualData.Describe(family,values);
         if(spec is null) return null;
+        if(spec.Diagram is not null) return UaeG11DiagramVisual(spec);
         if(spec.Circle is not null) return UaeG11CircleVisual(spec);
         return UaeG11GraphVisual(spec);
     }
 
     private static void UaeG11Line(StringBuilder sb,double x1,double y1,double x2,double y2,string css)
         => sb.Append($"<line x1='{F(x1)}' y1='{F(y1)}' x2='{F(x2)}' y2='{F(y2)}' class='{css}'/>");
+
+    private static string UaeG11DiagramVisual(UaeG11VisualSpec spec)
+    {
+        var sb=SvgStart(spec.Label);
+        foreach(var line in spec.Diagram!.Edges)
+            UaeG11Line(sb,line.X1,line.Y1,line.X2,line.Y2,line.Dashed?"shape dash":"shape");
+        foreach(var label in spec.Diagram.Labels)
+            Text(sb,label.X,label.Y,label.Text,"label");
+        Text(sb,20,250,"رسم توضيحي؛ لا تستخدم القياس من الرسم","hint");
+        return SvgEnd(sb);
+    }
 
     private static string UaeG11CircleVisual(UaeG11VisualSpec spec)
     {
@@ -80,7 +92,7 @@ public static partial class PracticeMathVisualRenderer
         else
         {
             bound=Math.Max(0.1,bound*1.12);
-            if(observations.Count>0)bound=Math.Max(bound,observations.Max(Math.Abs)*1.12);
+            if(observations.Count>0)bound=Math.Max(bound,observations.Max(v=>Math.Abs(v))*1.12);
             ymin=-bound;ymax=bound;
         }
         if(!double.IsFinite(ymin)||!double.IsFinite(ymax)||ymax<=ymin)return null;
