@@ -53,6 +53,18 @@ public sealed class UaeG11Lesson121SourceContractsTests
         Assert.False(ExactSkillContractQuestionEngine.Verify(family,half,"1/0"));
     }
     [Fact]
+    public void LegacyNormalSymmetrySchemaIsNotConfusedWithIncompleteCurrentSchema()
+    {
+        const string family="supporting.probability.normal_symmetry";
+        var legacy=new Dictionary<string,int>{{"variant",322}};
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,legacy,"1/2"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,legacy,"1/4"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,new Dictionary<string,int>{{"variant",0}},"1/2"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,new Dictionary<string,int>{{"variant",9999}},"1/2"));
+        legacy["numerator"]=1;
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,legacy,"1/2"));
+    }
+    [Fact]
     public void ArabicIdentityAndOriginalCooldown()
     {
         Assert.True(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH",Lesson));

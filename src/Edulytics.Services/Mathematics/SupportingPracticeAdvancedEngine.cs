@@ -189,10 +189,14 @@ internal static class SupportingPracticeAdvancedEngine
 
     public static bool Verify(string family, IReadOnlyDictionary<string, int> p, string answer)
     {
-        // The legacy solver defaults to 1/2 when mode is absent. That is not
-        // a valid stored question contract and must not accept a submission.
+        // The pre-enrichment generator persisted exactly one variant key,
+        // drawn from Random.Next(1,9999), for the original mean-half question.
+        // Preserve that historical schema, but reject incomplete newer data.
         if (family == "supporting.probability.normal_symmetry")
         {
+            if (p.Count == 1 && p.TryGetValue("variant", out var legacyVariant) &&
+                legacyVariant is >= 1 and <= 9998)
+                return NormalProbabilityMatches(answer,1,2);
             if (!p.TryGetValue("mode", out var mode) || mode is < 0 or > 3 ||
                 !p.TryGetValue("numerator", out var numerator) ||
                 !p.TryGetValue("denominator", out var denominator) ||

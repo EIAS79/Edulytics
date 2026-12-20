@@ -39,23 +39,29 @@ public sealed class SupportingLessonPracticeR7R9ClosureTests
 
         foreach (var contract in LessonPracticeContractRegistry.All)
         {
-            var question = Assert.Single(engine.Generate(
-                "r7-r9-closure",
-                contract.LessonCode,
-                contract.AllowedQuestionFamilies,
-                ExactSkillQuestionDifficulty.Stretch,
-                1,
-                seed++,
-                []));
+            // Respect the exact kernel's reviewed 64-family fan-out; cover
+            // every batch rather than skipping wide source contracts.
+            foreach (var batch in contract.AllowedQuestionFamilies.Chunk(64))
+            {
+                var question = Assert.Single(engine.Generate(
+                    "r7-r9-closure",
+                    contract.LessonCode,
+                    batch,
+                    ExactSkillQuestionDifficulty.Stretch,
+                    1,
+                    seed++,
+                    []));
 
-            Assert.Contains(
-                contract.AllowedQuestionFamilies,
-                family => string.Equals(family, question.Family, StringComparison.Ordinal));
-            Assert.NotEmpty(question.Parameters);
-            Assert.True(ExactSkillContractQuestionEngine.Verify(
-                question.Family,
-                question.Parameters,
-                question.CorrectAnswer));
+                Assert.Contains(
+                    batch,
+                    family => string.Equals(family, question.Family, StringComparison.Ordinal));
+                Assert.Contains(question.Family, contract.AllowedQuestionFamilies);
+                Assert.NotEmpty(question.Parameters);
+                Assert.True(ExactSkillContractQuestionEngine.Verify(
+                    question.Family,
+                    question.Parameters,
+                    question.CorrectAnswer));
+            }
         }
     }
 

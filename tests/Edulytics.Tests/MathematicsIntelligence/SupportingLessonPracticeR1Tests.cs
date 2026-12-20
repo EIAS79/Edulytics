@@ -56,16 +56,21 @@ public sealed class SupportingLessonPracticeR1Tests
         foreach (var practiceContract in LessonPracticeContractRegistry.All)
         {
             var legacyContract = practiceContract.ToLegacyStage18Contract();
-            var items = engine.Generate(
+            // A wide source contract is not a request for >30 questions.
+            // Certify every family batch through the same bounded adapter;
+            // verify persisted items against the original full lesson contract.
+            var batches = legacyContract.AllowedQuestionFamilies.Chunk(30).ToArray();
+            Assert.Equal(legacyContract.AllowedQuestionFamilies.Count, batches.Sum(batch => batch.Length));
+            var items = batches.SelectMany(batch => engine.Generate(
                 Guid.NewGuid(),
                 Guid.NewGuid(),
                 Guid.NewGuid(),
-                legacyContract,
+                legacyContract with { AllowedQuestionFamilies = batch },
                 StudentPrivatePracticeDifficulty.Stretch,
-                Math.Max(2, legacyContract.AllowedQuestionFamilies.Count),
+                Math.Max(2, batch.Length),
                 seed++,
                 [],
-                Guid.NewGuid());
+                Guid.NewGuid())).ToArray();
 
             Assert.NotEmpty(items);
             Assert.All(items, item =>

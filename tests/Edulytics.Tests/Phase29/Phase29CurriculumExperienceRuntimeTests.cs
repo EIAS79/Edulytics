@@ -61,7 +61,7 @@ public sealed class Phase29CurriculumExperienceRuntimeTests
             MathematicsCurriculumPackRegistry.UaeCode);
 
         Assert.Equal(16, levels.Count);
-        Assert.Equal("Unified", Assert.Single(levels.Where(x => x.LogicalLevel == 11)).Pathway);
+        Assert.Equal("Unified", Assert.Single(levels, x => x.LogicalLevel == 11).Pathway);
 
         foreach (var logicalLevel in Enumerable.Range(1, 4))
         {
