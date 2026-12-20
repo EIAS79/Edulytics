@@ -11,22 +11,20 @@
   "sourcePdfSha256": "9d19f41bf96dc412c8d21e9efd817cec25405b72075743020379f981325a77cb",
   "sourceElementCount": 112,
   "verifiedEquivalentCount": 112,
-  "semanticParity": 100.0,
-  "candidateSha": "19cc84f95c44812e7d4e6b5b0306c1392660979d",
+  "semanticParity": 100,
+  "candidateSha": "624bd7c2f647b1bf18b71cd8c8846ac35c72e9cd",
   "sourceDenominatorRecordedVerified": true,
-  "unitTests": "NOT_RUN",
-  "mathVerifier": "NOT_RUN",
-  "appIntegration": "NOT_RUN",
-  "authenticatedE2E": "NOT_RUN",
-  "arabicRtlVisual": "NOT_RUN",
-  "foreignFallbackRejected": "NOT_RUN",
-  "practiceEligibleCount": null,
-  "practicePassedCount": null,
-  "rightsStatus": "NOT_INDEPENDENTLY_CLEARED",
-  "humanReviewStatus": "NOT_VERIFIED",
-  "openDefects": [
-    "POSITIVE_D3_RUNTIME_NOT_RUN"
-  ],
+  "unitTests": "PASS",
+  "mathVerifier": "PASS_G11_CONTRACT_SHARD",
+  "appIntegration": "PASS_ISOLATED",
+  "authenticatedE2E": "PASS",
+  "arabicRtlVisual": "PASS",
+  "foreignFallbackRejected": "PASS_AR_AND_EN_REQUESTS",
+  "practiceEligibleCount": 1,
+  "practicePassedCount": 1,
+  "rightsStatus": "OWNER_FIRST_PARTY_SCOPE_ONLY",
+  "humanReviewStatus": "OWNER_ACADEMIC_APPROVAL_RECORDED",
+  "openDefects": [],
   "actionsRunIds": [
     49097471732,
     49329354175,
@@ -34,19 +32,20 @@
     49333858921,
     49370121628,
     49385711483,
-    49389957066
+    49389957066,
+    50649911889
   ],
   "evidencePaths": [
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-a-c-checkpoint.json",
-    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-source-elements.json",
-    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-source-evidence.md",
-    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-stage-d-evidence-index.md",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-checkpoint.json",
     "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-substantive-derivation-repair.json",
-    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json"
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json",
+    "https://github.com/EIAS79/Edulytics/actions/runs/50649911889/job/156288926172",
+    "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-owner-academic-approval.json"
   ],
-  "dStatus": "D_RUNNING",
-  "updatedAtUtc": "2026-12-18T22:05:30.388584+00:00",
-  "ciRefKind": "branch",
+  "dStatus": "D_TESTS_PASSED",
+  "updatedAtUtc": "2026-12-20T16:41:58Z",
+  "ciRefKind": "PR merge-ref",
   "sourceLanguage": "ar",
   "curriculumFamily": "UAE_MOE_ARABIC",
   "term": "T2 primary; T1 supplementary",
@@ -101,7 +100,7 @@
     "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/lesson-001-stage-d-independent-source-review.json",
     "staticEquivalentCount": 112,
     "sourceElementCount": 112,
-    "staticSemanticParityPercent": 100.0,
+    "staticSemanticParityPercent": 100,
     "runtime": "NOT_RUN",
     "newBodySha256": "88a07dcbf24100c9f2de0afdda31cbcabf0b139b32dfd6dee8114498138d9579",
     "verifiedByRunId": 49389957066,
@@ -444,5 +443,15 @@
     "releaseAcceptance": false,
     "recordedAtUtc": "2026-12-18T22:05:30.388584+00:00",
     "remainingSpecificGap": "Independent source denominator and mathematical equivalence verification for the remaining lessons; source parity UNKNOWN; full D.1 guard/runtime requirements and D.2-D.4 final acceptance remain open. No new gate or source denominator promotion."
-  }
+  },
+  "testedMergeRefSha": "5cc14dc9957071c33e33f5267d9559800e9bfd10",
+  "sourceParityCertified": false,
+  "arabicLessonTitleVerified": "PASS",
+  "practiceCountUnit": "lesson",
+  "persistedAttempts": 3,
+  "releaseAcceptance": false,
+  "priorDiagnosticNotes": [
+    "POSITIVE_D3_RUNTIME_NOT_RUN"
+  ],
+  "sourceParityNotes": []
 }

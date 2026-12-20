@@ -192,6 +192,7 @@ jobs:
           for project in src/Edulytics.{Data,Services,Web}/*.csproj tests/Edulytics.Tests/*.csproj; do
             sed -i '/<PackageReference Include="Microsoft\./s/Version="10\.0\.11"/Version="10.0.16"/g' "$project"
           done
+          sed -i '/<PackageReference Include="System\.Security\.Cryptography\.Xml"/s/Version="10\.0\.13"/Version="10.0.16"/' src/Edulytics.Data/Edulytics.Data.csproj
           grep -Fq 'Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.16"' src/Edulytics.Data/Edulytics.Data.csproj
           dotnet restore Edulytics.sln
           dotnet restore tools/Edulytics.CleanSeed/Edulytics.CleanSeed.csproj
