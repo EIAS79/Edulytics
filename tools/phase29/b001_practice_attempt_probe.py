@@ -226,6 +226,21 @@ def grade8_syntactically_valid_wrong_answer(correct, family=None):
 
 def grade11_syntactically_valid_wrong_answer(correct, family, parameter_json):
     """Use only the declared answer schema for the G11 negative control."""
+    if family == "uae.g11.unified.u04.l06.rational_candidate_set":
+        # The complete sorted divisor list can exceed the generic G6 length limit.
+        # Its least element is -abs(constant term). One less cannot divide it.
+        from fractions import Fraction
+        if not isinstance(correct, str) or not 1 <= len(correct) <= 4096:
+            raise ValueError("Invalid G11 rational candidate list length")
+        fields = correct.split(",")
+        if not all(re.fullmatch(r"-?[1-9][0-9]*(?:/[1-9][0-9]*)?", f) for f in fields):
+            raise ValueError("Invalid G11 rational candidate syntax")
+        values = [Fraction(f) for f in fields]
+        if (values != sorted(set(values)) or values[0].denominator != 1
+                or values[0] >= 0 or values[-1] != -values[0]):
+            raise ValueError("Invalid G11 rational candidate bounds")
+        fields[0] = str(values[0] - 1)
+        return ",".join(fields)
     if family == "uae.g11.unified.u02.l07.parent_classify":
         choices = ("\u062b\u0627\u0628\u062a\u0629", "\u062e\u0637\u064a\u0629", "\u062a\u0631\u0628\u064a\u0639\u064a\u0629", "\u062a\u0643\u0639\u064a\u0628\u064a\u0629", "\u062c\u0630\u0631\u064a\u0629", "\u0645\u0642\u0644\u0648\u0628", "\u0642\u064a\u0645\u0629 \u0645\u0637\u0644\u0642\u0629", "\u0623\u0643\u0628\u0631 \u0639\u062f\u062f \u0635\u062d\u064a\u062d")
         # The engine stores compound Arabic category names without spaces.
@@ -588,6 +603,19 @@ def summarize(rows):
 if __name__=="__main__":
     import unittest
     class ProbeTests(unittest.TestCase):
+        def test_g11_rational_candidate_control_preserves_long_sorted_schema(self):
+            family = "uae.g11.unified.u04.l06.rational_candidate_set"
+            fields = [str(n) for n in range(-60, 61) if n and 60 % n == 0]
+            from fractions import Fraction
+            candidates = sorted(
+                {Fraction(int(n), d) for n in fields for d in (1, 7, 11, 77)})
+            answer = ",".join(map(str, candidates))
+            self.assertGreater(len(answer), 128)
+            wrong = grade11_syntactically_valid_wrong_answer(answer, family, "{}")
+            self.assertEqual(wrong, "-61," + answer.split(",", 1)[1])
+            for bad in ("", "1,2", "-1,1,1", "-1,1/0,1", "-1,0,1"):
+                self.assertRaises(ValueError, grade11_syntactically_valid_wrong_answer, bad, family, "{}")
+
         def test_g11_negative_controls_use_declared_response_domain(self):
             parent="uae.g11.unified.u02.l07.parent_classify"
             self.assertEqual(grade11_syntactically_valid_wrong_answer("\u062b\u0627\u0628\u062a\u0629",parent,"{}"),"\u062e\u0637\u064a\u0629")

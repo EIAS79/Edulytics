@@ -437,6 +437,11 @@ def run():
         assert manifest["sourceSha"] == os.environ["GITHUB_SHA"] and not manifest["releaseAcceptance"]
         for entry in manifest["inputs"]:
             assert hashlib.sha256((ROOT / entry["path"]).read_bytes()).hexdigest() == entry["fixtureSha256"]
+        if manifest.get("mode") == "UNCHANGED_INPUTS_DISPOSABLE_DB":
+            assert {entry["path"] for entry in manifest["inputs"]} == {
+                str(p.relative_to(ROOT)) for p in (PACK, BLUEPRINT, MAPPINGS)}
+            assert json.loads(PACK.read_text(encoding="utf-8-sig"))["Status"] == "Published"
+            rehearsal = False  # Enforce published readiness checks on the real candidate.
     report = {"candidateSha": os.environ["GITHUB_SHA"],
               "mode": "DERIVED_TEST_FIXTURE_ONLY" if rehearsal else "DIAGNOSTIC",
               "exactCandidateBuild": not rehearsal, "releaseAcceptance": False,

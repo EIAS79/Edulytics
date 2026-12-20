@@ -101,8 +101,24 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Prepare disposable derived fixture (never commit or deploy)
-        run: python3 tools/curriculum/uae_g11_stage_d_rehearsal_fixture.py
+      - name: Pin unchanged published Arabic inputs for disposable DB guard
+        run: |
+          PYTHONDONTWRITEBYTECODE=1 python3 - <<'PY'
+          import sys
+          sys.path.insert(0, "tools/curriculum")
+          import uae_g11_stage_d_rehearsal_fixture as fixture
+          source = fixture.require_disposable()
+          pack = fixture.read(fixture.PACK)
+          assert pack["Status"] == "Published" and pack["AcademicLanguage"] == "ar"
+          assert len(pack["Lessons"]) == 130
+          inputs = [fixture.PACK, fixture.BLUEPRINT, fixture.MAPPING]
+          fixture.OUT.mkdir(parents=True, exist_ok=True)
+          fixture.write(fixture.OUT / "fixture-manifest.json", {
+              "sourceSha": source, "mode": "UNCHANGED_INPUTS_DISPOSABLE_DB",
+              "releaseAcceptance": False, "inputs": [
+                  {"path": str(p.relative_to(fixture.ROOT)), "fixtureSha256": fixture.sha(p)}
+                  for p in inputs]})
+          PY
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.200'
