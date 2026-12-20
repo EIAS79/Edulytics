@@ -60,8 +60,8 @@ public sealed class Phase29CurriculumExperienceRuntimeTests
         var levels = CurriculumLevelIdentityRegistry.ForPack(
             MathematicsCurriculumPackRegistry.UaeCode);
 
-        Assert.Equal(15, levels.Count);
-        Assert.DoesNotContain(levels, x => x.LogicalLevel == 11);
+        Assert.Equal(16, levels.Count);
+        Assert.Equal("Unified", Assert.Single(levels.Where(x => x.LogicalLevel == 11)).Pathway);
 
         foreach (var logicalLevel in Enumerable.Range(1, 4))
         {

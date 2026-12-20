@@ -5232,7 +5232,19 @@ internal static partial class UaeG11Unit3SystemsQuestions
     private static (long N,long D) G11L120Value(int[] x){long v=0,c=1;for(int j=0;j<=x[0];j++){if(x[4]==0?j>=x[3]:j<=x[3])v+=c*G11L120Pow(x[1],j)*G11L120Pow(x[2]-x[1],x[0]-j);if(j<x[0])c=c*(x[0]-j)/(j+1);}return(v,G11L120Pow(x[2],x[0]));}
     private static string G11L120Prompt(string f,IReadOnlyDictionary<string,int> p){var x=G11L120Data(p);return $"في {x[0]} محاولات مستقلة، احتمال النجاح {x[1]}/{x[2]}. جد احتمال نجاح {(x[4]==0?"على الأقل":"على الأكثر")} {x[3]} محاولات، بكسر دقيق.";}
     private static string G11L120Solve(string f,IReadOnlyDictionary<string,int> p){var v=G11L120Value(G11L120Data(p));return $"{v.N}/{v.D}";}
-    private static bool G11L120Verify(string f,IReadOnlyDictionary<string,int> p,string raw){var z=G11RtSlots(raw);var v=G11L120Value(G11L120Data(p));return z.Length==1&&UaeG10TrigScalar.Matches(v.N,v.D,z[0]);}
+    private static bool G11L120Verify(string f,IReadOnlyDictionary<string,int> p,string raw)
+    {
+        var z=G11RtSlots(raw);
+        if(z.Length!=1||z[0].Length>40)return false;
+        var v=G11L120Value(G11L120Data(p));
+        // Exact binomial denominators reach 5^9, beyond the scalar parser's bound.
+        var fraction=z[0].Split('/');
+        if(fraction.Length==2)
+            return BigInteger.TryParse(fraction[0],NumberStyles.AllowLeadingSign,CultureInfo.InvariantCulture,out var numerator)
+                &&BigInteger.TryParse(fraction[1],NumberStyles.None,CultureInfo.InvariantCulture,out var denominator)
+                &&denominator>0&&numerator*v.D==(BigInteger)v.N*denominator;
+        return UaeG10TrigScalar.Matches(v.N,v.D,z[0]);
+    }
 
     private const string G11L121F="uae.g11.unified.u18.l05.standard_score";
     private static bool G11L121Supports(string? f)=>f==G11L121F;

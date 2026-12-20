@@ -40,6 +40,19 @@ public sealed class UaeG11Lesson120SourceContractsTests
         Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"0"));
     }
     [Fact]
+    public void BinomialTailAcceptsExactFractionsBeyondScalarLimit()
+    {
+        const string family="uae.g11.unified.u18.l04.binomial_tail_exact";
+        var p=new Dictionary<string,int>{{"a",5},{"b",3},{"m",5},{"t",19}};
+        // n=9, p=4/5, X<=6; sum C(9,j)*4^j for j=0..6.
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,p,"511333/1953125"));
+        Assert.True(ExactSkillContractQuestionEngine.Verify(family,p,"1022666/3906250"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"511334/1953125"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"511333/0"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"-511333/-1953125"));
+        Assert.False(ExactSkillContractQuestionEngine.Verify(family,p,"511333/1953125/1"));
+    }
+    [Fact]
     public void ArabicIdentityAndOriginalCooldown()
     {
         Assert.True(LessonContentPolicy.IsUaeG11ArabicLesson("UAE-MOE-MATH",Lesson));
