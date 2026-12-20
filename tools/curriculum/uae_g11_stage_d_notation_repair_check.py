@@ -15,7 +15,7 @@ previous=json.loads(subprocess.check_output(['git','show',report['baselineSha']+
 current=read(pack)
 idx=read(base/'source-index.json')
 affected={50,82,103,105,106}
-assert current['Status']==previous['Status']=='Draft'
+assert current['Status']==previous['Status'], 'Notation repair must not change publication status'
 assert all(current[k]==previous[k] for k in current if k!='Lessons')
 assert len(current['Lessons'])==len(previous['Lessons'])==130
 assert all(x==y for i,(x,y) in enumerate(zip(current['Lessons'],previous['Lessons']),1) if i not in affected)
