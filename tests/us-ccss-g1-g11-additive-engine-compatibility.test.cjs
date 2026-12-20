@@ -114,12 +114,34 @@ function withoutGrade8ScopedPracticeAssignments(lines){
  // not arbitrary edits in the US G1/G11 shared Mathematics engine.
 const oldRegroupVerifierLine='            5 => a is >= 11 and <= 19 && b is >= 2 and <= 9 &&';
 const newRegroupVerifierLine='            5 => a is >= 11 and <= 19 && b is >= 1 and <= 9 &&';
+// Preserve the historical contract verbatim except for the reviewed additive
+// per-family skill binding on the shared record. The original SkillIds value
+// is still copied, and the new map is propagated without changing its fallback.
+function allowReviewedFamilySkillBinding(lines){
+  const old='            SkillIds = SkillIds';
+  const at=lines.findIndex(x=>x===old);
+  assert.ok(at>=0,'Pinned historical SkillIds propagation missing');
+  assert.equal(lines.filter(x=>x===old).length,1);
+  const result=[...lines];
+  result.splice(at,1,
+    '            SkillIds = SkillIds,',
+    '            FamilySkillIds = FamilySkillIds');
+  const declaration='    public IReadOnlyList<string> SkillIds { get; init; } = [SkillId];';
+  const pos=result.findIndex(x=>x===declaration);
+  assert.ok(pos>=0,'Pinned historical SkillIds declaration missing');
+  result.splice(pos+1,0,
+    '    // Optional source-specific per-family binding; existing single-skill and',
+    '    // other curriculum contracts retain their established behavior.',
+    '    public IReadOnlyDictionary<string, string> FamilySkillIds { get; init; } =',
+    '        new Dictionary<string, string>(StringComparer.Ordinal);');
+  return result;
+}
 function assertOriginalLinesUnchanged(ref,file){
   const baseline=file===contracts
-    ? withoutGrade8ScopedPracticeAssignments(
+    ? allowReviewedFamilySkillBinding(withoutGrade8ScopedPracticeAssignments(
         stripOnlyRetiredGrade9Contracts(
           stripOnlyRetiredG8AdvancedContract(
-            stripOnlyRetiredG7Contract(priorLines(ref,file)))))
+            stripOnlyRetiredG7Contract(priorLines(ref,file))))))
     : file===engine
       ? priorLines(ref,file).map(line=>
           line===oldRegroupVerifierLine ? newRegroupVerifierLine :
