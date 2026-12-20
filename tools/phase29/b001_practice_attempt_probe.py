@@ -226,6 +226,33 @@ def grade8_syntactically_valid_wrong_answer(correct, family=None):
 
 def grade11_syntactically_valid_wrong_answer(correct, family, parameter_json):
     """Use only the declared answer schema for the G11 negative control."""
+    if family in {"uae.g11.unified.u03.l07.matrix_product_dimensions",
+                  "uae.g11.unified.u03.l07.matrix_product_full",
+                  "uae.g11.unified.u03.l07.matrix_inverse"}:
+        # The declared alternative to a numeric matrix response is "undefined".
+        payload = json.loads(parameter_json)
+        params = payload.get("parameters", payload)
+        undefined = "".join(correct.split()) == "غيرمعرف"
+        if family.endswith(".matrix_inverse"):
+            mode = params.get("mode")
+            if type(mode) is not int or not 0 <= mode <= 3:
+                raise ValueError("Invalid G11 inverse parameters")
+            count = (2 + mode % 2) ** 2
+        else:
+            m, k, p, n = (params.get(key) for key in ("m", "k", "p", "n"))
+            limit = 10 if family.endswith("_dimensions") else 4
+            if any(type(x) is not int or not 1 <= x <= limit for x in (m, k, p, n)):
+                raise ValueError("Invalid G11 product dimensions")
+            if undefined != (k != p):
+                raise ValueError("Inconsistent matrix product key")
+            if family.endswith("_dimensions") and undefined:
+                return f"{m},{n}"
+            count = 2 if family.endswith("_dimensions") else m * n
+        if undefined:
+            return ",".join(["0"] * count)
+        if len(correct.split(",")) != count:
+            raise ValueError("Unexpected matrix answer size")
+        return "غير معرف"
     if family == "calculus.polynomial.derivative.exact":
         # A derivative such as 2x has no standalone numeric token.
         # Add a constant without changing any exponent.
@@ -610,6 +637,18 @@ def summarize(rows):
 if __name__=="__main__":
     import unittest
     class ProbeTests(unittest.TestCase):
+        def test_matrix_controls_use_declared_alternatives(self):
+            check = grade11_syntactically_valid_wrong_answer
+            prefix = "uae.g11.unified.u03.l07."
+            data = dict(m=2, k=3, p=4, n=2, mode=3)
+            for key, expected in (("matrix_product_dimensions", "2,2"),
+                                  ("matrix_product_full", "0,0,0,0"),
+                                  ("matrix_inverse", ",".join(["0"] * 9))):
+                self.assertEqual(check("غير معرف", prefix+key, json.dumps(data)), expected)
+            data["p"] = 3
+            self.assertEqual(check("2,2", prefix+"matrix_product_dimensions", json.dumps(data)), "غير معرف")
+            self.assertRaises(ValueError, check, "غير معرف", prefix+"matrix_product_full", json.dumps(data))
+
         def test_derivative_negative_control_is_a_distinct_polynomial(self):
             family = "calculus.polynomial.derivative.exact"
             for value in ("0", "x", "-2x", "6x^2-2x+3", "-9x^2+2"):

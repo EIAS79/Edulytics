@@ -2,7 +2,7 @@
   "scope": "US G1 existing source-proof compatibility; no new academic or runtime acceptance",
   "originalProof": "e702b36328ff90cbb01e7ac81a4a90c06e165989",
   "acceptedMain": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
-  "candidateReviewed": "27798805f0031d66699cb89ba0df686b4fc43a4e",
+  "candidateReviewed": "2468c86e04f83af33230e027b28d58c9a5e4f50d",
   "baselineFullGradeGateRun": 46108803783,
   "priorG11CandidateAuthenticatedUSAcceptanceRun": 50592324615,
   "firstPartyG11ApprovalUnchanged": true,
@@ -31,13 +31,13 @@
     {
       "path": "tools/phase29/b001_practice_attempt_probe.py",
       "baseBlob": "aad8812d88c670218bb4f6e6c8a957db50d8099c",
-      "candidateBlob": "8159ffbd38da66d46e06fd05a3a98d5aceb6b64c",
-      "review": "Reviewed 11 functions relative to the prior approved probe. Only the opt-in G11 wrong-answer handler changed, adding a polynomial negative control for derivatives without standalone numbers. All 21 probe tests passed.",
-      "previousReviewedBlob": "ee0b42e010cbd9793b81b62cc2b73e6a044ff2c4"
+      "candidateBlob": "be0a7a9af911098d6e71ebc174251fa838c61103",
+      "review": "Reviewed all 11 top-level functions. Only the opt-in G11 wrong-answer handler changed. Handle defined and undefined G11 matrix products and inverses in wrong-answer probes with exact dimensions",
+      "previousReviewedBlob": "8159ffbd38da66d46e06fd05a3a98d5aceb6b64c"
     }
   ],
   "unchangedPriorPinnedPaths": 4,
   "disposition": "STATIC_COMPATIBILITY_REVIEWED; CURRENT_CI_REQUIRED",
   "notes": "Existing exact proof ancestor, affected scope, allowed file set and old/new immutable blob checks remain. No test threshold or academic acceptance ledger modified.",
-  "reviewedProbeBlob": "8159ffbd38da66d46e06fd05a3a98d5aceb6b64c"
+  "reviewedProbeBlob": "be0a7a9af911098d6e71ebc174251fa838c61103"
 }
