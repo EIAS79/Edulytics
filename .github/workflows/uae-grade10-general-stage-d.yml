@@ -342,6 +342,11 @@ jobs:
         run: |
           set -euo pipefail
           cd /tmp/g10-legacy
+          # Align disposable historical projects with the candidate servicing release.
+          for project in src/Edulytics.{Data,Services,Web}/*.csproj tests/Edulytics.Tests/*.csproj; do
+            sed -i '/<PackageReference Include="Microsoft\./s/Version="10\.0\.11"/Version="10.0.16"/g' "$project"
+          done
+          grep -Fq 'Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.16"' src/Edulytics.Data/Edulytics.Data.csproj
           dotnet tool restore
           dotnet restore Edulytics.sln
           dotnet build Edulytics.sln -c Release --no-restore
@@ -427,6 +432,11 @@ jobs:
           set -euo pipefail
           git worktree add --detach /tmp/g10-tenant-legacy 83c31a13ffc173c7be9d1d85b24f4fa83c222aee
           cd /tmp/g10-tenant-legacy
+          # Align disposable historical projects with the candidate servicing release.
+          for project in src/Edulytics.{Data,Services,Web}/*.csproj tests/Edulytics.Tests/*.csproj; do
+            sed -i '/<PackageReference Include="Microsoft\./s/Version="10\.0\.11"/Version="10.0.16"/g' "$project"
+          done
+          grep -Fq 'Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.16"' src/Edulytics.Data/Edulytics.Data.csproj
           # Only the disposable legacy fixture is adjusted. Both G10 pathways
           # remain shallow, with 25 enrollments and one teacher per class.
           python3 - <<'PY'
