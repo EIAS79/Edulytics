@@ -213,13 +213,13 @@ def main():
     # Creating a draft is not approval, publication or learner submission.
     import datetime
     import uuid
-    fields=sql(f"""SELECT c."Id"::text,a."SubjectId"::text,t."Id"::text
+    fields=sql(f"""SELECT c."Id"::text,a."SubjectId"::text,t."Id"::text,t."StartsOn"::text
         FROM "ClassGroups" c
         JOIN "SchoolCurriculumAdoptions" a ON a."Id"=c."CurriculumAdoptionId"
         JOIN "Terms" t ON t."AcademicYearId"=c."AcademicYearId"
         WHERE c."Id"='{classes[0]}' AND t."Name"='Term 1'
         ORDER BY t."Id" LIMIT 1;""").split("|")
-    require(len(fields)==3 and fields[0].lower()==classes[0].lower(),
+    require(len(fields)==4 and fields[0].lower()==classes[0].lower(),
         "Grade6 assessment class/subject/term fixture missing")
     teaching_page=page(teacher,"/school/assessments")
     csrf=re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"',teaching_page)
@@ -227,7 +227,7 @@ def main():
     title="G6 Stage D CI "+uuid.uuid4().hex[:12]
     data=urllib.parse.urlencode({
         "classGroupId":fields[0],"subjectId":fields[1],"termId":fields[2],
-        "title":title,"assessmentDate":datetime.date.today().isoformat(),
+        "title":title,"assessmentDate":datetime.date.fromisoformat(fields[3]).isoformat(),
         "maxScore":"100","assessmentType":"Exam","deliveryMode":"Online",
         "__RequestVerificationToken":csrf.group(1)}).encode()
     with teacher.open(urllib.request.Request(BASE+"/school/assessments",
