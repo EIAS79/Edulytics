@@ -83,7 +83,27 @@ public sealed class MathematicsPedagogicalLessonSeeder
         if (contentIds.Length != 148 || !contentIds.ToHashSet().SetEquals(ids))
             throw new InvalidOperationException("G10 fixture delta refused: exact metadata coverage required.");
 
-        return 148 - (48 + 52);
+        const string unified = "PED:UAE-MOE-MATH:L11:UNIFIED:";
+        var expectedG11 = expectedLessons.Where(x =>
+            x.Code.StartsWith(unified, StringComparison.Ordinal))
+            .ToDictionary(x => x.Code, StringComparer.Ordinal);
+        var actualG11 = await _db.CurriculumPedagogicalLessons.AsNoTracking()
+            .Where(x => x.Code.StartsWith(unified)).ToArrayAsync(ct);
+        if (expectedG11.Count != 130 || actualG11.Length != 130 ||
+            actualG11.Select(x => x.Code).Distinct(StringComparer.Ordinal).Count() != 130 ||
+            actualG11.Any(x => !expectedG11.TryGetValue(x.Code, out var target) ||
+                x.Id != target.Id || x.FrameworkVersionId != target.FrameworkVersionId ||
+                x.Pathway != target.Pathway || x.LogicalLevelFrom != 11 || x.LogicalLevelTo != 11))
+            throw new InvalidOperationException("G11 fixture delta refused: exact 130 Unified identities required.");
+
+        var g11Ids = actualG11.Select(x => x.Id).ToArray();
+        var g11ContentIds = await _db.CurriculumLessonContents.AsNoTracking()
+            .Where(x => g11Ids.Contains(x.PedagogicalLessonId))
+            .Select(x => x.PedagogicalLessonId).ToArrayAsync(ct);
+        if (g11ContentIds.Length != 130 || !g11ContentIds.ToHashSet().SetEquals(g11Ids))
+            throw new InvalidOperationException("G11 fixture delta refused: exact metadata coverage required.");
+
+        return 148 - (48 + 52) + 130;
     }
 
     public async Task SeedAsync(CancellationToken ct = default)
