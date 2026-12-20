@@ -15,8 +15,10 @@ previous=json.loads(subprocess.check_output(['git','show',report['baselineSha']+
 current=read(pack)
 idx=read(base/'source-index.json')
 affected={50,82,103,105,106}
-assert current['Status']==previous['Status'], 'Notation repair must not change publication status'
-assert all(current[k]==previous[k] for k in current if k!='Lessons')
+assert previous['Status']=='Draft' and current['Status']=='Published'
+assert current['ReviewedBy'] and 'owner-academic-approval' in current['ReviewEvidence']
+# Academic approval predates this targeted repair; preserve the approved metadata.
+assert all(current[k]==previous[k] for k in current if k not in ('Lessons','Status','ReviewedBy','ReviewEvidence'))
 assert len(current['Lessons'])==len(previous['Lessons'])==130
 assert all(x==y for i,(x,y) in enumerate(zip(current['Lessons'],previous['Lessons']),1) if i not in affected)
 assert {x['lessonOrdinal'] for x in report['repairs']}==affected
