@@ -1683,5 +1683,30 @@
     "Provision authorized isolated production test school and student without altering real learners or schools",
     "Verify all 130 authenticated production lesson pages and record direct evidence",
     "Reconcile final evidence in canonical Stage D ledger/checkpoints after authenticated gate; do not mark RELEASED_VERIFIED prematurely"
-  ]
+  ],
+  "grade7EquivalentPublicationVerification": {
+    "status": "PUBLICATION_VERIFIED_GRADE7_MECHANISM",
+    "verified": true,
+    "scope": "Exact candidate isolated runtime + current Render exact SHA live + production Neon published identity/metadata readback",
+    "precedent": "https://github.com/EIAS79/Edulytics/pull/638#issuecomment-6918386271",
+    "evidence": "https://github.com/EIAS79/Edulytics/pull/658#issuecomment-7910016149",
+    "currentProductionComparison": {
+      "grade7": {
+        "published": 78,
+        "arabicRelationalTranslationRows": 0
+      },
+      "grade11": {
+        "published": 130,
+        "units": 19,
+        "arabicRelationalTranslationRows": 0
+      }
+    },
+    "limitations": [
+      "Not a direct authenticated production learner-page check",
+      "No active Unified school adoption in prior postflight; current aggregate recheck denied by Neon",
+      "No independently established unrelated baseline comparison or tested restore",
+      "No certified literal-source parity"
+    ],
+    "strictPlanReleaseVerified": false
+  }
 }
