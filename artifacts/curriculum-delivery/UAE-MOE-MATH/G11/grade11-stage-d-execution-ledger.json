@@ -8,20 +8,20 @@
     "lessons": 130,
     "units": 19
   },
-  "candidateSha": "0f1460c2fb5ab290897e79b1841fc0650da224a7",
+  "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
   "testedRefKind": "PR merge-ref",
-  "mainSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
+  "mainSha": "2995204967c5fb42f07a08842446095b8c0ab76c",
   "sourceSnapshotId": "G11-UNIFIED-V2-20261128-13-BOOKS-SHA",
   "contentVersion": "g11-unified-ar-v2-020-authored",
   "blueprintSchemaVersion": 1,
-  "updatedAtUtc": "2026-12-20T17:22:02Z",
+  "updatedAtUtc": "2026-12-21T11:00:25Z",
   "firstIncompleteLessonOrdinal": 1,
   "verifiedLessons": 0,
   "blockedLessons": [],
   "sourceParityPercent": null,
   "semanticParity": "UNKNOWN",
-  "status": "D_TESTS_PASSED_SHARED_CI_PENDING",
-  "releaseStatus": "PENDING_SHARED_CI",
+  "status": "D_TECHNICALLY_VERIFIED_OWNER_APPROVED_SCOPE",
+  "releaseStatus": "DEPLOYED_DB_VERIFIED_AUTHENTICATED_PRODUCTION_UI_PENDING",
   "baselineAudit": {
     "canonicalCount": 130,
     "canonicalUnique": 130,
@@ -137,7 +137,10 @@
     50649911889,
     50655056081,
     50655056075,
-    50655065035
+    50655065035,
+    50659671708,
+    50659664018,
+    50659664123
   ],
   "lessons": [
     {
@@ -233,7 +236,21 @@
       },
       "pageSha256": "beedbcace59f4eb2879fabadd046a4c43198239fb62a7df2c272dcd92c7944ad",
       "declaredFamilyCount": 11,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:02",
@@ -306,7 +323,21 @@
       },
       "pageSha256": "458423f6593a7e356158507aaae01a1aa530b6872fb07a849e28913a084d4690",
       "declaredFamilyCount": 16,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:03",
@@ -367,7 +398,21 @@
       },
       "pageSha256": "422c60ec90aa90a62b7fc3116f94ee112d4e8c53a2a461e8053c611c5db170c7",
       "declaredFamilyCount": 12,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:04",
@@ -428,7 +473,21 @@
       },
       "pageSha256": "ca8a5db0c368c59b645501c5a5bc2b1c6a8eebb2d0b5b4a9a79853cee750dc00",
       "declaredFamilyCount": 13,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:05",
@@ -492,7 +551,21 @@
       },
       "pageSha256": "ea0b85f2c048eda673c9cf41f4f9b45f28c9cc76ec3a63dab9b201ce4469a267",
       "declaredFamilyCount": 10,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:01:06",
@@ -553,7 +626,21 @@
       },
       "pageSha256": "5b7259865eeac051b2bccabaa4843a89811ec6a772b328c57285a86c9ab6d048",
       "declaredFamilyCount": 14,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:01",
@@ -617,7 +704,21 @@
       },
       "pageSha256": "6d99e743ddbf4cb9a8aa48bd3d8d77df384d8998ee2513c02435357f88bd0af5",
       "declaredFamilyCount": 19,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:02",
@@ -681,7 +782,21 @@
       },
       "pageSha256": "b324e9c0bf6b16aad8cc4e52bdd1693562d25a9c880e24b89bca5e51f6000e8b",
       "declaredFamilyCount": 6,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:03",
@@ -745,7 +860,21 @@
       },
       "pageSha256": "424117450837b94286529a396980618bb5baf3622a923756592ae89b680c6ab5",
       "declaredFamilyCount": 7,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:04",
@@ -809,7 +938,21 @@
       },
       "pageSha256": "fd1916560d7d0e19243b0d7b5ad4c7453f09bb5d9052ba7b62939e854f544938",
       "declaredFamilyCount": 6,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:05",
@@ -873,7 +1016,21 @@
       },
       "pageSha256": "c84317e1eaf26ce32161f2c4b901ee2ecab69fb33568277be3c72cab4fbf77b6",
       "declaredFamilyCount": 8,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:06",
@@ -937,7 +1094,21 @@
       },
       "pageSha256": "8026e22cc4d88031596fc1364e764aeb37f36e37a2f3ecab95ca2730451afb56",
       "declaredFamilyCount": 11,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:07",
@@ -1001,7 +1172,21 @@
       },
       "pageSha256": "8f7232b3a265c4b4c0b7de21bb466ad591b3e3d8526e08ae2b61a5935aba74df",
       "declaredFamilyCount": 15,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:08",
@@ -1065,7 +1250,21 @@
       },
       "pageSha256": "b0f12f8ed38d4cf5d8ed315f710c210a2a48f2e2a8b471642b819b4fa58bdbc2",
       "declaredFamilyCount": 16,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:09",
@@ -1129,7 +1328,21 @@
       },
       "pageSha256": "5355a9e2b4910399a9fa08d66ad72daa24d375ad0d4632135d00b9e4d5a14d56",
       "declaredFamilyCount": 16,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:02:10",
@@ -1193,7 +1406,21 @@
       },
       "pageSha256": "ceef34c3b2e86bea64b65428018ddb21fce3b1185a44640bb051d8eb14affa24",
       "declaredFamilyCount": 9,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:01",
@@ -1257,7 +1484,21 @@
       },
       "pageSha256": "2085f70f80068811a57bc9196dba130ac09ebe89417469711f01e478c5eaf621",
       "declaredFamilyCount": 9,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:02",
@@ -1321,7 +1562,21 @@
       },
       "pageSha256": "eb9cf72d4ff51931a62debcc2523d38db6dce6055116c3de514de5410af84b79",
       "declaredFamilyCount": 12,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:03",
@@ -1385,7 +1640,21 @@
       },
       "pageSha256": "b603f2850c03ef2e8b7a92e6604fc3bdd56a5419c6f778dffcb62339b25b79af",
       "declaredFamilyCount": 8,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:04",
@@ -1453,7 +1722,21 @@
       },
       "pageSha256": "f3dc477a66f2244173d02c1b25f608de8ebf9608326b1e4427c9ac0504e0b8ac",
       "declaredFamilyCount": 21,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:05",
@@ -1531,7 +1814,21 @@
       },
       "pageSha256": "775a3f83d813dee379841d2db104bd80f76d31838b1d682cf01e93c90bfe69cc",
       "declaredFamilyCount": 9,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:06",
@@ -1595,7 +1892,21 @@
       },
       "pageSha256": "2ca29d56667df28a1700f368eab0ab4b38da753816478f567a5d0b250290bdbe",
       "declaredFamilyCount": 11,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:07",
@@ -1659,7 +1970,21 @@
       },
       "pageSha256": "1564f8a052d82337dfe0e3c3014789aa0ef6629869ce6258ca00d9f376ae6d58",
       "declaredFamilyCount": 42,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:08",
@@ -1723,7 +2048,21 @@
       },
       "pageSha256": "95e64ae36a2fa4035c32c4f02505a370fed1845aea06ea7e5f8d11a44a24f639",
       "declaredFamilyCount": 29,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:03:09",
@@ -1787,7 +2126,21 @@
       },
       "pageSha256": "17e3538f7507bd25f7b649e1af562764ae5c52be1f916b981154108eaf2c8eda",
       "declaredFamilyCount": 16,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:01",
@@ -1851,7 +2204,21 @@
       },
       "pageSha256": "699b84d4fc1aedde33900c3d2488fe1666946583fae0fd69440136b64a802f2d",
       "declaredFamilyCount": 31,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:02",
@@ -1915,7 +2282,21 @@
       },
       "pageSha256": "1674f0f572c61417d5a6bdd2b096a84432270cd8538e002d68b5d3a7a3d88c44",
       "declaredFamilyCount": 25,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:03",
@@ -1981,7 +2362,21 @@
       },
       "pageSha256": "aed714fc22ba3ad9f8d6edbd537a346d1c1c1921b8cd0df4faa2afdb06c86f08",
       "declaredFamilyCount": 41,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:04",
@@ -2044,7 +2439,21 @@
       },
       "pageSha256": "cc441f1d25df2f213d2e0753aa85e0ecb54c715cf031ae9b0361cf9bf89770e9",
       "declaredFamilyCount": 27,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:05",
@@ -2107,7 +2516,21 @@
       },
       "pageSha256": "fcc8efe51ee622433392ca64db8e470317755530cd0603fedf945d14b5d6e634",
       "declaredFamilyCount": 40,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:06",
@@ -2170,7 +2593,21 @@
       },
       "pageSha256": "f107f7d6e5de4df8d54f75999f89cbee6a72c31704e250873e94b1033a51d681",
       "declaredFamilyCount": 35,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:04:07",
@@ -2233,7 +2670,21 @@
       },
       "pageSha256": "706755efe24a57721008176de072ed586f93df8fe95dc2c4d6d4e2129eeabdca",
       "declaredFamilyCount": 27,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:01",
@@ -2296,7 +2747,21 @@
       },
       "pageSha256": "d056f1316721f745d9df9082ab22c3bfcbefb00c896ad061e2efa80170bbe926",
       "declaredFamilyCount": 33,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:02",
@@ -2359,7 +2824,21 @@
       },
       "pageSha256": "6af84828fb1c0a80b5d7f90a41bba446e0dcc09698339ed000f73ed5b827f903",
       "declaredFamilyCount": 18,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:03",
@@ -2422,7 +2901,21 @@
       },
       "pageSha256": "7da29f571f11a4bd5c88db9352cc0c96ffae1a83de9f5099a81a1203660d47b6",
       "declaredFamilyCount": 21,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:04",
@@ -2485,7 +2978,21 @@
       },
       "pageSha256": "3823c9174af10a0d2befd86c1a84167be2ee437ffd7727b27807cdbde0789df9",
       "declaredFamilyCount": 18,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:05:05",
@@ -2548,7 +3055,21 @@
       },
       "pageSha256": "246889edb13dbf29b6946dd51a64ef32ebda598cd408962fd705cca6837b2946",
       "declaredFamilyCount": 15,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:01",
@@ -2611,7 +3132,21 @@
       },
       "pageSha256": "07c5631a857024b5f7d6e140378a4da87253ef0c6fd70dc57681aaa1431c8ab3",
       "declaredFamilyCount": 17,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:02",
@@ -2674,7 +3209,21 @@
       },
       "pageSha256": "d4572fcbe3e41a7e9be085ed18a54e8f0bf4f2a2a2c9b01f01b2acedd5747afb",
       "declaredFamilyCount": 18,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:03",
@@ -2737,7 +3286,21 @@
       },
       "pageSha256": "29a01ea8fbc145f3539288ba856b982391baba8394fa24f55cccf19e83eff0e1",
       "declaredFamilyCount": 40,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:06:04",
@@ -2800,7 +3363,21 @@
       },
       "pageSha256": "25e61bba9a82e30f1c530fa5382612b129847cc3d6d066d211306b4d742ec44f",
       "declaredFamilyCount": 17,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:01",
@@ -2863,7 +3440,21 @@
       },
       "pageSha256": "893d5b27a3f2063c5e50bf868ee06fdadc4003c945b312d770753b38e6ed3cdf",
       "declaredFamilyCount": 22,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:02",
@@ -2926,7 +3517,21 @@
       },
       "pageSha256": "be72879baba665e23bf2128af752d7a2bda30f4ac3d905a782692ebbed0dd1b4",
       "declaredFamilyCount": 52,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:03",
@@ -2989,7 +3594,21 @@
       },
       "pageSha256": "6826a94ef4b9308e5d8a5c4e24d7574ce196657916e22d9e5431f59a8ad32a09",
       "declaredFamilyCount": 46,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:04",
@@ -3052,7 +3671,21 @@
       },
       "pageSha256": "cc3375a77275b66ee8d447b6a8a787df00fe73822aaf35403935784fb06dc8cd",
       "declaredFamilyCount": 57,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:05",
@@ -3113,7 +3746,21 @@
       },
       "pageSha256": "2cc0d1e3f09279faa266a0e56e717df60f8257a7b103d99264c158b9bba64290",
       "declaredFamilyCount": 72,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:06",
@@ -3174,7 +3821,21 @@
       },
       "pageSha256": "2f8b71f157f0e6b836ddc013a44e6dc3cd11125fa77de6afb3fb3caff3f2dbe1",
       "declaredFamilyCount": 27,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:07:07",
@@ -3237,7 +3898,21 @@
       },
       "pageSha256": "a06924d6e72ec3bc6777f2f2d7b544391beae84511f7c16e6dafd210c0f5ac19",
       "declaredFamilyCount": 17,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:01",
@@ -3300,7 +3975,21 @@
       },
       "pageSha256": "13142fca4da705e3adcdf1a301cb5cc6359b48d8fdfed956b433a4c92fd38535",
       "declaredFamilyCount": 20,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:02",
@@ -3386,7 +4075,21 @@
       },
       "pageSha256": "c4713e6ff4283924152b1174acb6f5a960413bb6d0c89b6c242bec7386049b5d",
       "declaredFamilyCount": 22,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:03",
@@ -3449,7 +4152,21 @@
       },
       "pageSha256": "325552d33daf75201551ba15ffc1f490fe815fbc28fd1b1e64f87b415f6f9bec",
       "declaredFamilyCount": 10,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:04",
@@ -3515,7 +4232,21 @@
       },
       "pageSha256": "c37602c8c792155bc9e1bbc4a857097085765d991564a1f6e80a7aea0adf24d4",
       "declaredFamilyCount": 28,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:05",
@@ -3581,7 +4312,21 @@
       },
       "pageSha256": "dd5c2463860a1857aebf74bbde4ae83dbb409998ef14eb8b036e1e5541bdede4",
       "declaredFamilyCount": 9,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:06",
@@ -3647,7 +4392,21 @@
       },
       "pageSha256": "50e2266b1a6a71144a0391df5feaa6427de7f6eb67e81308078c1ec38e42a95d",
       "declaredFamilyCount": 8,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:08:07",
@@ -3713,7 +4472,21 @@
       },
       "pageSha256": "6e62886f1478d9a90d817356e8866b4260145d86eec34cc4c4b2e50c9a444951",
       "declaredFamilyCount": 21,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:01",
@@ -3779,7 +4552,21 @@
       },
       "pageSha256": "5a857221561eac0f2ef509ca87b5a405176db4c9017aca158ac09965ad7b7921",
       "declaredFamilyCount": 34,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:02",
@@ -3845,7 +4632,21 @@
       },
       "pageSha256": "7339cddcd03b9f067b97d67ed804f1152afedac71f6ad229db002abd30ee30b2",
       "declaredFamilyCount": 39,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:03",
@@ -3911,7 +4712,21 @@
       },
       "pageSha256": "339018456f34113002d97229c41f54ecefbbbfd787169a64238e35d5b354b915",
       "declaredFamilyCount": 23,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:04",
@@ -3977,7 +4792,21 @@
       },
       "pageSha256": "63492dd191603006ffb781eb1fb06a31a7ed2a4271c08b7e0a843e59d58c7688",
       "declaredFamilyCount": 28,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:05",
@@ -4043,7 +4872,21 @@
       },
       "pageSha256": "618c3c03c8b4a2a41786355fbf14aeb270104ea46226cd6d4eb3f3d3317aa488",
       "declaredFamilyCount": 14,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:06",
@@ -4109,7 +4952,21 @@
       },
       "pageSha256": "ddad4427b375370a4b8d1251d9c8a5aec195e2f45cde7c2395fa2dd8d7b89daa",
       "declaredFamilyCount": 15,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:09:07",
@@ -4175,7 +5032,21 @@
       },
       "pageSha256": "80caa81b1ecc68d812c914f54236554938134279b3881d879e91144f126e886f",
       "declaredFamilyCount": 27,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:10:01",
@@ -4241,7 +5112,21 @@
       },
       "pageSha256": "82a8130fb1cf08e5a2411b50cd3505bbe356074fbcd824652d45d96bff99589a",
       "declaredFamilyCount": 25,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:10:02",
@@ -4307,7 +5192,21 @@
       },
       "pageSha256": "9f3ea032cfffa56bce6ee3209e7319d2c61657a90b146797296cd5280fbb9283",
       "declaredFamilyCount": 17,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:10:03",
@@ -4373,7 +5272,21 @@
       },
       "pageSha256": "5958f0828f31ab4e9a19217c1033b13b2488c98aef982e141b7c863ab2c72046",
       "declaredFamilyCount": 14,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:10:04",
@@ -4439,7 +5352,21 @@
       },
       "pageSha256": "80b92039abd4d2af01a9e200427dd8d97f8583948b39e32ed5fcbd372780737f",
       "declaredFamilyCount": 11,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:10:05",
@@ -4505,7 +5432,21 @@
       },
       "pageSha256": "3def9c57b0cfd58b7f9679a1c75d222d8f0acab22825f3cc8d56b36734d10241",
       "declaredFamilyCount": 6,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:11:01",
@@ -4571,7 +5512,21 @@
       },
       "pageSha256": "0de02640d7deab985c086138926c2651bdba0f6e6e8d05489e7b35d6e41726d0",
       "declaredFamilyCount": 12,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:11:02",
@@ -4637,7 +5592,21 @@
       },
       "pageSha256": "81a86ecfc70150cdf9f3e89f8965b5d80d658b58527dcda670e12c479d265299",
       "declaredFamilyCount": 8,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:11:03",
@@ -4703,7 +5672,21 @@
       },
       "pageSha256": "2532a989245c86fcc3421b5b5f7230679a79fe4f9e5ed6a842450128e7124804",
       "declaredFamilyCount": 11,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:11:04",
@@ -4769,7 +5752,21 @@
       },
       "pageSha256": "2960fcd4cca7c770c636a91345dbe47238ee8afe4b815156c0c8a99537ed776e",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:11:05",
@@ -4835,7 +5832,21 @@
       },
       "pageSha256": "d942d29f926860ec7abd0bf9fe6f196664c77606312507aed773a61787290aed",
       "declaredFamilyCount": 4,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:11:06",
@@ -4901,7 +5912,21 @@
       },
       "pageSha256": "8c2d14fbce66ad9b18fff28675b74b3c2b14c16b89fd62218c158b8d01d70761",
       "declaredFamilyCount": 5,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:01",
@@ -4967,7 +5992,21 @@
       },
       "pageSha256": "c187b221afa778716b1473de5d5ecb167e62b624d9999082c1d31758f6952b4c",
       "declaredFamilyCount": 7,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:02",
@@ -5033,7 +6072,21 @@
       },
       "pageSha256": "3988ab854e8287faaf4beb8c2b0b78bc27d1610c3bfa4bf20b7d5c0f0e64e294",
       "declaredFamilyCount": 6,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:03",
@@ -5099,7 +6152,21 @@
       },
       "pageSha256": "3f51ec2966bb95f5a9019549292131d02c7057cb94a237f9ba9c90cb8d8c3319",
       "declaredFamilyCount": 8,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:04",
@@ -5165,7 +6232,21 @@
       },
       "pageSha256": "17acef77141057a22dc31addb4dd64c7e482ddb5e94c2c96b3d157628256d769",
       "declaredFamilyCount": 12,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:05",
@@ -5231,7 +6312,21 @@
       },
       "pageSha256": "d68415444dc0fa23a5645a3c72b0f9fe5d8ec9192cc63b8056840a5534e11cb7",
       "declaredFamilyCount": 7,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:06",
@@ -5297,7 +6392,21 @@
       },
       "pageSha256": "b2b097c1f117f3fc686ef96111fe8fee8978cbe12d7f9377ce35530259197e9c",
       "declaredFamilyCount": 9,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:07",
@@ -5363,7 +6472,21 @@
       },
       "pageSha256": "d9178e28068de6dd79f31e3e8f1e6b5cb852206d0070732562a469bd9c358346",
       "declaredFamilyCount": 6,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:12:08",
@@ -5429,7 +6552,21 @@
       },
       "pageSha256": "2a24fcbfba0724850926361ce6c3cb5e1cefedb856c9a023f06f6ece1a1588f1",
       "declaredFamilyCount": 10,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:01",
@@ -5528,7 +6665,21 @@
       },
       "pageSha256": "4d382975a28c5661ee029628d750b6a58af357ea3e82c0f72373668f09ab21c5",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:02",
@@ -5596,7 +6747,21 @@
       },
       "pageSha256": "c5c178a9be6ee3e273ede29052d4946867deabd2980f98132b93a7aa5ad13f26",
       "declaredFamilyCount": 10,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:03",
@@ -5664,7 +6829,21 @@
       },
       "pageSha256": "c46786b872afe2554445784e64da3d1a23d22381a9f1026a420f8f0cc7a1d66d",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:04",
@@ -5732,7 +6911,21 @@
       },
       "pageSha256": "c8bee1ad9fce77009f0428d404ef5e35afd31366334c5b87d2a16b8cbfc15895",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:05",
@@ -5800,7 +6993,21 @@
       },
       "pageSha256": "5436102e7dfb4dd70dce477474f608ab2aee14c0700fc753db9730c0a919dec7",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:06",
@@ -5868,7 +7075,21 @@
       },
       "pageSha256": "a2f5f92dcdcd85001b15405a41c28e3e2a7b6a03cb7c2e66da5e2b1196727f78",
       "declaredFamilyCount": 4,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:07",
@@ -5936,7 +7157,21 @@
       },
       "pageSha256": "486cc1b093a2aad1060e776ea541a85c455553079cd2b8f81fd76660f3757529",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:13:08",
@@ -6004,7 +7239,21 @@
       },
       "pageSha256": "4d457f299965903af2f6fc7882a5522d5d979a309d6740992eee39caac45f813",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:01",
@@ -6072,7 +7321,21 @@
       },
       "pageSha256": "d358e03855178ca846ad4e1a4d6056bd9abf1ca05606d7ec0f6d13d9c44ee2d6",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:02",
@@ -6140,7 +7403,21 @@
       },
       "pageSha256": "10372c6e953b3978e8d8b740c6802486c7d43e69bfd076c28305f2d8a1f2a169",
       "declaredFamilyCount": 4,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:03",
@@ -6208,7 +7485,21 @@
       },
       "pageSha256": "2667ccc702a627ff63171ecc2956bd830a97169fa1363631c60275226718582c",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:04",
@@ -6278,7 +7569,21 @@
       },
       "pageSha256": "c4068b42886b6215102452649981d0459d34e6e83e7267f8f7c8f2e0f8d3812e",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:05",
@@ -6347,7 +7652,21 @@
       },
       "pageSha256": "831d6066162feb3e05577a1a403c0a71614e7e4280aacef7f318a4f3f8c4d7d7",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:14:06",
@@ -6416,7 +7735,21 @@
       },
       "pageSha256": "340cf933507f6fe9e79ca6e05ed990315d74d817a2bc24b81f4aee230e5ad037",
       "declaredFamilyCount": 7,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:01",
@@ -6485,7 +7818,21 @@
       },
       "pageSha256": "c301acb0f66db8dd8b9ad62d7f606b9a17444d1ac6c0c0e58d3774b8add006eb",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:02",
@@ -6554,7 +7901,21 @@
       },
       "pageSha256": "ea7bdff3210a5151b60183382e4005423e82243bf22772018619ab64fb69d292",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:03",
@@ -6623,7 +7984,21 @@
       },
       "pageSha256": "0def27e6bb684dd4765e3693d6c705af5e573166f0d3d18135b1da0659022afd",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:04",
@@ -6692,7 +8067,21 @@
       },
       "pageSha256": "8275701d9cb6cd24dd87d3f1799391e22280286981070540fa046ed6a6bd7970",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:15:05",
@@ -6761,7 +8150,21 @@
       },
       "pageSha256": "fa6ffbc4a8d674936eb5fb49dcb174924047dba05289a699456b8163c145fb5a",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:01",
@@ -6829,7 +8232,21 @@
       },
       "pageSha256": "59765fd2ce58a2c962386f10f2d4c354b7e8f168cefbb9bd79d3160408f9ea58",
       "declaredFamilyCount": 5,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:02",
@@ -6898,7 +8315,21 @@
       },
       "pageSha256": "fd0a3679e30dff56313e31becec75f3ae7689cadab5b4d843c8eb019bcdc481c",
       "declaredFamilyCount": 6,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:03",
@@ -6977,7 +8408,21 @@
       },
       "pageSha256": "658293aa32107db4e1fc2243feefba7ca4168b3d5f8dc897b109ef2cb4614fa0",
       "declaredFamilyCount": 5,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:04",
@@ -7046,7 +8491,21 @@
       },
       "pageSha256": "b3b05136c9fd30db210b996ba570eb8afa4e7e9c8df6129b9ea26cb273d66f5c",
       "declaredFamilyCount": 4,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:05",
@@ -7125,7 +8584,21 @@
       },
       "pageSha256": "8ea4e351f34b1d25ce6a4e3f95493acc447fcd8ba147210c586bd4b58da1bbcd",
       "declaredFamilyCount": 4,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:06",
@@ -7204,7 +8677,21 @@
       },
       "pageSha256": "8bea34cabe798bf91c3716be26515f5bcb2df30736dcc46e8b3ecf0b9072830e",
       "declaredFamilyCount": 4,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:07",
@@ -7273,7 +8760,21 @@
       },
       "pageSha256": "58007f243d675512777374167b79dd3934defa6420666ad98be9670121e7f030",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:08",
@@ -7342,7 +8843,21 @@
       },
       "pageSha256": "53d2df05b1988e67bfcad985683d5ab88343f44e4d74bd68ad4069bd35cc99b7",
       "declaredFamilyCount": 1,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:16:09",
@@ -7411,7 +8926,21 @@
       },
       "pageSha256": "1d9802645f3a0f24d3d2b4ca94369c7441a82c2054513aa7717b9d45b1a1a0b3",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:01",
@@ -7478,7 +9007,21 @@
       },
       "pageSha256": "b3051beafc62600669f3e526cf026bff8fc8770f43fb2c7b570e2e5e71edf601",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:02",
@@ -7545,7 +9088,21 @@
       },
       "pageSha256": "0012669b9bba136af3103a8f250c6c6ae91accb3aabd19ac12a54ce1f473ccbf",
       "declaredFamilyCount": 5,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:03",
@@ -7612,7 +9169,21 @@
       },
       "pageSha256": "fad0deefce7cd38e7b6b89266eda1089143c42b97b49c8038655c1d9b7c570b3",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:04",
@@ -7679,7 +9250,21 @@
       },
       "pageSha256": "f6506b25cf0e6446c2434fbfa05b0f55462ea659df5d9ad91c1382d8d43be76b",
       "declaredFamilyCount": 4,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:05",
@@ -7746,7 +9331,21 @@
       },
       "pageSha256": "b98ee4915c8a3d7ff0bd00cfb80a4be022270f950f0ed6b4baba0039abe6c5f1",
       "declaredFamilyCount": 13,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:06",
@@ -7813,7 +9412,21 @@
       },
       "pageSha256": "90d4994c02993d73838749f0619e048ec9d3f57b77fbc9795851e0a522e8ca50",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:17:07",
@@ -7880,7 +9493,21 @@
       },
       "pageSha256": "3324eb360234fa512f4a7069d0bb3e2c77d417c79668b234fa4f5391ca749e4d",
       "declaredFamilyCount": 4,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:01",
@@ -7947,7 +9574,21 @@
       },
       "pageSha256": "f0a67b9ebe2dbce50b8ba6fc56a654339f2b0f40b356d103136b4b55bfcb5598",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:02",
@@ -8014,7 +9655,21 @@
       },
       "pageSha256": "7c10d73a951232834ce5fed65aecc7dcfce96b3653d29ffec4b28b87e2de96ce",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:03",
@@ -8081,7 +9736,21 @@
       },
       "pageSha256": "20eddb312d18a7d0793a7e54c519375a9f9f7820a98570824f1ed21ccec3c884",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:04",
@@ -8148,7 +9817,21 @@
       },
       "pageSha256": "c31293576eaa2cda8901b01e96d2b93db9f6b9e4a3446d6f04cccff8a6b5900e",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:05",
@@ -8215,7 +9898,21 @@
       },
       "pageSha256": "9a962ae45f252de0138f50256a17a1678e28ab569782b9614d43f56da7730ca8",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:18:06",
@@ -8282,7 +9979,21 @@
       },
       "pageSha256": "106be31b6737593769d12b510b2ed9c85a22e6aaea826edfb5c42d65bb0de8c2",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:01",
@@ -8349,7 +10060,21 @@
       },
       "pageSha256": "5c80804a4a86d845d7f0f3a7ad0dde12f2f941b1f082ed0642eee35918709182",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:02",
@@ -8416,7 +10141,21 @@
       },
       "pageSha256": "58b48f6fc9ca2ce506c4c11aab50961d41c415e60a2d29ee5293599523f82a59",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:03",
@@ -8483,7 +10222,21 @@
       },
       "pageSha256": "424d22818e228a53ae20b3338986fe6ad21687488ee4052193067c1d1143dcdc",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:04",
@@ -8550,7 +10303,21 @@
       },
       "pageSha256": "806934ef478f84f40c73c0d7b11add2481173427e3a0c8b8872484d960e38838",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:05",
@@ -8617,7 +10384,21 @@
       },
       "pageSha256": "4fd221fb8d29495b20637ee8db7e2ef685813e2a0583491d94fe22200c7cd571",
       "declaredFamilyCount": 3,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:06",
@@ -8684,7 +10465,21 @@
       },
       "pageSha256": "68028f69c3d8130969fde57365b089eaa345c306fdbafd9f2c30b7f469e1ca48",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:07",
@@ -8751,7 +10546,21 @@
       },
       "pageSha256": "a6138591ab18ad62f19a7e808e25334b5b7c67aa2f0a15a4e4a689af63e5edd2",
       "declaredFamilyCount": 1,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     },
     {
       "lessonCode": "PED:UAE-MOE-MATH:L11:UNIFIED:19:08",
@@ -8818,7 +10627,21 @@
       },
       "pageSha256": "f629c108bb83427300b98593bfd92d556b964bfe276aceae7fb0a16de62b3b05",
       "declaredFamilyCount": 2,
-      "gatePending": "FINAL_SHARED_CI"
+      "gatePending": "FINAL_SHARED_CI",
+      "finalCandidateTechnicalEvidence": {
+        "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+        "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+        "runId": 50659671708,
+        "runtimeJobId": 156319414568,
+        "render390": "PASS",
+        "render1280": "PASS",
+        "practiceCorrectWrongMalformed": "PASS_PERSISTED",
+        "productionIdentityMatch": "PASS",
+        "productionAuthenticatedPage": "NOT_RUN",
+        "verifiedScope": "OWNER_FIRST_PARTY_TECHNICAL_ONLY",
+        "releaseVerified": false,
+        "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json"
+      }
     }
   ],
   "technicalRuns": [
@@ -10174,7 +11997,7 @@
     "remaining": "Verify corrected candidate; diagnose actual visual renderer and other outstanding shared failures, preserve literal source diagnostics; no merge or production deployment until plan gates pass.",
     "releaseAcceptance": false
   },
-  "testedMergeRefSha": "9d6447fb68039828bcc8a852d84e9fe8d2d6509e",
+  "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
   "ciRefKind": "PR merge-ref",
   "sourceParityCertified": false,
   "latestG11TechnicalEvidence": {
@@ -10411,5 +12234,47 @@
     128,
     129,
     130
-  ]
+  ],
+  "prePostflightReconciliation": {
+    "candidateSha": "0f1460c2fb5ab290897e79b1841fc0650da224a7",
+    "testedMergeRefSha": "9d6447fb68039828bcc8a852d84e9fe8d2d6509e",
+    "mainSha": "1c3db842b210ac33ad3a5e309f4779d0c9734c6d",
+    "updatedAtUtc": "2026-12-20T17:22:02Z",
+    "status": "D_TESTS_PASSED_SHARED_CI_PENDING",
+    "releaseStatus": "PENDING_SHARED_CI",
+    "verifiedLessons": 0,
+    "firstIncompleteLessonOrdinal": 1
+  },
+  "finalTechnicalReconciliation": {
+    "candidateSha": "45c1526e2b15290e91381e7aaae6afd5a9daf56c",
+    "testedMergeRefSha": "1693c445420ae3b0452ebb44074b3d8c2be8aa2d",
+    "mergedMainSha": "2995204967c5fb42f07a08842446095b8c0ab76c",
+    "runId": 50659671708,
+    "technicalVerifiedLessons": 130,
+    "firstIncompleteTechnicalLessonOrdinal": null,
+    "isolatedViewportPasses": 260,
+    "practiceLessons": 130,
+    "attemptsPersisted": 390,
+    "academicScope": "OWNER_FIRST_PARTY_ARABIC_ONLY",
+    "sourceParityCertified": false,
+    "semanticParity": "UNKNOWN",
+    "productionDataVerifiedLessons": 130,
+    "firstIncompleteProductionUiLessonOrdinal": 1,
+    "productionAuthenticatedLessons": 0,
+    "releaseVerified": false,
+    "evidencePath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-release-validation.json",
+    "finalCiSummaryPath": "artifacts/curriculum-delivery/UAE-MOE-MATH/G11/grade11-final-ci-summary.md",
+    "note": "Prior per-lesson source and historical acceptance fields retained. Exact-candidate technical evidence is reconciled for every ordinal; live learner UI and independent literal-source certification remain separate.",
+    "grade7EquivalentPublicationVerification": {
+      "status": "PUBLICATION_VERIFIED_GRADE7_MECHANISM",
+      "verified": true,
+      "canonicalProductionLessons": 130,
+      "productionUnits": 19,
+      "renderLiveSha": "2995204967c5fb42f07a08842446095b8c0ab76c",
+      "evidenceUrl": "https://github.com/EIAS79/Edulytics/pull/658#issuecomment-7910016149",
+      "strictPlanReleaseVerified": false
+    }
+  },
+  "technicalVerifiedLessons": 130,
+  "firstIncompleteTechnicalLessonOrdinal": null
 }
