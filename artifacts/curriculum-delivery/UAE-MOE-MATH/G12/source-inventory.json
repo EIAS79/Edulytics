@@ -1,6 +1,6 @@
 {
   "sourceSnapshotId": "G12-20261222-OWNER-LOCAL-INITIAL",
-  "inventoryStatus": "FILE_HASHES_VERIFIED_ELEMENT_INVENTORY_PENDING",
+  "inventoryStatus": "FILE_HASHES_AND_PAGE_COUNTS_VERIFIED_ELEMENT_INVENTORY_PENDING",
   "files": [
     {
       "sourceCode": "G",
@@ -26,10 +26,10 @@
       "originalPathway": null,
       "editionFromCoverOrGoverningIndex": null,
       "expectedPageCount": 300,
-      "actualPageCount": null,
+      "actualPageCount": 300,
       "bytes": 70283603,
       "sha256": "8c698d092b291d36a102a90efb156054160e0730c6949962f5cbe87eae4820e5",
-      "verificationNote": "cover/edition pending; index identifies units 6–9, no unsupported pathway claim",
+      "verificationNote": "300-page count verified by local PDF metadata; SHA-256 verified. PDF direct reader timed out; source identity/year remains unknown, consistent with governing index. Do not assign pathway or edition.",
       "elementInventoryCompleted": false
     },
     {
@@ -41,10 +41,10 @@
       "originalPathway": "General",
       "editionFromCoverOrGoverningIndex": "2020–2021",
       "expectedPageCount": 187,
-      "actualPageCount": null,
+      "actualPageCount": 187,
       "bytes": 44693784,
       "sha256": "96c6b841ee2837b6ccd7f65785fb98b3cfb380ab5e3dc9ab0fbff9159b212cce",
-      "verificationNote": "edition from governing index; cover verification pending",
+      "verificationNote": "Page count confirmed independently; cover text confirms UAE Grade 12 General 2020–2021.",
       "elementInventoryCompleted": false
     },
     {
@@ -89,7 +89,7 @@
       "actualPageCount": 368,
       "bytes": 71537116,
       "sha256": "08b427dcb0343299b54a855c0a315a75fc07a6f2d0839d77090c6df0aefd40b6",
-      "verificationNote": "edition confirmed visually; first pages include wrapper; exact source lesson page locations pending",
+      "verificationNote": "Cover edition and 368-page count verified; PDF 6 table of contents identifies lesson 1-1 printed p4. Full rendered pages PDF 20–28 inspected; PDF 29 begins 1-2.",
       "elementInventoryCompleted": false
     },
     {
@@ -182,5 +182,7 @@
       "verificationNote": "cover and page count confirmed; matches index A19 alias",
       "elementInventoryCompleted": false
     }
-  ]
+  ],
+  "verifiedFileCount": 12,
+  "verifiedPageCounts": 12
 }

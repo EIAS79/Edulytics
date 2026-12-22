@@ -1769,5 +1769,24 @@
       "titleAr": "الاحتمال المشروط",
       "status": "REVIEW_EXISTING_PARTIAL_OR_MISSING"
     }
-  ]
+  ],
+  "firstLessonReview": {
+    "indexId": "G12-U01-L01",
+    "existingStandaloneExactLesson": null,
+    "relatedExistingContent": [
+      {
+        "code": "PED:UAE-MOE-MATH:L12:GENERAL:05:01:OPERATIONS-ON-FUNCTIONS",
+        "title": "Operations on Functions",
+        "language": "en",
+        "observation": "Generic English outline with no concrete worked example; related subject only, not a complete equivalent of the direct P1 1-1 lesson."
+      },
+      {
+        "code": "PED:UAE-MOE-MATH:L12:ADVANCED:01:01:POLYNOMIALS-AND-RATIONAL-FUNCTIONS",
+        "title": "Polynomials and Rational Functions",
+        "language": "en",
+        "observation": "Generic English outline with no concrete worked example; related subject only, not a complete equivalent of the direct P1 1-1 lesson."
+      }
+    ],
+    "decision": "Preserve both legacy codes and migrate corresponding content only after semantic validation. Standalone unified first lesson not found in inspected Grade12 blueprint/content; new original candidate permitted, but no production identity change."
+  }
 }
