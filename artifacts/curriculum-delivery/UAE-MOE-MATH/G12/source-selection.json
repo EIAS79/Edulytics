@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "sourceSnapshotId": "G12-AR-UNIFIED-20261225-8ED56583E8D3",
+  "status": "PARTIAL_LOCKED",
+  "scope": {
+    "grade": 12,
+    "curriculum": "UAE-MOE-MATH",
+    "unifiedPathway": true,
+    "sourcePathways": [
+      "General",
+      "Advanced"
+    ],
+    "excludedPathways": [
+      "Applied"
+    ],
+    "language": "ar",
+    "direction": "RTL",
+    "targetAcademicPeriod": "2026-2027"
+  },
+  "governingIndex": {
+    "file": "EDULYTICS_UAE_GRADE_12_UNIFIED_MATH_INDEX_V1_DRAFT.md",
+    "version": "V1.3",
+    "sha256": "8ED56583E8D3500DB07B8BB07E4A12E2A74C6C47110EFB5C23E00E7EEBA82DA3",
+    "lessonCount": 144,
+    "unitCount": 17,
+    "status": "INDEX_DRAFT_SOURCE_COVERAGE_PENDING"
+  },
+  "sourceSelectionRules": [
+    "Use the Arabic student-book source identified by the index; preserve exact printed edition, term, PDF SHA and PDF page.",
+    "Index-level equivalent references are candidates only until lesson text and its constituent elements are inspected.",
+    "Do not copy protected prose, examples or illustrations; create original Edulytics instruction and visuals.",
+    "Do not close a lesson while source identity, edition, page mapping or element denominator is unresolved."
+  ],
+  "blockers": [
+    "The actual Advanced filenames do not match several names listed by the execution plan. The exact Aold, A3 and A19 files named in the plan are absent from the actual folder listing; do not silently substitute similarly named files.",
+    "The 12 available PDFs have SHA-256 hashes, but printed cover, term and TOC have not yet been verified for all candidates.",
+    "The unified index is a draft and only reviews TOCs and samples; it is not a complete objective/example/activity/assessment audit."
+  ],
+  "firstLesson": {
+    "ordinal": 1,
+    "indexCode": "G12-U01-L01",
+    "title": "مفهوم الدالة والمجال والمدى",
+    "indexReferences": [
+      "O 1-1 ص4 [فهرس فقط]",
+      "A 1-1 (تغطية مكافئة مرشحة)",
+      "G 5-1 (تغطية مكافئة مرشحة؛ أمثلة المجال والمدى داخل وحدات الدوال)"
+    ],
+    "status": "OPEN_SOURCE_PAGE_AND_ELEMENT_VERIFICATION_REQUIRED",
+    "rule": "Do not mark equivalent coverage until the actual pages and all source elements are inspected."
+  }
+}
