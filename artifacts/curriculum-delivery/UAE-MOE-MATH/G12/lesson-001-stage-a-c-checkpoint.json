@@ -6,21 +6,25 @@
   "sourceSnapshotId": "G12-20261222-OWNER-LOCAL-INITIAL",
   "sourceEvidence": "lesson-001-source-evidence.md",
   "sourceElementLedger": "lesson-001-source-elements.json",
+  "sourceVisualAudit": "lesson-001-direct-visual-source-audit.md",
   "sourceElementDenominatorVerified": false,
   "sourceParityPercent": null,
   "firstIncompleteLessonOrdinal": 1,
   "nextEligibleLessonOrdinal": 1,
-  "stageA": "DIRECT_SOURCE_RECOVERED; SOURCE_ACTION_INVENTORY_PRELIMINARY; ACTIVE_LESSON_COMPARISON_PENDING",
+  "stageA": "P1_DIRECT_VISUAL_REVIEW_COMPLETED_PDF_20_28; ATOMIC_167_ACTION_DENOMINATOR_UNVERIFIED; SUPPLEMENTAL_SOURCE_AND_EXISTING_APP_COMPARISON_PENDING",
   "stageB": "NOT_COMPLETE",
   "stageC": "NOT_COMPLETE",
   "testsRun": "NOT_RUN",
   "stageD": "NOT_STARTED",
   "productionRouting": false,
+  "lastEvidenceCommit": "d2d488ceeb93417c6753f7724220d97a39944947",
   "remainingGaps": [
     "source-lock outstanding edition/identity and cross-edition reconciliation",
-    "verify numbered subparts and supplemental source coverage",
-    "native Arabic Rich V2 and canonical content; existing partial content review and safe mapping",
-    "exact engine binding, independent verifier and written tests"
+    "reconcile all 167 candidate numbered/subpart actions and identify non-numbered source elements without double-counting cumulative review 92-110",
+    "inspect supplemental A 1-1 and G 5-1 source bodies where the governing index records equivalent coverage",
+    "inspect existing General/Advanced lesson bodies and runtime routing at baseline; preserve existing identities and prepare safe mapping",
+    "author and integrate original Arabic Rich V2 lesson body and source-specific visual/teacher-review alternatives",
+    "define exact SkillContracts, question-family bindings, independent verifiers and focused written tests"
   ],
   "baseCommit": "5a8c0a91d4adc902c3068274ceb3415daf9cc765"
 }
